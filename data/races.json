@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-11-27T14:50:25+00:00",
+ "generated_at": "2026-11-28T14:43:51+00:00",
  "fx": {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "provider": "ExchangeRate-API (open.er-api.com)",
   "rates": {
-   "TWD": 23.140769,
-   "JPY": 111.846809,
-   "KRW": 944.309873,
-   "HKD": 5.503194,
-   "MYR": 2.892668,
-   "SGD": 0.906387,
-   "THB": 23.910181,
-   "IDR": 12855.092374,
-   "PHP": 44.763393,
-   "VND": 18130.992703,
-   "CNY": 4.688166,
-   "MOP": 5.669133,
-   "BND": 0.906387,
+   "TWD": 23.1611,
+   "JPY": 111.982492,
+   "KRW": 937.660756,
+   "HKD": 5.496018,
+   "MYR": 2.893523,
+   "SGD": 0.905768,
+   "THB": 23.83284,
+   "IDR": 12842.029992,
+   "PHP": 44.74745,
+   "VND": 18140.924536,
+   "CNY": 4.68121,
+   "MOP": 5.660898,
+   "BND": 0.905768,
    "KHR": 2858.184211,
-   "USD": 0.702214,
+   "USD": 0.702058,
    "CAD": 1
   },
   "stale": false
@@ -26,106 +26,66 @@
  "source_health": {
   "運動筆記": {
    "ok": true,
-   "count": 137,
+   "count": 134,
    "error": null,
-   "last_success": "2026-11-27",
-   "seconds": 8
+   "last_success": "2026-11-28",
+   "seconds": 3
   },
   "RUNNET": {
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-11-27",
+   "last_success": "2026-11-28",
    "seconds": 8
   },
   "마라톤온라인": {
    "ok": true,
    "count": 166,
    "error": null,
-   "last_success": "2026-11-27",
+   "last_success": "2026-11-28",
    "seconds": 2
   },
   "JomRun": {
    "ok": true,
    "count": 46,
    "error": null,
-   "last_success": "2026-11-27",
-   "seconds": 335
+   "last_success": "2026-11-28",
+   "seconds": 319
   },
   "Race directories": {
    "ok": true,
-   "count": 113,
+   "count": 125,
    "error": null,
-   "last_success": "2026-11-27",
-   "seconds": 414
+   "last_success": "2026-11-28",
+   "seconds": 406
   },
   "AIMS": {
    "ok": true,
    "count": 110,
    "error": null,
-   "last_success": "2026-11-27"
+   "last_success": "2026-11-28"
   },
   "My list": {
    "ok": true,
    "count": 8,
    "error": null,
-   "last_success": "2026-11-27"
+   "last_success": "2026-11-28"
   }
  },
- "requests_made": 256,
+ "requests_made": 254,
  "english_names": {
-  "manual": 198,
+  "manual": 196,
   "cached": 75,
-  "machine": 1,
+  "machine": 0,
   "untranslated": 0
  },
  "directories": {
   "opened": 89,
-  "cached": 479,
-  "in_regions": 337,
-  "candidates": 810
+  "cached": 568,
+  "in_regions": 349,
+  "candidates": 811
  },
  "races": [
-  {
-   "name": "2026 Yilan Dongshan River Ultramarathon",
-   "name_local": "2026 宜蘭冬山河超級馬拉松",
-   "region": "East Asia",
-   "country": "Taiwan",
-   "city": "Yilan",
-   "race_date": "2026-11-20",
-   "date_tbd": false,
-   "distances": [
-    "10K",
-    "Half Marathon",
-    "Ultra"
-   ],
-   "distances_raw": "160K, 100K, 80K, 50K, 44K, 22K, 11K",
-   "surface": "Road",
-   "cost_original": null,
-   "cost_currency": "TWD",
-   "cost_cad": null,
-   "cost_cad_max": null,
-   "reg_open_date": "2026-04-23",
-   "reg_close_date": "2026-09-19",
-   "reg_state_raw": "已截止報名",
-   "reg_closed": true,
-   "entry_type": null,
-   "sold_out": false,
-   "aims_certified": false,
-   "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13003",
-   "source_urls": [
-    "https://running.biji.co/index.php?q=competition&act=info&cid=13003"
-   ],
-   "sources": [
-    "運動筆記"
-   ],
-   "note": null,
-   "id": "d7a4e9a7dc6b",
-   "popularity_flag": false,
-   "popularity_reason": null,
-   "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-26"
-  },
   {
    "name": "2026 ASICS Seoul Shinmun Go Free Run",
    "name_local": "2026 아식스 서울신문 고프리런",
@@ -163,7 +123,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Dongshi National Marathon",
@@ -243,7 +203,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Liudui Hakka Village Run",
@@ -363,7 +323,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Sejung Autumn Breeze Running Festa",
@@ -402,7 +362,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Seoul Life Marathon (Autumn)",
@@ -442,7 +402,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Give Run 2026 Busan",
@@ -481,7 +441,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Run10 Race 14 – Just Run 10 Daegu",
@@ -520,7 +480,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "19th Daegu Mayor's Cup Athletics Meet",
@@ -558,7 +518,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Forest of Peace Marathon",
@@ -597,7 +557,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Golden Tiger Lord National Road Race",
@@ -636,7 +596,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Incheon Marathon",
@@ -676,7 +636,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Kim Dae-jung Marathon",
@@ -716,7 +676,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Muju Firefly Peace Marathon",
@@ -756,7 +716,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Seoul Silver Grass Marathon",
@@ -796,7 +756,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Taoyuan Bald Cypress Marathon",
@@ -837,7 +797,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Wandan Red Bean Charity Marathon",
@@ -878,7 +838,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "6th Minister of Employment Cup Workers' Marathon",
@@ -917,7 +877,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mar Backyard Ultra 6",
@@ -959,7 +919,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "NS Run",
@@ -1001,7 +961,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified, Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Zeiss Smile Race",
@@ -1040,7 +1000,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "ASICS Running Program – Road to Tokyo Marathon 2027 (PB course)",
@@ -1118,7 +1078,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Peace Run",
@@ -1157,7 +1117,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Seo-gu Study Room Charity Run",
@@ -1196,7 +1156,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bath Run 2026",
@@ -1236,7 +1196,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Equine 9: Sarong Edition (EVENT POSTPONE to 28 NOV)",
@@ -1274,7 +1234,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ice-Watch Color the Night Run 2026",
@@ -1310,7 +1270,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "OG 8th Anniversary Run - Alor Setar",
@@ -1346,7 +1306,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "14th Ahn Jung-geun Peace Marathon",
@@ -1386,7 +1346,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Cheonan Hope Sharing Marathon",
@@ -1426,7 +1386,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Garmin Run Marathon Series – Taipei",
@@ -1466,7 +1426,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Jeongeup Community Market Marathon",
@@ -1505,7 +1465,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Love Seoul Marathon",
@@ -1545,7 +1505,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Saehan Media Marathon",
@@ -1585,7 +1545,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Tainan Autumn Marathon",
@@ -1625,7 +1585,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Wonju Chiak Marathon",
@@ -1665,7 +1625,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "500 Thailand",
@@ -1701,7 +1661,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "9th Gwangjin Mayor's Cup Athletics Meet",
@@ -1739,7 +1699,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Allianz Ayudhya World Run Thailand Series Nakhorn Nayok",
@@ -1778,7 +1738,7 @@
    "note": "Last held 30 Nov 2025. Next date not announced yet – if it runs again, expect it around November 2026.",
    "id": "8c319ab4e40a",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Amazing Thailand Marathon Bangkok",
@@ -1818,7 +1778,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Amazing Thailand Marathon Bangkok - Official Bangkok Capital City Marathon",
@@ -1897,7 +1857,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "IIB20 Medini Run 2026",
@@ -1936,7 +1896,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mercedes-Benz BR Jaya Walkathon - Muar",
@@ -1972,7 +1932,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Muar Half Marathon",
@@ -2012,7 +1972,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Oceanman Phuket",
@@ -2047,7 +2007,7 @@
    "note": "Last held 1 Dec 2024. Next date not announced yet – if it runs again, expect it around November 2026.",
    "id": "fa3b9ccff563",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Pos Malaysia Run",
@@ -2085,7 +2045,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Run for Wellness, Run for Negeri 2026 (EVENT POSTPONE TO 29 NOV 2026)",
@@ -2121,7 +2081,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 2nd Hertai Pilates Marathon",
@@ -2163,7 +2123,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 5th NTU Civil Engineering Cup Campus Run",
@@ -2203,7 +2163,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 800 Warriors Series – Jinshuiying Ultramarathon",
@@ -2241,7 +2201,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Hug Run",
@@ -2280,7 +2240,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Moak Mountain Trail Run",
@@ -2319,7 +2279,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Yu Gwan-sun Peace Marathon",
@@ -2358,7 +2318,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Zhuoshui River Zijin Marathon - Mingjian Station for Advanced Runners",
@@ -2398,7 +2358,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "23rd Han River Citizens Marathon",
@@ -2438,7 +2398,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "4th Garden Five Life Race",
@@ -2478,7 +2438,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Korea Marathon Association 2026 Gold Run",
@@ -2518,7 +2478,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Larian Amal Sunway-Rapid KL sempena sambutan Jubli Perak D.Y.M.M. Sultan Selangor",
@@ -2557,7 +2517,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Shanghai Sports Expo",
@@ -2595,7 +2555,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "1st Jeongeup Hometown Love Charity Marathon",
@@ -2634,7 +2594,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 2nd Taichung International Marathon",
@@ -2675,7 +2635,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 8th National Palace Museum Southern Branch Marathon",
@@ -2716,7 +2676,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Busan Bridge Marathon",
@@ -2755,7 +2715,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Daejeon Bomunsan Trail",
@@ -2794,7 +2754,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Hwang Young-cho Road Race",
@@ -2833,7 +2793,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Hwasun Dolmen Marathon",
@@ -2873,7 +2833,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 New Taipei Christmas Marathon Relay",
@@ -2911,7 +2871,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 OPEN!RUN",
@@ -2952,7 +2912,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Sanxing Annong River Marathon Carnival",
@@ -2993,7 +2953,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Taoyuan Half Marathon – Shimen Reservoir Maple",
@@ -3033,7 +2993,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 ZEPRO RUN National Half Marathon – Taipei",
@@ -3072,7 +3032,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "20th Yangsan National Half Marathon",
@@ -3112,7 +3072,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "26th Tamagawa Half Marathon",
@@ -3187,7 +3147,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Angkor Wat International Half Marathon",
@@ -3229,7 +3189,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "BMW Brunei International Half Marathon",
@@ -3267,7 +3227,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "BYD Singapore International Marathon presented by adidas",
@@ -3307,7 +3267,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Brunei Half Marathon BMW Edition",
@@ -3345,7 +3305,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Fukuoka International Marathon",
@@ -3383,7 +3343,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hofu Yomiuri Marathon",
@@ -3421,7 +3381,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hsinchu City Marathon",
@@ -3464,7 +3424,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified, Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kwasa Damansara X Sunsuria My Melody and Kuromi Runfest 2026",
@@ -3502,7 +3462,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Macau Galaxy Entertainment International Marathon",
@@ -3540,7 +3500,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Naha Marathon",
@@ -3568,17 +3528,19 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/naha-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/naha-marathon"
+    "https://worldsmarathons.com/marathon/naha-marathon",
+    "https://marathon-index.com/races/naha-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "fd118c824eb6",
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sesame Street Run  - Philippines",
@@ -3617,7 +3579,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Shanghai Marathon",
@@ -3660,7 +3622,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Shenzhen Marathon",
@@ -3738,7 +3700,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Thailand by UTMB",
@@ -3775,7 +3737,7 @@
    "note": "Last held 8 Dec 2024. Next date not announced yet – if it runs again, expect it around December 2026.",
    "id": "648a3592330e",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Vientiane International Marathon",
@@ -3813,7 +3775,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 3rd Jigong Cup Road Race – Yizhu",
@@ -3853,7 +3815,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Charity Run for Child-Headed Households",
@@ -3892,7 +3854,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Jiaoxi Hot Spring Marathon",
@@ -3933,7 +3895,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 ONE MORE RUN",
@@ -3973,7 +3935,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Seongnam Heritage Run",
@@ -4012,7 +3974,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Taiwan Sugar Charity Run",
@@ -4052,7 +4014,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Yonhap News Hanam International Trail Run Festival",
@@ -4092,7 +4054,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 tigerrun",
@@ -4132,7 +4094,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Akabane Year-End Marathon 2026 (Kita, Tokyo)",
@@ -4212,7 +4174,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "KOSAJ NEON RUN",
@@ -4250,7 +4212,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Langkawi International Half Marathon",
@@ -4290,7 +4252,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mt. Fuji International Marathon",
@@ -4328,7 +4290,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Challenge Race Tokyo 44 (JAAF certified)",
@@ -4400,7 +4362,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 12th Meinong Marathon",
@@ -4438,7 +4400,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Crocodile 40th Anniversary Marathon",
@@ -4479,7 +4441,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Kaohsiung Harbour City International Half Marathon",
@@ -4519,7 +4481,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Season Finale Marathon",
@@ -4559,7 +4521,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Tongxiao Pink Marathon",
@@ -4599,7 +4561,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Zhuoshui River Marathon – Zhushan",
@@ -4639,7 +4601,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "36th Jinju Marathon",
@@ -4680,7 +4642,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "4th Guoxing Deer Run",
@@ -4720,7 +4682,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "5th Bamseom Island Marathon",
@@ -4760,7 +4722,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Aspen-Klippa Penang Bridge International Marathon 2025",
@@ -4799,7 +4761,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Busan Geumjeong Fortress Trail",
@@ -4838,7 +4800,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Larian Semangat Johor",
@@ -4876,7 +4838,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mercedes-Benz BR Jaya Run 2026 - Kuching",
@@ -4914,7 +4876,46 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
+  },
+  {
+   "name": "Mt. Fuji Marathon",
+   "name_local": null,
+   "region": "East Asia",
+   "country": "Japan",
+   "city": "Kawaguchiko",
+   "race_date": "2026-12-13",
+   "date_tbd": false,
+   "distances": [
+    "Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/mount-fuji-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/mount-fuji-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "fe86ec935164",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-11-28",
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Nara Marathon",
@@ -4954,7 +4955,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "OG 8th Anniversary Run - Taiping",
@@ -4990,7 +4991,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Okinawa 100K Ultra Marathon",
@@ -5028,7 +5029,49 @@
    "note": "Last held 15 Dec 2024. Next date not announced yet – if it runs again, expect it around December 2026.",
    "id": "af91bd04eecb",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
+  },
+  {
+   "name": "Penang Bridge Marathon",
+   "name_local": null,
+   "region": "Southeast Asia",
+   "country": "Malaysia",
+   "city": "Penang",
+   "race_date": "2026-12-13",
+   "date_tbd": false,
+   "distances": [
+    "10K",
+    "Half Marathon",
+    "Marathon",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/penang-bridge-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/penang-bridge-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "9bd321c70d99",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-11-28",
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Photak Marathon",
@@ -5066,7 +5109,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "SUNSET COLOUR RUN",
@@ -5104,7 +5147,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sabah Half Marathon",
@@ -5144,7 +5187,7 @@
    "popularity_flag": true,
    "popularity_reason": "Sold Out",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Scenic Marathon Nakhon Phanom",
@@ -5183,7 +5226,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Challenge Race Osaka 6 (JAAF certified)",
@@ -5261,7 +5304,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Taipei 5K Challenge – December",
@@ -5299,7 +5342,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Angkor Wat Indochine Marathon Powered by Viettel",
@@ -5339,7 +5382,7 @@
    "note": "Last held 20 Dec 2024. Next date not announced yet – if it runs again, expect it around December 2026.",
    "id": "21789f9360b5",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 2nd Food Safety Cup Marathon",
@@ -5380,7 +5423,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 4th Shunze Temple Champion Run",
@@ -5422,7 +5465,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Geumsan Year-End Free Invitation Marathon Festival",
@@ -5462,7 +5505,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Taipei Marathon Christmas Breakfast Run",
@@ -5500,7 +5543,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Taipei–Yilan Highway Ultramarathon",
@@ -5539,7 +5582,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tama Sub-Full Marathon 2026",
@@ -5615,7 +5658,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Nankunshen Marathon",
@@ -5656,7 +5699,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Tainan Fucheng International Half Marathon",
@@ -5696,7 +5739,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Taipei Marathon",
@@ -5739,7 +5782,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified, Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Awaken Bangkok Midnight Marathon",
@@ -5776,7 +5819,7 @@
    "note": "Last held 21 Dec 2025. Next date not announced yet – if it runs again, expect it around December 2026.",
    "id": "68ac0890c5ee",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok Midnight Marathon",
@@ -5814,7 +5857,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangsaen21",
@@ -5852,7 +5895,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chiang Mai Marathon",
@@ -5894,7 +5937,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Guangzhou Marathon",
@@ -5932,7 +5975,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kakogawa Year-End Running High 2026",
@@ -6011,7 +6054,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "OG 8th Anniversary Run - Ipoh",
@@ -6047,7 +6090,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Challenge Race Toyosu 18 (JAAF certified)",
@@ -6122,7 +6165,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Drink Sport Run – Cocktail Fun Run",
@@ -6160,7 +6203,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "12th Nissan Stadium 5-Hour Relay Marathon",
@@ -6219,8 +6262,8 @@
    "surface": "Road",
    "cost_original": "NT$270–1,300",
    "cost_currency": "TWD",
-   "cost_cad": 11.67,
-   "cost_cad_max": 56.18,
+   "cost_cad": 11.66,
+   "cost_cad_max": 56.13,
    "reg_open_date": "2026-08-06",
    "reg_close_date": "2026-12-05",
    "reg_state_raw": "12-05截止",
@@ -6240,7 +6283,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Kaohsiung Metro Christmas Charity Run",
@@ -6279,7 +6322,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Green Park Marathon 2026 in Kanagawa – Charity Run",
@@ -6396,7 +6439,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2026 Fukuyama Year-End Marathon",
@@ -6477,7 +6520,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Gyeongju Tongpo Trail",
@@ -6516,7 +6559,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "OG 8th Anniversary Run - Bukit Mertajam",
@@ -6552,7 +6595,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Shenzhen100  Mountain Running Race",
@@ -6590,7 +6633,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Showa Kinen Park Winter Marathon Festival",
@@ -6702,7 +6745,7 @@
    "note": "Last held 31 Dec 2024. Next date not announced yet – if it runs again, expect it around December 2026.",
    "id": "cfa4dcba64fd",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Year-End Final Run Marathon 2026 (Senju Arakawa)",
@@ -6815,7 +6858,7 @@
    "note": "Last held 1 Jan 2026. Next date not announced yet – if it runs again, expect it around December 2026.",
    "id": "344d90d56bda",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Photos for participants Marathon in Cambodia",
@@ -6853,7 +6896,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 11th New Year Sunrise Run",
@@ -6893,7 +6936,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Pingtung Dawn Run",
@@ -6933,7 +6976,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Guangdong-Hong Kong-Macao Greater Bay Area Women's Half Marathon",
@@ -6971,7 +7014,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Year Resolution Charity Run 2027",
@@ -7009,7 +7052,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "RUN THE TRACK Shanghai F1 Half Marathon",
@@ -7047,7 +7090,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Brunei Run",
@@ -7085,7 +7128,7 @@
    "note": "Last held 3 Jan 2026. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "e4fb0f0ba7d9",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "China-Myanmar Ruili-Muse Cross-Border Half Marathon",
@@ -7123,7 +7166,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Year Run 2027 - Alor Setar",
@@ -7159,7 +7202,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "19th National New Year Bare-Chest Marathon",
@@ -7198,7 +7241,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 New Taipei Metropolitan International Half Marathon",
@@ -7238,7 +7281,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 SUPERACE Wild Horse Trail Series – Winter",
@@ -7277,7 +7320,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bingdian Tainan International Marathon",
@@ -7315,7 +7358,7 @@
    "note": "Last held 5 Jan 2025. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "7e7e636b7309",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "UNICEF Charity Run Half Marathon & 10km",
@@ -7353,7 +7396,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Vasaloppet China Ski Festival",
@@ -7388,7 +7431,7 @@
    "note": "Last held 4 Jan 2026. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "b3a1643f421a",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "16 Sierra Candytopia Run",
@@ -7426,7 +7469,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 9th Long Hu Feng Trail Race",
@@ -7466,7 +7509,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kaohsiung Fubon Marathon",
@@ -7507,7 +7550,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Khao Yai Marathon",
@@ -7546,7 +7589,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Khon Kaen International Marathon",
@@ -7584,7 +7627,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "OG NIGHT RUSH 2027",
@@ -7620,7 +7663,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Southville City RoboRun 7KM Powered by Mah Sing (EVENT POSTPONED TO 9 JAN 2027)",
@@ -7658,7 +7701,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Challenge Race Fukuoka 3",
@@ -7731,7 +7774,7 @@
    "note": "Last held 11 Jan 2025. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "e06d98f852fe",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 KMA New Year Winter Marathon",
@@ -7771,7 +7814,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Kaohsiung Fubon Marathon – Day 2",
@@ -7810,7 +7853,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 SPIL Half Marathon",
@@ -7850,7 +7893,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Yilan Four Seasons Twin Reefs Marathon",
@@ -7891,7 +7934,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "21st Yeosu Ocean Marathon",
@@ -7932,7 +7975,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bali Mountain Marathon",
@@ -7970,7 +8013,7 @@
    "note": "Last held 11 Jan 2026. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "840ddf2dd939",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok Marathon",
@@ -8012,7 +8055,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "C&D Xiamen Marathon",
@@ -8054,7 +8097,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Cebu Marathon",
@@ -8094,7 +8137,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chinese New Year Run 2027",
@@ -8133,7 +8176,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chongqing Marathon",
@@ -8171,7 +8214,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Johor Bahru City Half Marathon 2027",
@@ -8211,7 +8254,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kuching Half Marathon 2027 Powered By Ultron",
@@ -8251,7 +8294,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Year Run 2027 - Seri Manjung",
@@ -8287,7 +8330,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Standard Chartered Taipei Charity Marathon",
@@ -8331,7 +8374,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified, Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tokyo New Year Half Marathon",
@@ -8370,7 +8413,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ultra Trail Chiang Mai - UTCM",
@@ -8409,7 +8452,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Yodogawa Eco Marathon 2027 New Year Special",
@@ -8486,7 +8529,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "18th Tokyo Akabane Half Marathon",
@@ -8545,8 +8588,8 @@
    "surface": "Road",
    "cost_original": "¥5,000–20,000",
    "cost_currency": "JPY",
-   "cost_cad": 44.7,
-   "cost_cad_max": 178.82,
+   "cost_cad": 44.65,
+   "cost_cad_max": 178.6,
    "reg_open_date": null,
    "reg_close_date": null,
    "reg_state_raw": "報名時間未定",
@@ -8567,7 +8610,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Mizuno Marathon Relay",
@@ -8605,7 +8648,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Taichung Metropolitan International Half Marathon",
@@ -8646,7 +8689,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "45th Seto Inland Sea Turtle Full Marathon",
@@ -8725,7 +8768,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "EastWest Dream Run - Clark",
@@ -8761,7 +8804,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Guangzhou 100",
@@ -8798,7 +8841,7 @@
    "note": "Last held 18 Jan 2026. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "b03beecbd58e",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ho Chi Minh City Marathon",
@@ -8838,7 +8881,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "IEM Engineer's Run Sarawak 2026 (EVENT POSTPONED TO 17 JAN 2027)",
@@ -8874,7 +8917,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ishigaki Island Marathon",
@@ -8911,7 +8954,7 @@
    "note": "Last held 19 Jan 2025. Next date not announced yet – if it runs again, expect it around January 2027.",
    "id": "56c0ac86dc36",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kinmen Marathon",
@@ -8950,7 +8993,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Lactacyd Women's Run PH - Davao",
@@ -8986,7 +9029,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Merchandise Kota Kinabalu Marathon 2027",
@@ -9025,7 +9068,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Nasi Lemak New Year Run 2027",
@@ -9061,7 +9104,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Year Run 2027 - Ipoh",
@@ -9097,7 +9140,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Standard Chartered Hong Kong Marathon",
@@ -9143,7 +9186,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Standard Chartered Hong Kong Marathon",
@@ -9183,7 +9226,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tainan International Marathon",
@@ -9222,7 +9265,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Challenge Race Nagoya 1 (JAAF certified)",
@@ -9294,7 +9337,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "tACbo Run - Manila Half Marathon",
@@ -9332,7 +9375,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "19th Arakawa Half Marathon & 30km Presented by BOOST",
@@ -9389,8 +9432,8 @@
    "surface": "Road",
    "cost_original": "NT$1,200–2,700",
    "cost_currency": "TWD",
-   "cost_cad": 51.86,
-   "cost_cad_max": 116.68,
+   "cost_cad": 51.81,
+   "cost_cad_max": 116.57,
    "reg_open_date": "2026-05-29",
    "reg_close_date": "2026-12-23",
    "reg_state_raw": "12-23截止",
@@ -9410,7 +9453,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Polar Bear Marathon",
@@ -9450,7 +9493,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Akabane New Year Marathon 2027 (Kita, Tokyo)",
@@ -9531,7 +9574,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Buriram Marathon Presented by Chang Mineral",
@@ -9608,7 +9651,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 9th Taichung IT Cup Charity Marathon",
@@ -9649,7 +9692,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Jianshi Smangus King's Road Ultramarathon",
@@ -9687,7 +9730,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bintulu Half Marathon 2027",
@@ -9727,7 +9770,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "BougeBouge Quebec",
@@ -9766,7 +9809,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Year Run 2027 - Taiping",
@@ -9802,7 +9845,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tokyo Challenge Marathon 2027 (JAAF certified)",
@@ -9880,7 +9923,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Ang Pau Run",
@@ -9918,7 +9961,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Qionglin Run Carnival",
@@ -9957,7 +10000,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Winter Training Marathon",
@@ -9997,7 +10040,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "8th Chiba Marathon Festa",
@@ -10077,7 +10120,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hua Hin Adventure Race & Festival",
@@ -10113,7 +10156,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Year Run 2027 - Sungai Petani",
@@ -10149,7 +10192,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "16th Jonanjima Haneda Marathon",
@@ -10211,8 +10254,8 @@
    "surface": "Road",
    "cost_original": "NT$300–1,350",
    "cost_currency": "TWD",
-   "cost_cad": 12.96,
-   "cost_cad_max": 58.34,
+   "cost_cad": 12.95,
+   "cost_cad_max": 58.29,
    "reg_open_date": "2026-08-12",
    "reg_close_date": "2026-12-15",
    "reg_state_raw": "12-15截止",
@@ -10232,7 +10275,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Pyeongchang Daegwallyeong Bare-Chest Marathon",
@@ -10271,7 +10314,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "55th Tatsuno Ume to Shio no Ka Marathon",
@@ -10348,7 +10391,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Osaka Half Marathon",
@@ -10386,7 +10429,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Osaka International Women's Marathon",
@@ -10427,7 +10470,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Osaka Women’s Marathon",
@@ -10503,7 +10546,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 79th Kagawa Marugame International Half Marathon",
@@ -10543,7 +10586,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "38th Asahi City Iioka Shiosai Marathon",
@@ -10742,7 +10785,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Borneo Half Marathon",
@@ -10779,7 +10822,7 @@
    "note": "Last held 8 Feb 2026. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "0858cf2762f9",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ehime Marathon",
@@ -10819,7 +10862,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ehime Marathon",
@@ -10856,7 +10899,7 @@
    "note": "Last held 9 Feb 2025. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "c46a2cdc9349",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "First Half Half Marathon",
@@ -10894,7 +10937,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kagawa Marugame International Half Marathon",
@@ -10934,7 +10977,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sanur Bali International Half Marathon",
@@ -10972,7 +11015,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Yukon Arctic Ultra",
@@ -11010,7 +11053,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "11th Kashiwanoha Park Marathon",
@@ -11090,7 +11133,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Akabane Marathon (Kita, Tokyo)",
@@ -11146,8 +11189,8 @@
    "surface": "Road",
    "cost_original": "NT$500–1,400",
    "cost_currency": "TWD",
-   "cost_cad": 21.61,
-   "cost_cad_max": 60.5,
+   "cost_cad": 21.59,
+   "cost_cad_max": 60.45,
    "reg_open_date": "2026-07-10",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -11167,7 +11210,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Choco Run",
@@ -11206,7 +11249,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Kobe Valentine Love Run",
@@ -11362,7 +11405,7 @@
    "note": "Last held 15 Feb 2026. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "f0bac9c47222",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "65th Nobeoka Nishi-Nippon Marathon",
@@ -11474,7 +11517,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Doraemon Run Manila",
@@ -11509,7 +11552,7 @@
    "note": "Last held 15 Feb 2026. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "2ff3b1c8a26f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Goral Trail - Pang Mapha",
@@ -11547,7 +11590,7 @@
    "note": "Last held 16 Feb 2025. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "9a6391572d8f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hypothermic Half Marathon - Halifax",
@@ -11585,7 +11628,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "KIX Senshu International Marathon",
@@ -11623,7 +11666,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kumamoto Castle Marathon",
@@ -11660,7 +11703,7 @@
    "note": "Last held 16 Feb 2025. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "76d826720d5f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Okinawa Marathon",
@@ -11697,7 +11740,7 @@
    "note": "Held in 18 Feb 2024, 16 Feb 2025. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "775fdf957b1f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TriFactor Triathlon Philippines (Subic Bay)",
@@ -11732,7 +11775,7 @@
    "note": "Last held 16 Feb 2025. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "0081cb18db5e",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 CTAU Ultramarathon Series - Final Stop: Taipei Ultramarathon",
@@ -11749,8 +11792,8 @@
    "surface": "Road",
    "cost_original": "NT$1,900–6,000",
    "cost_currency": "TWD",
-   "cost_cad": 82.11,
-   "cost_cad_max": 259.28,
+   "cost_cad": 82.03,
+   "cost_cad_max": 259.06,
    "reg_open_date": "2026-11-04",
    "reg_close_date": "2027-01-18",
    "reg_state_raw": "01-18截止",
@@ -11770,7 +11813,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Hope Youth Run",
@@ -11811,7 +11854,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 KMA Cheongju Musimcheon Today Marathon",
@@ -11852,7 +11895,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "23rd Miryang Arirang Marathon",
@@ -11892,7 +11935,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "31st Okinawa Marathon 2027",
@@ -11950,8 +11993,8 @@
    "surface": "Road",
    "cost_original": "NT$600–3,000",
    "cost_currency": "TWD",
-   "cost_cad": 25.93,
-   "cost_cad_max": 129.64,
+   "cost_cad": 25.91,
+   "cost_cad_max": 129.53,
    "reg_open_date": "2026-07-01",
    "reg_close_date": "2027-01-21",
    "reg_state_raw": "01-21截止",
@@ -11971,7 +12014,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 KMA Cheongju Musimcheon Today Marathon",
@@ -12012,7 +12055,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Morning Wheat Marathon",
@@ -12032,8 +12075,8 @@
    "surface": "Road",
    "cost_original": "NT$550–900",
    "cost_currency": "TWD",
-   "cost_cad": 23.77,
-   "cost_cad_max": 38.89,
+   "cost_cad": 23.75,
+   "cost_cad_max": 38.86,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2026-11-30",
    "reg_state_raw": "11-30截止",
@@ -12053,7 +12096,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Okinawa Marathon",
@@ -12093,7 +12136,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Riverside Sakae Drum Marathon",
@@ -12154,8 +12197,8 @@
    "surface": "Road",
    "cost_original": "NT$450–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 19.45,
-   "cost_cad_max": 47.54,
+   "cost_cad": 19.43,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-08-28",
    "reg_close_date": "2027-01-21",
    "reg_state_raw": "01-21截止",
@@ -12175,7 +12218,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Wujie Zouwang Run Carnival",
@@ -12215,7 +12258,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "AVOHK Gammon China Coast Marathon",
@@ -12254,7 +12297,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "China Coast Marathon and Half Marathon",
@@ -12293,7 +12336,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Daegu Marathon",
@@ -12330,7 +12373,7 @@
    "note": "Last held 22 Feb 2026. Next date not announced yet – if it runs again, expect it around February 2027.",
    "id": "8a0a4326cfa3",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kitakyushu Marathon",
@@ -12368,7 +12411,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kyoto Marathon",
@@ -12413,7 +12456,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ohme-Hochi 30km Road Race & 10km",
@@ -12449,7 +12492,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Vangvieng Half marathon",
@@ -12487,7 +12530,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Dahu Strawberry Festival Marathon",
@@ -12507,8 +12550,8 @@
    "surface": "Road",
    "cost_original": "NT$750–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 32.41,
-   "cost_cad_max": 47.54,
+   "cost_cad": 32.38,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -12528,7 +12571,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Gaoshu Liudui Marathon",
@@ -12548,8 +12591,8 @@
    "surface": "Road",
    "cost_original": "NT$600–1,200",
    "cost_currency": "TWD",
-   "cost_cad": 25.93,
-   "cost_cad_max": 51.86,
+   "cost_cad": 25.91,
+   "cost_cad_max": 51.81,
    "reg_open_date": "2026-08-15",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -12569,7 +12612,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "ASICS Run 2027",
@@ -12608,7 +12651,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Blue River Marathon 2027 in Kanagawa – Charity Run",
@@ -12690,7 +12733,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Run10Sejong National 10K Race",
@@ -12729,7 +12772,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "10th Fenqihu Dahua Highway 100K Challenge",
@@ -12768,7 +12811,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "11th Wildfire Prevention Seoul Marathon",
@@ -12809,7 +12852,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Changhua Kiwanis Cup National Marathon and Family Run",
@@ -12829,8 +12872,8 @@
    "surface": "Road",
    "cost_original": "NT$240–1,500",
    "cost_currency": "TWD",
-   "cost_cad": 10.37,
-   "cost_cad_max": 64.82,
+   "cost_cad": 10.36,
+   "cost_cad_max": 64.76,
    "reg_open_date": "2026-09-22",
    "reg_close_date": "2027-01-31",
    "reg_state_raw": "01-31截止",
@@ -12850,7 +12893,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Gyeonggi Suwon International Half Marathon",
@@ -12890,7 +12933,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Jeongeup Donghak Marathon",
@@ -12931,7 +12974,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Soja Kibiji Marathon",
@@ -12990,7 +13033,7 @@
    "surface": "Road",
    "cost_original": "NT$2,000",
    "cost_currency": "TWD",
-   "cost_cad": 86.43,
+   "cost_cad": 86.35,
    "cost_cad_max": null,
    "reg_open_date": "2026-10-15",
    "reg_close_date": "2026-12-31",
@@ -13011,7 +13054,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Togane Kujukuri Surfing Half Marathon",
@@ -13208,7 +13251,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Daegu Marathon",
@@ -13250,7 +13293,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "NK Nongkhai Marathon",
@@ -13289,7 +13332,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Osaka Marathon",
@@ -13306,8 +13349,8 @@
    "surface": "Road",
    "cost_original": "¥1,000–20,000",
    "cost_currency": "JPY",
-   "cost_cad": 8.94,
-   "cost_cad_max": 178.82,
+   "cost_cad": 8.93,
+   "cost_cad_max": 178.6,
    "reg_open_date": null,
    "reg_close_date": null,
    "reg_state_raw": "報名時間未定",
@@ -13318,11 +13361,14 @@
    "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13187",
    "source_urls": [
     "https://running.biji.co/index.php?q=competition&act=info&cid=13187",
+    "https://marathon-index.com/races/osaka-half-marathon/",
     "https://worldsmarathons.com/marathon/osaka-marathon",
+    "https://marathon-index.com/races/osaka-marathon/",
     "https://www.aims-worldrunning.org/races/874.html"
    ],
    "sources": [
     "運動筆記",
+    "Marathon Index",
     "World's Marathons",
     "AIMS"
    ],
@@ -13332,7 +13378,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified, Lottery Entry",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Thailand Swimathon",
@@ -13368,7 +13414,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 MTN Independence Movement Day Marathon",
@@ -13408,7 +13454,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "40th Uminonakamichi Harukaze Marathon",
@@ -13527,7 +13573,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Bucheon International 10K Road Race",
@@ -13566,7 +13612,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Donghe Valencia Orange Marathon",
@@ -13606,7 +13652,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Muju Firefly Half Marathon",
@@ -13646,7 +13692,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Rotary Charity Run",
@@ -13665,8 +13711,8 @@
    "surface": "Road",
    "cost_original": "NT$750–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 32.41,
-   "cost_cad_max": 47.54,
+   "cost_cad": 32.38,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2027-01-15",
    "reg_state_raw": "01-15截止",
@@ -13686,7 +13732,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 ZEPRO RUN National Half Marathon – New Taipei",
@@ -13705,8 +13751,8 @@
    "surface": "Road",
    "cost_original": "NT$980–2,080",
    "cost_currency": "TWD",
-   "cost_cad": 42.35,
-   "cost_cad_max": 89.88,
+   "cost_cad": 42.31,
+   "cost_cad_max": 89.81,
    "reg_open_date": "2026-11-17",
    "reg_close_date": "2026-12-23",
    "reg_state_raw": "12-23截止",
@@ -13726,7 +13772,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "38th Oka no Sato Meisui Marathon",
@@ -13922,7 +13968,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Nanshan Taipei Freeway Marathon",
@@ -13940,8 +13986,8 @@
    "surface": "Road",
    "cost_original": "NT$1,100–1,300",
    "cost_currency": "TWD",
-   "cost_cad": 47.54,
-   "cost_cad_max": 56.18,
+   "cost_cad": 47.49,
+   "cost_cad_max": 56.13,
    "reg_open_date": "2026-11-10",
    "reg_close_date": "2027-01-07",
    "reg_state_raw": "01-07截止",
@@ -13963,7 +14009,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tainan Half Marathon",
@@ -14005,7 +14051,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tokyo Marathon",
@@ -14048,7 +14094,7 @@
    "popularity_flag": true,
    "popularity_reason": "World Marathon Major, AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Vientiane International Half Marathon",
@@ -14086,7 +14132,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Women Run 10km Phnom Penh",
@@ -14125,7 +14171,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 2nd Kapok Blossom Half Marathon",
@@ -14165,7 +14211,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Dajia Mazu Bobi Run",
@@ -14182,8 +14228,8 @@
    "surface": "Road",
    "cost_original": "NT$380–800",
    "cost_currency": "TWD",
-   "cost_cad": 16.42,
-   "cost_cad_max": 34.57,
+   "cost_cad": 16.41,
+   "cost_cad_max": 34.54,
    "reg_open_date": "2026-10-15",
    "reg_close_date": "2027-02-14",
    "reg_state_raw": "02-14截止",
@@ -14203,7 +14249,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Geumsan Ginseng Wellbeing Marathon",
@@ -14243,7 +14289,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Hualien Pacific Waves Half Marathon",
@@ -14282,7 +14328,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "21st Changnyeong Bugok Hot Spring Marathon",
@@ -14322,7 +14368,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Women's Run Half Marathon PH - Manila",
@@ -14360,7 +14406,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "10th Ishinomaki Reconstruction Marathon",
@@ -14482,7 +14528,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Fengshan Three Schools Trail Marathon",
@@ -14501,8 +14547,8 @@
    "surface": "Trail",
    "cost_original": "NT$700–1,450",
    "cost_currency": "TWD",
-   "cost_cad": 30.25,
-   "cost_cad_max": 62.66,
+   "cost_cad": 30.22,
+   "cost_cad_max": 62.6,
    "reg_open_date": "2026-10-18",
    "reg_close_date": "2026-12-01",
    "reg_state_raw": "原2027/03/07因故延期至2027/03/14",
@@ -14522,7 +14568,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Gaomei Wetlands Marathon",
@@ -14542,8 +14588,8 @@
    "surface": "Road",
    "cost_original": "NT$750–1,200",
    "cost_currency": "TWD",
-   "cost_cad": 32.41,
-   "cost_cad_max": 51.86,
+   "cost_cad": 32.38,
+   "cost_cad_max": 51.81,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -14563,7 +14609,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 National Geographic Run for Earth",
@@ -14582,8 +14628,8 @@
    "surface": "Road",
    "cost_original": "NT$650–1,690",
    "cost_currency": "TWD",
-   "cost_cad": 28.09,
-   "cost_cad_max": 73.03,
+   "cost_cad": 28.06,
+   "cost_cad_max": 72.97,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2027-01-07",
    "reg_state_raw": "01-07截止",
@@ -14603,7 +14649,7 @@
    "popularity_flag": true,
    "popularity_reason": "Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Pomelo Blossom Run – Madou Morning Run",
@@ -14621,8 +14667,8 @@
    "surface": "Road",
    "cost_original": "NT$890–1,090",
    "cost_currency": "TWD",
-   "cost_cad": 38.46,
-   "cost_cad_max": 47.1,
+   "cost_cad": 38.43,
+   "cost_cad_max": 47.06,
    "reg_open_date": "2026-08-26",
    "reg_close_date": "2027-02-01",
    "reg_state_raw": "原2027/3/14因故延期至2027/3/21",
@@ -14642,7 +14688,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Shizuoka Marathon",
@@ -14681,7 +14727,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "28th Hita Hinamatsuri Marathon",
@@ -14760,7 +14806,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "36th Haruna Ume Marathon (Takasaki)",
@@ -14844,6 +14890,44 @@
    "last_seen_date": "2026-11-26"
   },
   {
+   "name": "Bangkok 10",
+   "name_local": null,
+   "region": "Southeast Asia",
+   "country": "Thailand",
+   "city": "Bangkok",
+   "race_date": "2027-03-14",
+   "date_tbd": false,
+   "distances": [
+    "Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/bangkok-10",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/bangkok-10"
+   ],
+   "sources": [
+    "World's Marathons"
+   ],
+   "note": null,
+   "id": "861df73982dc",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-11-28",
+   "last_seen_date": "2026-11-28"
+  },
+  {
    "name": "Nagoya Women’s Marathon",
    "name_local": "2027 名古屋女子馬拉松",
    "region": "East Asia",
@@ -14872,11 +14956,13 @@
     "https://running.biji.co/index.php?q=competition&act=info&cid=13246",
     "https://worldsmarathons.com/marathon/nagoya-city-marathon",
     "https://worldsmarathons.com/marathon/nagoya-womens-marathon",
+    "https://marathon-index.com/races/nagoya-womens-marathon/",
     "https://www.aims-worldrunning.org/races/672.html"
    ],
    "sources": [
     "運動筆記",
     "World's Marathons",
+    "Marathon Index",
     "AIMS"
    ],
    "note": null,
@@ -14885,7 +14971,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Niigata Half Marathon 2027",
@@ -14961,7 +15047,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tottori Marathon 2027",
@@ -15036,7 +15122,7 @@
    "note": "Last held 15 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "05504fffaba7",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Yodogawa Marathon & Walk 2027",
@@ -15116,7 +15202,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 11th Pohang Steel Marathon",
@@ -15155,7 +15241,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Action Asia X-Trail Taiwan",
@@ -15190,7 +15276,7 @@
    "note": "Last held 21 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "9afe925e9228",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "KBZ Community 10-mile Run",
@@ -15225,7 +15311,7 @@
    "note": "Last held 21 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "1df794643593",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "12th Kuki Marathon",
@@ -15304,7 +15390,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Dah Ya Pineapple Marathon",
@@ -15323,8 +15409,8 @@
    "surface": "Road",
    "cost_original": "NT$950–1,000",
    "cost_currency": "TWD",
-   "cost_cad": 41.05,
-   "cost_cad_max": 43.21,
+   "cost_cad": 41.02,
+   "cost_cad_max": 43.18,
    "reg_open_date": "2026-10-16",
    "reg_close_date": "2027-01-08",
    "reg_state_raw": "01-08截止",
@@ -15344,7 +15430,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Jiji Zhuoshui River International Half Marathon",
@@ -15363,8 +15449,8 @@
    "surface": "Road",
    "cost_original": "NT$700–1,000",
    "cost_currency": "TWD",
-   "cost_cad": 30.25,
-   "cost_cad_max": 43.21,
+   "cost_cad": 30.22,
+   "cost_cad_max": 43.18,
    "reg_open_date": "2026-10-15",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -15384,7 +15470,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Seoul Marathon",
@@ -15423,7 +15509,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "37th Kumagaya Sakura Marathon",
@@ -15500,7 +15586,7 @@
    "note": "Last held 22 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "05d3e7804fff",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chongqing International Marathon",
@@ -15539,7 +15625,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Da Nang Marathon",
@@ -15580,7 +15666,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Dalat Ultra Trail",
@@ -15618,7 +15704,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Danang International Marathon",
@@ -15658,7 +15744,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hakusan Asagao Marathon 2027",
@@ -15737,7 +15823,7 @@
    "note": "Last held 22 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "51db7b92c311",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Miri Marathon",
@@ -15776,7 +15862,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Taipei City Wan Jin Shi Marathon",
@@ -15817,7 +15903,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified, Popular on 運動筆記",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Seoul Marathon",
@@ -15861,7 +15947,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Wuxi marathon",
@@ -15898,7 +15984,7 @@
    "note": "Last held 23 Mar 2025. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "795896ac48ab",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "12th Kashiwa-no-Ha Haru-ran Run Marathon",
@@ -15957,7 +16043,7 @@
    "surface": "Road",
    "cost_original": "NT$2,500",
    "cost_currency": "TWD",
-   "cost_cad": 108.03,
+   "cost_cad": 107.94,
    "cost_cad_max": null,
    "reg_open_date": "2026-07-09",
    "reg_close_date": "2027-01-21",
@@ -15978,7 +16064,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Pomelo Blossom Half Marathon – Ruisui Night Run",
@@ -15996,8 +16082,8 @@
    "surface": "Road",
    "cost_original": "NT$890–1,090",
    "cost_currency": "TWD",
-   "cost_cad": 38.46,
-   "cost_cad_max": 47.1,
+   "cost_cad": 38.43,
+   "cost_cad_max": 47.06,
    "reg_open_date": "2026-08-20",
    "reg_close_date": "2027-02-12",
    "reg_state_raw": "02-12截止",
@@ -16017,7 +16103,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 World Vision Taiwan Global 6K for Water",
@@ -16034,8 +16120,8 @@
    "surface": "Road",
    "cost_original": "NT$700–850",
    "cost_currency": "TWD",
-   "cost_cad": 30.25,
-   "cost_cad_max": 36.73,
+   "cost_cad": 30.22,
+   "cost_cad_max": 36.7,
    "reg_open_date": "2026-10-19",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -16055,7 +16141,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "X-WATERS Thailand",
@@ -16091,7 +16177,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "19th Shimanto River Sakura Marathon",
@@ -16148,8 +16234,8 @@
    "surface": "Road",
    "cost_original": "NT$700–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 30.25,
-   "cost_cad_max": 47.54,
+   "cost_cad": 30.22,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-10-30",
    "reg_close_date": "2027-01-24",
    "reg_state_raw": "01-24截止",
@@ -16169,7 +16255,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Fukui Sakura Marathon",
@@ -16208,7 +16294,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Jiang Ai Homeland Charity Run",
@@ -16228,8 +16314,8 @@
    "surface": "Road",
    "cost_original": "NT$600–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 25.93,
-   "cost_cad_max": 47.54,
+   "cost_cad": 25.91,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "原2027/03/21因故延期至2027/03/28",
@@ -16249,7 +16335,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 SUPERACE Wild Horse Trail Series – Spring",
@@ -16266,7 +16352,7 @@
    "surface": "Trail",
    "cost_original": "NT$2,500",
    "cost_currency": "TWD",
-   "cost_cad": 108.03,
+   "cost_cad": 107.94,
    "cost_cad_max": null,
    "reg_open_date": "2026-07-09",
    "reg_close_date": "2027-01-21",
@@ -16287,7 +16373,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Sea Breeze Marathon",
@@ -16307,8 +16393,8 @@
    "surface": "Road",
    "cost_original": "NT$800–1,500",
    "cost_currency": "TWD",
-   "cost_cad": 34.57,
-   "cost_cad_max": 64.82,
+   "cost_cad": 34.54,
+   "cost_cad_max": 64.76,
    "reg_open_date": "2026-09-21",
    "reg_close_date": "2027-01-29",
    "reg_state_raw": "01-29截止",
@@ -16328,7 +16414,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Shengang Kiwanis National Charity Marathon",
@@ -16369,7 +16455,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Taipei Tech Cup Earth Charity Run",
@@ -16388,8 +16474,8 @@
    "surface": "Road",
    "cost_original": "NT$950–1,150",
    "cost_currency": "TWD",
-   "cost_cad": 41.05,
-   "cost_cad_max": 49.7,
+   "cost_cad": 41.02,
+   "cost_cad_max": 49.65,
    "reg_open_date": "2026-11-06",
    "reg_close_date": "2027-02-15",
    "reg_state_raw": "02-15截止",
@@ -16409,7 +16495,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "26th Hapcheon Cherry Blossom Marathon",
@@ -16450,7 +16536,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "34th 3.15 Marathon (Changwon)",
@@ -16489,7 +16575,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "3rd Yeonggwang Gwangpung Marathon",
@@ -16529,7 +16615,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Jeju MBC International Peace Marathon",
@@ -16567,7 +16653,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Naniwa Yodogawa Marathon 2027",
@@ -16642,7 +16728,7 @@
    "note": "Last held 29 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
    "id": "6dfa0c984cd0",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sihanoukville International Half Marathon",
@@ -16682,7 +16768,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tawau City Half Marathon 2027",
@@ -16722,7 +16808,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Yilan Zhongshan Fragrance Festival Run",
@@ -16741,8 +16827,8 @@
    "surface": "Road",
    "cost_original": "NT$350–1,090",
    "cost_currency": "TWD",
-   "cost_cad": 15.12,
-   "cost_cad_max": 47.1,
+   "cost_cad": 15.11,
+   "cost_cad_max": 47.06,
    "reg_open_date": "2026-09-24",
    "reg_close_date": "2027-02-17",
    "reg_state_raw": "原2027/03/20因故改期至2026/04/03",
@@ -16762,7 +16848,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "38th Tsubame Sakura Marathon",
@@ -16842,7 +16928,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Yeongju Sobaeksan Marathon",
@@ -16883,7 +16969,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "42nd Yaizu Minato Marathon",
@@ -16961,7 +17047,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "EastWest Dream Run - Davao",
@@ -16996,7 +17082,7 @@
    "note": "Last held 6 Apr 2025. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "f42cc8e18d82",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Merchandise Cybercity Half Marathon 2027",
@@ -17035,7 +17121,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Singapore T100 Triathlon",
@@ -17070,7 +17156,7 @@
    "note": "Last held 6 Apr 2025. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "42294590e466",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "16th Yangcheon Marathon",
@@ -17110,7 +17196,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 8th BC Taiwan Charity Run",
@@ -17151,7 +17237,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Break Your BMI Run",
@@ -17169,8 +17255,8 @@
    "surface": "Road",
    "cost_original": "NT$900–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 38.89,
-   "cost_cad_max": 47.54,
+   "cost_cad": 38.86,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-03-21",
    "reg_close_date": "2027-02-14",
    "reg_state_raw": "02-14截止",
@@ -17190,7 +17276,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Sinphar Yilan Marathon",
@@ -17210,8 +17296,8 @@
    "surface": "Road",
    "cost_original": "NT$300–1,150",
    "cost_currency": "TWD",
-   "cost_cad": 12.96,
-   "cost_cad_max": 49.7,
+   "cost_cad": 12.95,
+   "cost_cad_max": 49.65,
    "reg_open_date": "2026-11-02",
    "reg_close_date": "2026-12-15",
    "reg_state_raw": "12-15截止",
@@ -17231,7 +17317,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hong Kong Five Peaks",
@@ -17266,7 +17352,7 @@
    "note": "Last held 11 Apr 2026. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "51a57727eac5",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Incheon K-Marathon",
@@ -17306,7 +17392,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Qigu Eco Marathon",
@@ -17326,8 +17412,8 @@
    "surface": "Road",
    "cost_original": "NT$450–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 19.45,
-   "cost_cad_max": 47.54,
+   "cost_cad": 19.43,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-10-30",
    "reg_close_date": "2027-03-12",
    "reg_state_raw": "03-12截止",
@@ -17347,7 +17433,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Taishin Women Run",
@@ -17366,8 +17452,8 @@
    "surface": "Road",
    "cost_original": "NT$600–1,400",
    "cost_currency": "TWD",
-   "cost_cad": 25.93,
-   "cost_cad_max": 60.5,
+   "cost_cad": 25.91,
+   "cost_cad_max": 60.45,
    "reg_open_date": "2026-11-10",
    "reg_close_date": "2027-02-25",
    "reg_state_raw": "02-25截止",
@@ -17389,7 +17475,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "6th Mountain Ultra (UTMB, ITRA)",
@@ -17428,7 +17514,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Earth Day Run - Davao",
@@ -17467,7 +17553,7 @@
    "note": "Last held 12 Apr 2026. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "1416f3961df1",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 ELLE RUN With Style",
@@ -17507,7 +17593,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 National Visually Impaired Charity Run",
@@ -17547,7 +17633,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 37th Fuji Five Lakes Super Marathon",
@@ -17586,7 +17672,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Aomori Sakura Marathon",
@@ -17643,8 +17729,8 @@
    "surface": "Road",
    "cost_original": "NT$300–7,700",
    "cost_currency": "TWD",
-   "cost_cad": 12.96,
-   "cost_cad_max": 332.75,
+   "cost_cad": 12.95,
+   "cost_cad_max": 332.45,
    "reg_open_date": "2026-11-19",
    "reg_close_date": "2027-01-22",
    "reg_state_raw": "01-22截止",
@@ -17664,7 +17750,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Run for Future 5th Kaohsiung Charity Run",
@@ -17683,8 +17769,8 @@
    "surface": "Road",
    "cost_original": "NT$850–1,050",
    "cost_currency": "TWD",
-   "cost_cad": 36.73,
-   "cost_cad_max": 45.37,
+   "cost_cad": 36.7,
+   "cost_cad_max": 45.33,
    "reg_open_date": "2026-10-01",
    "reg_close_date": "2026-12-31",
    "reg_state_raw": "12-31截止",
@@ -17704,7 +17790,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "9th Ocean View Gijang Sea Marathon",
@@ -17744,7 +17830,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bukidnon International Marathon",
@@ -17783,7 +17869,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Earth Day Run - Manila",
@@ -17818,7 +17904,7 @@
    "note": "Last held 19 Apr 2026. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "844d56a1ef86",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kasumigaura Marathon 2027 (early entry)",
@@ -17900,7 +17986,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Nagano Marathon",
@@ -17929,10 +18015,12 @@
    "registration_url": "https://worldsmarathons.com/marathon/nagano-olympic-commemorative-marathon",
    "source_urls": [
     "https://worldsmarathons.com/marathon/nagano-olympic-commemorative-marathon",
+    "https://marathon-index.com/races/nagano-marathon/",
     "https://www.aims-worldrunning.org/races/703.html"
    ],
    "sources": [
     "World's Marathons",
+    "Marathon Index",
     "AIMS"
    ],
    "note": null,
@@ -17940,7 +18028,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sandakan Half Marathon 2027",
@@ -17981,7 +18069,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Suo-Oshima Ultra Maranic 2027",
@@ -18094,7 +18182,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Gangneung Okgye Heonhwa-ro 11K Run",
@@ -18132,7 +18220,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 The North Face 100 Guguan Trail Challenge",
@@ -18150,8 +18238,8 @@
    "surface": "Trail",
    "cost_original": "NT$300–5,900",
    "cost_currency": "TWD",
-   "cost_cad": 12.96,
-   "cost_cad_max": 254.96,
+   "cost_cad": 12.95,
+   "cost_cad_max": 254.74,
    "reg_open_date": "2026-09-30",
    "reg_close_date": "2027-01-31",
    "reg_state_raw": "01-31截止",
@@ -18171,7 +18259,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Jasper Canadian Rockies Half Marathon",
@@ -18209,7 +18297,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mt. Fuji 100 Trail",
@@ -18245,7 +18333,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Pohang Unification Marathon",
@@ -18285,7 +18373,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "AirAsia RedRun Danang - Champion21",
@@ -18320,7 +18408,7 @@
    "note": "Last held 26 Apr 2026. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "50ed09ff4d23",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Dalian International Marathon",
@@ -18358,7 +18446,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Earth Day Run - Cebu",
@@ -18397,7 +18485,7 @@
    "note": "Last held 26 Apr 2026. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "36987a08a8ce",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Georgetown Half Marathon 2027",
@@ -18437,7 +18525,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Gifu Half Marathon",
@@ -18475,7 +18563,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kailas Fuga Beijing Huairou 100 Mountain Running Race",
@@ -18512,7 +18600,7 @@
    "note": "Last held 26 Apr 2026. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "8a4751b1e343",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mississauga Marathon",
@@ -18551,7 +18639,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Naoko Takahashi Cup Gifu Seiryu Half Marathon 2027",
@@ -18625,7 +18713,7 @@
    "note": "Last held 27 Apr 2025. Next date not announced yet – if it runs again, expect it around April 2027.",
    "id": "8ed2aff74f3d",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TC10K",
@@ -18663,7 +18751,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Terengganu Marathon",
@@ -18702,7 +18790,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Great Wall of China Marathon (GWCM)",
@@ -18742,7 +18830,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "BMO Vancouver Marathon",
@@ -18784,7 +18872,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok 21K Park Run",
@@ -18821,7 +18909,7 @@
    "note": "Last held 3 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "563bd1aa1437",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "EastWest Dream Run - Cebu",
@@ -18856,7 +18944,7 @@
    "note": "Last held 4 May 2025. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "10f375518961",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Toronto Marathon",
@@ -18901,7 +18989,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Winnipeg Police Service Half Marathon",
@@ -18939,7 +19027,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Conquer the Wall Marathon on the Great Wall",
@@ -18977,7 +19065,7 @@
    "note": "Last held 9 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "826e0f837ec4",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Alliance Bank Borneo International Marathon",
@@ -19017,7 +19105,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Fredericton Marathon",
@@ -19056,7 +19144,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "HATYAi21",
@@ -19135,7 +19223,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sporting Life 10K",
@@ -19173,7 +19261,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Great Wall Marathon",
@@ -19213,7 +19301,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Great Wall Marathon",
@@ -19254,7 +19342,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Great Wall Marathon",
@@ -19372,7 +19460,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "39th Jirisan Trail Race (UTMB Index and ITRA)",
@@ -19412,7 +19500,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ra Rueng Run",
@@ -19447,7 +19535,7 @@
    "note": "Last held 17 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "06c2cf6e3596",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Women's Run PH - Cebu",
@@ -19482,7 +19570,7 @@
    "note": "Last held 17 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "2978199a8e16",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Geumgang Ultramarathon",
@@ -19520,7 +19608,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-26",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Taipei Starlight Marathon",
@@ -19540,8 +19628,8 @@
    "surface": "Road",
    "cost_original": "NT$700–1,200",
    "cost_currency": "TWD",
-   "cost_cad": 30.25,
-   "cost_cad_max": 51.86,
+   "cost_cad": 30.22,
+   "cost_cad_max": 51.81,
    "reg_open_date": "2026-11-12",
    "reg_close_date": "2027-04-15",
    "reg_state_raw": "04-15截止",
@@ -19561,7 +19649,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Puma Toronto Women’s Spring Half Marathon/10k/5k",
@@ -19601,7 +19689,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 General Fishing Port Marathon",
@@ -19621,8 +19709,8 @@
    "surface": "Road",
    "cost_original": "NT$450–1,100",
    "cost_currency": "TWD",
-   "cost_cad": 19.45,
-   "cost_cad_max": 47.54,
+   "cost_cad": 19.43,
+   "cost_cad_max": 47.49,
    "reg_open_date": "2026-11-27",
    "reg_close_date": "2027-04-23",
    "reg_state_raw": "04-23截止",
@@ -19642,7 +19730,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-27",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Zhongxing New Village Half Marathon",
@@ -19683,7 +19771,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok Airways Trat Half Marathon",
@@ -19722,7 +19810,7 @@
    "note": "Last held 24 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "5fd9d87c1d76",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beijing Miyun Eco Marathon",
@@ -19759,7 +19847,7 @@
    "note": "Last held 25 May 2025. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "1e9aeac92fed",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Blue Nose International Marathon",
@@ -19797,7 +19885,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hope Dream 24th Dawn Riverside International Marathon",
@@ -19837,7 +19925,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Lanzhou International Marathon",
@@ -19874,7 +19962,7 @@
    "note": "Last held 25 May 2025. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "901225dd4bca",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Lanzhou Marathon",
@@ -19913,7 +20001,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Simatai 100 - The Real Great Wall Ultra Trail",
@@ -19950,7 +20038,7 @@
    "note": "Last held 30 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "fea71d95f3c4",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tamarack Ottawa Race Weekend",
@@ -19988,7 +20076,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beneva Calgary Marathon",
@@ -20029,7 +20117,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Manila International Marathon",
@@ -20066,7 +20154,7 @@
    "note": "Last held 31 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "6fd5de919a09",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Midnight Run Asia - Davao by Hoka",
@@ -20101,7 +20189,47 @@
    "note": "Last held 31 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "a8ee4666b344",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
+  },
+  {
+   "name": "Ottawa Marathon",
+   "name_local": null,
+   "region": "Canada",
+   "country": "Canada",
+   "city": "Ottawa",
+   "race_date": "2027-05-30",
+   "date_tbd": false,
+   "distances": [
+    "Half Marathon",
+    "Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/ottawa-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/ottawa-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "91636c20d6e6",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-11-28",
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tamarack Ottawa Race Weekend",
@@ -20139,7 +20267,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "West Beijing Three Peaks Traverse Trail Race",
@@ -20178,7 +20306,7 @@
    "note": "Last held 31 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "e270ac5a3fd7",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "BlueShore Financial Whistler Half Marathon",
@@ -20219,7 +20347,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Da Lat Music Night Run",
@@ -20254,7 +20382,7 @@
    "note": "Last held 6 Jun 2026. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "db60d2157ec4",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Phuket 100K Ultra Marathon",
@@ -20293,7 +20421,7 @@
    "note": "Last held 7 Jun 2025. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "b70c0d65e80e",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Yunlin Half Marathon",
@@ -20334,7 +20462,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Great Wall 100 Ultra Trail Challenge & China Police Trail Running Challenge",
@@ -20371,7 +20499,7 @@
    "note": "Last held 8 Jun 2025. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "92714b50ad7b",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Scenic Half Marathon Chanthaburi",
@@ -20409,7 +20537,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Laguna Phuket Marathon",
@@ -20447,7 +20575,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Manila Marathon",
@@ -20484,7 +20612,7 @@
    "note": "Last held 13 Jun 2026. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "0a18bd11b434",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Score Marathon",
@@ -20523,7 +20651,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Laguna Phuket Marathon",
@@ -20551,17 +20679,19 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/laguna-phuket-international-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/laguna-phuket-international-marathon"
+    "https://worldsmarathons.com/marathon/laguna-phuket-international-marathon",
+    "https://marathon-index.com/races/phuket-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "888b9489ea20",
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Phnom Penh International Half Marathon",
@@ -20590,10 +20720,12 @@
    "registration_url": "https://worldsmarathons.com/marathon/phnom-penh-half-marathon",
    "source_urls": [
     "https://worldsmarathons.com/marathon/phnom-penh-half-marathon",
+    "https://marathon-index.com/races/phnom-penh-half-marathon/",
     "https://www.aims-worldrunning.org/races/10059.html"
    ],
    "sources": [
     "World's Marathons",
+    "Marathon Index",
     "AIMS"
    ],
    "note": null,
@@ -20601,7 +20733,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Banff Half Marathon & 10K",
@@ -20641,7 +20773,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok Airways Samui Half Marathon",
@@ -20680,7 +20812,7 @@
    "note": "Last held 21 Jun 2026. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "116fa23bd258",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Indonesia Women Half Marathon",
@@ -20718,7 +20850,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mandiri Jogja Marathon",
@@ -20757,7 +20889,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TriFactor Duathlon & CycleRun – Malaysia",
@@ -20792,7 +20924,7 @@
    "note": "Last held 21 Jun 2026. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "7d51f2f90fd7",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The North Face 100® - Thailand",
@@ -20830,7 +20962,7 @@
    "note": "Last held 26 Jun 2026. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "9f35f1f83e83",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beneva Vancouver Half Marathon",
@@ -20871,7 +21003,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Lake Saroma 100km Ultra Marathon",
@@ -20909,7 +21041,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Penang Half Marathon",
@@ -20947,7 +21079,7 @@
    "note": "Last held 29 Jun 2025. Next date not announced yet – if it runs again, expect it around June 2027.",
    "id": "02b9ee857767",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Québec Méga Trail",
@@ -20983,7 +21115,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok Double Bridge Half Marathon For Red Cross",
@@ -21023,7 +21155,7 @@
    "note": "Last held 5 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "ea84269221c0",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Great Trails of Penang",
@@ -21058,7 +21190,7 @@
    "note": "Last held 6 Jul 2025. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "0c831ace25e8",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mekong Delta Cross Country Marathon",
@@ -21095,7 +21227,7 @@
    "note": "Last held 5 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "e9ae81a5bbd0",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Nong Khai Running Festival",
@@ -21135,7 +21267,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "PUMA Philippine Half Marathon Series - Iloilo",
@@ -21174,7 +21306,7 @@
    "note": "Last held 12 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "05dec0ba5fc8",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "SINGLIFE Cebu International Marathon",
@@ -21211,7 +21343,7 @@
    "note": "Last held 12 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "75eb6650ac4a",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Lactacyd Women's Run PH - Iloilo",
@@ -21247,7 +21379,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Midnight Run Asia - Manila by Hoka",
@@ -21284,7 +21416,7 @@
    "note": "Last held 19 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "6164b6860506",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "PUMA Philippine Half Marathon Series - Davao",
@@ -21321,7 +21453,7 @@
    "note": "Last held 19 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "531578eb704b",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Thailand Earth Trail Series Saraburi",
@@ -21356,7 +21488,7 @@
    "note": "Last held 25 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "26d6d06b7475",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "St. Donat Mudskipper Quebec SwimRun Championships and Open Water Swim",
@@ -21396,7 +21528,7 @@
    "note": "Last held 26 Jul 2026. Next date not announced yet – if it runs again, expect it around July 2027.",
    "id": "2d0736999d30",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "EastWest Dream Run - Manila",
@@ -21431,7 +21563,7 @@
    "note": "Last held 2 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "570a41bc0dc3",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "PUMA Philippine Half Marathon Series - Cebu",
@@ -21468,7 +21600,7 @@
    "note": "Last held 2 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "b9125bc91155",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Yukon River Trail Marathon",
@@ -21506,7 +21638,7 @@
    "note": "Last held 2 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "0fb2ce82ed92",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Angkor Empire Marathon",
@@ -21549,7 +21681,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sarawak Energy Marathon",
@@ -21588,7 +21720,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Taiping Half Marathon",
@@ -21626,7 +21758,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Singlife Davao Marathon",
@@ -21663,7 +21795,7 @@
    "note": "Last held 15 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "ac989060e3fe",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Squamish 50",
@@ -21701,7 +21833,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Borneo Run Half Marathon",
@@ -21740,7 +21872,7 @@
    "note": "Last held 17 Aug 2025. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "4e25d2b3cbda",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Penang Hill Heritage Forest Challenge",
@@ -21777,7 +21909,7 @@
    "note": "Last held 16 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "d2cd7a36ecb5",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Servus Edmonton Marathon",
@@ -21815,7 +21947,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Titan 77.7 Malaysia",
@@ -21854,7 +21986,7 @@
    "note": "Last held 17 Aug 2025. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "fe4e21f38a0d",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TriFactor Vietnam Championship",
@@ -21889,7 +22021,7 @@
    "note": "Last held 16 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "79b4029f016d",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Songkhla Marathon",
@@ -21928,7 +22060,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bangkok Airways Sukhothai Half Marathon",
@@ -21965,7 +22097,7 @@
    "note": "Last held 23 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "2bb741701604",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Maybank Marathon in Bali",
@@ -22002,7 +22134,7 @@
    "note": "Last held 23 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "a47b1bd164c9",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "PUMA Philippine Half Marathon Series - Clark",
@@ -22039,7 +22171,7 @@
    "note": "Last held 23 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "fdd80285af2a",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chiangmai 22K, Doi Suthep Night Run",
@@ -22076,7 +22208,7 @@
    "note": "Last held 29 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "13393cc5c380",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hokkaido Marathon",
@@ -22113,7 +22245,7 @@
    "note": "Last held 30 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "77aaa651c245",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Huế Amazing Marathon",
@@ -22150,7 +22282,7 @@
    "note": "Last held 30 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "3b60e7018c6d",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Travis Hegel Marathon du Trans Penang",
@@ -22187,7 +22319,7 @@
    "note": "Last held 30 Aug 2026. Next date not announced yet – if it runs again, expect it around August 2027.",
    "id": "70d8230298ce",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Melaka Marathon",
@@ -22224,7 +22356,7 @@
    "note": "Last held 7 Sep 2025. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "5d1aabcfcf05",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ride Run Discover Vientiane Province",
@@ -22264,7 +22396,7 @@
    "note": "Last held 7 Sep 2025. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "7bd71f52d192",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Watlaharnrai Half Marathon",
@@ -22302,7 +22434,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kota Bharu Half Marathon",
@@ -22340,7 +22472,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "RBC GranFondo Whistler",
@@ -22375,7 +22507,7 @@
    "note": "Last held 12 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "eb5fe7f8c607",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Canmore Rocky Mountain Half Marathon, 10km & 5km",
@@ -22415,7 +22547,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Phuket Trail",
@@ -22450,7 +22582,7 @@
    "note": "Last held 13 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "ba9fb0dceec7",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Scenic Half Marathon Krabi",
@@ -22487,7 +22619,7 @@
    "note": "Last held 13 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "019efec1344d",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TriFactor Triathlon & Duathlon Singapore",
@@ -22522,7 +22654,7 @@
    "note": "Last held 13 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "30c834957d7a",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beneva Montreal Marathon",
@@ -22550,17 +22682,19 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/marathon-oasis-de-montreal",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/marathon-oasis-de-montreal"
+    "https://worldsmarathons.com/marathon/marathon-oasis-de-montreal",
+    "https://marathon-index.com/races/montreal-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "24717b71cf1e",
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Vietnam Mountain Marathon",
@@ -22597,7 +22731,7 @@
    "note": "Last held 20 Sep 2025. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "4e890fa52149",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Brooks Marathon Kuala Lumpur",
@@ -22634,7 +22768,7 @@
    "note": "Last held 20 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "79a4273eb7fd",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Canada Army Run",
@@ -22669,7 +22803,7 @@
    "note": "Last held 20 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "5e8caa389c6b",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Incheon Songdo International Marathon",
@@ -22706,7 +22840,7 @@
    "note": "Last held 20 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "20832340893e",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Jinshanling Great Wall Trail",
@@ -22743,7 +22877,7 @@
    "note": "Last held 22 Sep 2024. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "0bf4510ac20b",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Seoul 100K",
@@ -22780,7 +22914,7 @@
    "note": "Last held 20 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "0fa025fce2ff",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Putrajaya Night Marathon",
@@ -22817,7 +22951,7 @@
    "note": "Last held 28 Sep 2024. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "c015010ffda1",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 3rd Yi Sun-sin Trail Run",
@@ -22856,7 +22990,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Green Sea Breeze Marathon",
@@ -22897,7 +23031,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chiang Mai 24-Hour Challenge",
@@ -22934,7 +23068,7 @@
    "note": "Last held 28 Sep 2025. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "e49dad95c80c",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mekong Half Marathon",
@@ -22971,7 +23105,7 @@
    "note": "Last held 27 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "e57fe8937d7a",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Pattaya Marathon",
@@ -23008,7 +23142,7 @@
    "note": "Last held 27 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "cc0eeb45403a",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "THE GREAT WALL MARATHON OF HUAIROU AND ZAYED CHARITY RUN",
@@ -23045,7 +23179,7 @@
    "note": "Last held 27 Sep 2026. Next date not announced yet – if it runs again, expect it around September 2027.",
    "id": "0797a279544a",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Trans Jeju by UTMB",
@@ -23082,7 +23216,7 @@
    "note": "Last held 2 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "08146c42c52d",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beneva Quebec Marathon",
@@ -23119,7 +23253,7 @@
    "note": "Last held 3 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "0e28bfd3865e",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bintan Triathlon by TriFactor",
@@ -23154,7 +23288,7 @@
    "note": "Last held 4 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "3d135860329b",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Legs for Literacy Fun Run",
@@ -23194,7 +23328,7 @@
    "note": "Last held 4 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f79f7a0949d2",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Techcombank Hanoi International Marathon",
@@ -23231,7 +23365,7 @@
    "note": "Last held 4 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f10e203c8924",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "7th Cheonan Samgeori Heungtaryeong Ultramarathon",
@@ -23269,7 +23403,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "AIA Pink Run - Breast Cancer Awareness Charity Run",
@@ -23305,7 +23439,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beijing Haidian Marathon",
@@ -23342,7 +23476,7 @@
    "note": "Last held 12 Oct 2025. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "a8eab120f203",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Global Gate Ha Long ESG++ Marathon",
@@ -23380,7 +23514,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "9c6f6d3aa1b0",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Luang Prabang Trail",
@@ -23418,7 +23552,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f4fde29d3d85",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Midnight Run Asia - Cebu by Hoka",
@@ -23453,7 +23587,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "e8dcc372cec5",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "PUMA Philippine Half Marathon Series - Manila",
@@ -23490,7 +23624,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "48c14553a9b4",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Royal Victoria Marathon",
@@ -23530,7 +23664,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Seoul Race",
@@ -23565,7 +23699,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "5e033a3a9602",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Thailand Earth Trail Series Kanchanaburi",
@@ -23600,7 +23734,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "0078cbb14e1b",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Ultimate Trails of Penang",
@@ -23635,7 +23769,7 @@
    "note": "Last held 11 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "ba7f1d7d136b",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Gyeongpo Marathon",
@@ -23674,7 +23808,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Gyeongju Marathon",
@@ -23714,7 +23848,7 @@
    "note": "Last held 17 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f6bbad204ec7",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "HK50 - Hong Kong Island",
@@ -23751,7 +23885,7 @@
    "note": "Last held 17 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "5b6deb3d8507",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Vietnam Jungle Marathon",
@@ -23788,7 +23922,7 @@
    "note": "Last held 18 Oct 2025. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "9f79d10edad1",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Beijing Marathon",
@@ -23826,7 +23960,7 @@
    "note": "Last held 18 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "a45871e13d74",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "GARMIN Marathon Series - Vietnam",
@@ -23863,7 +23997,7 @@
    "note": "Last held 18 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "6f46735f30e6",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kuching Marathon",
@@ -23903,7 +24037,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Malaysia Women Marathon",
@@ -23943,7 +24077,7 @@
    "note": "Last held 20 Oct 2024. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "2c3130fce455",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TCS Toronto Waterfront Marathon",
@@ -23981,7 +24115,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Tokyo Legacy Half Marathon",
@@ -24018,7 +24152,7 @@
    "note": "Last held 18 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "e0fd2554f15a",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "VPBank Hanoi International Marathon",
@@ -24055,7 +24189,7 @@
    "note": "Last held 18 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "7ad3465476a4",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Luang Prabang Half Marathon",
@@ -24092,7 +24226,7 @@
    "note": "Last held 24 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "de3dca0183ce",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Bali Hope Swimrun",
@@ -24127,7 +24261,7 @@
    "note": "Last held 24 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "8ff0dc8e7b32",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Chengdu Marathon",
@@ -24164,7 +24298,7 @@
    "note": "Last held 26 Oct 2025. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "9d3a59ecf0ea",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "China Triathlon Open Huangshan T100 & Huangshan International Triathlon",
@@ -24199,7 +24333,7 @@
    "note": "Last held 25 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "79e2e00ea77c",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "EVA Air Marathon",
@@ -24238,7 +24372,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Gemadept Run HCMC",
@@ -24273,7 +24407,7 @@
    "note": "Last held 25 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "97870df77337",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Jakarta Running Festival",
@@ -24308,7 +24442,7 @@
    "note": "Last held 25 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f60b9760856b",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kanazawa Marathon",
@@ -24345,7 +24479,7 @@
    "note": "Last held 25 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f44fab182b34",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Midnight Run Asia - Iloilo City by Hoka",
@@ -24380,7 +24514,7 @@
    "note": "Last held 25 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "a5eba5f33d39",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Yokohama Marathon",
@@ -24417,7 +24551,7 @@
    "note": "Last held 25 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "c4cb9fe69ce1",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "24H Bangkok International Championships",
@@ -24455,7 +24589,7 @@
    "note": "Last held 31 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "421425eb5bc3",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "China Airlines Marathon – The Starry Night Run",
@@ -24493,7 +24627,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Pattaya International Bikini Beach Race",
@@ -24528,7 +24662,7 @@
    "note": "Last held 31 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "d0eb735b9bd8",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Geely Auto Hangzhou Marathon",
@@ -24565,7 +24699,7 @@
    "note": "Last held 1 Nov 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "12525bf1d71c",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hamilton Marathon Road2Hope",
@@ -24603,7 +24737,7 @@
    "note": "Last held 1 Nov 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "dc0139287048",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "JTBC Seoul Marathon",
@@ -24640,7 +24774,7 @@
    "note": "Last held 1 Nov 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "6cab92cd8699",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Osaka Yodo-River Citizens Marathon",
@@ -24677,7 +24811,7 @@
    "note": "Last held 3 Nov 2024. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "8d37144925f4",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Scenic Half Marathon Chiang Mai",
@@ -24714,7 +24848,7 @@
    "note": "Last held 1 Nov 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "a4f778903760",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sun Moon Lake Marathon",
@@ -24751,7 +24885,7 @@
    "note": "Last held 1 Nov 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "94b1c0836560",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The Great Wall of China Marathon Autumn",
@@ -24789,7 +24923,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Challenge Xiamen",
@@ -24824,7 +24958,7 @@
    "note": "Last held 8 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "9b883db7386f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Fukuoka Marathon",
@@ -24862,7 +24996,7 @@
    "note": "Last held 8 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "97263e53521d",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Korat Marathon",
@@ -24899,7 +25033,7 @@
    "note": "Last held 8 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "6169d85ed648",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Police Run Bangkok",
@@ -24934,7 +25068,7 @@
    "note": "Last held 10 Nov 2024. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "02032782fb51",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Standard Chartered Hanoi Marathon - Heritage Race",
@@ -24971,7 +25105,7 @@
    "note": "Last held 8 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "3f956bfc6276",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "The LDB Bank Pakse Half Marathon",
@@ -25010,7 +25144,7 @@
    "note": "Last held 8 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "b2726c91f737",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "MSIG Taiwan Action Asia 50 Shihmen Reservoir",
@@ -25045,7 +25179,7 @@
    "note": "Last held 14 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "1a9000ee9a8e",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Taiwan’s Rice Heaven Tianzhong Marathon",
@@ -25083,7 +25217,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bank Jateng Borobudur Marathon",
@@ -25122,7 +25256,7 @@
    "note": "Last held 15 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "e2efa9180f8c",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Garmin Run Korea",
@@ -25157,7 +25291,7 @@
    "note": "Last held 15 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "e15a130a51bd",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hong Kong-Zhuhai-Macau Bridge Half Marathon",
@@ -25194,7 +25328,7 @@
    "note": "Last held 15 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "cb872e892b18",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Midnight Run Asia - Clark City by Hoka",
@@ -25229,7 +25363,7 @@
    "note": "Last held 15 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "9a1e409d9a55",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "New Taipei 5K Challenge – November",
@@ -25266,7 +25400,7 @@
    "note": "Last held 18 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "d395690d34cb",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Yilan Dongshan River Ultramarathon",
@@ -25305,7 +25439,7 @@
    "note": "Last held 20 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "3d37e256a282",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "ASICS Seoul Shinmun Go Free Run",
@@ -25343,7 +25477,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "3401d5f14fba",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Dongshi National Marathon",
@@ -25383,7 +25517,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "c033bf3497f1",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "GETR Gumi Eco Trail Race",
@@ -25421,7 +25555,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "1cb284ba73bd",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Give Run Busan",
@@ -25459,7 +25593,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "b40e3d5761e3",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kyoto Fukuchiyama Marathon",
@@ -25496,7 +25630,7 @@
    "note": "Last held 23 Nov 2024. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "d914169cc46e",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Liudui Hakka Village Run",
@@ -25535,7 +25669,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "56689db1a67e",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mother Marathon Beigang Matsu Cup National Marathon",
@@ -25575,7 +25709,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "8eea8ae0370a",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Namhae Trail Race (Autumn)",
@@ -25613,7 +25747,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "45b11ce76d27",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Run10 Race 14 – Just Run 10 Daegu",
@@ -25651,7 +25785,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "54ac83f5fe67",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Sejung Autumn Breeze Running Festa",
@@ -25689,7 +25823,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "f91fe067f461",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Seoul Life Marathon (Autumn)",
@@ -25728,7 +25862,7 @@
    "note": "Last held 21 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "d47c86b18fa7",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Kenting JAL International Marathon",
@@ -25768,7 +25902,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Allianz Ayudhya World Run Thailand Series",
@@ -25803,7 +25937,7 @@
    "note": "Held in 26 Nov 2023, 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "091fcd69dd05",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Bagan Marathon",
@@ -25840,7 +25974,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "3373170ca635",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Cebu Half Marathon",
@@ -25877,7 +26011,7 @@
    "note": "Last held 24 Nov 2024. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "e03f85cd6579",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Daegu Mayor's Cup Athletics Meet",
@@ -25914,7 +26048,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "5a86226a19db",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Forest of Peace Marathon",
@@ -25952,7 +26086,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "f99fce13e03c",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Golden Tiger Lord National Road Race",
@@ -25990,7 +26124,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "635f71b1de19",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Halong Bay Heritage Marathon",
@@ -26027,7 +26161,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "2beac615b107",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Hsinchu City Marathon",
@@ -26066,7 +26200,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Incheon Marathon",
@@ -26105,7 +26239,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "ed9cb7ecfe29",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Incheon Marathon",
@@ -26144,7 +26278,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "20e4a7053281",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kerry Hong Kong Streetathon",
@@ -26181,7 +26315,7 @@
    "note": "Last held 23 Nov 2025. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "e733f3fb0bab",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Kim Dae-jung Marathon",
@@ -26220,7 +26354,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "38f3380fb026",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "L'Étape Udon Thani by Tour de France",
@@ -26255,7 +26389,7 @@
    "note": "Last held 24 Nov 2024. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "2d74a1e641e9",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Mar Backyard Ultra 6",
@@ -26296,7 +26430,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "69e02ca99388",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Minister of Employment Cup Workers' Marathon",
@@ -26334,7 +26468,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "81d96e3fd05e",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Muju Firefly Peace Marathon",
@@ -26373,7 +26507,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "ac538144bb5f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "NS Run",
@@ -26413,7 +26547,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "8f23b922260f",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "REDLINE Fitness Games Bangkok",
@@ -26448,7 +26582,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "0827b79d0593",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Run for freedom — Bitcoin Half Marathon",
@@ -26485,7 +26619,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "a3e803f9f03c",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Seoul Silver Grass Marathon",
@@ -26524,7 +26658,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "8f4f8301b50a",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Taoyuan Bald Cypress Marathon",
@@ -26564,7 +26698,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "c7ef7974ae63",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "TriFactor Bike Cycle Run & Singapore Duathlon National Championship",
@@ -26599,7 +26733,7 @@
    "note": "Last held 24 Nov 2024. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "1f4d88bd7c27",
    "first_seen_date": "2026-11-24",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Wandan Red Bean Charity Marathon",
@@ -26639,7 +26773,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "8a4d90588ed4",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Xiamen Shanhai Urban Trail",
@@ -26678,7 +26812,7 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "10d748ec39d4",
    "first_seen_date": "2026-11-25",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Zeiss Smile Race",
@@ -26716,7 +26850,42 @@
    "note": "Last held 22 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
    "id": "158fab8d4398",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
+  },
+  {
+   "name": "ASICS Running Program – Road to Tokyo Marathon (PB course)",
+   "name_local": "ASICS Running Program Road to 東京マラソン2027（記録更新コース）",
+   "region": "East Asia",
+   "country": "Japan",
+   "city": null,
+   "distances": [],
+   "surface": "Road",
+   "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154543&div=1",
+   "aims_certified": false,
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "race_date": "2027-11-26",
+   "date_tbd": true,
+   "expected": true,
+   "last_held": "2026-11-27",
+   "sources": [
+    "RUNNET"
+   ],
+   "source_urls": [],
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "note": "Last held 27 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
+   "id": "e695d12ac9a6",
+   "first_seen_date": "2026-11-28",
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "LAVA Wild Playground",
@@ -26757,7 +26926,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "2027 Taichung City Half Marathon",
@@ -26795,7 +26964,7 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Angkor Wat International Half Marathon",
@@ -26833,7 +27002,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Shenzhen Marathon",
@@ -26871,7 +27040,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   },
   {
    "name": "Taipei Marathon",
@@ -26910,7 +27079,7 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
-   "last_seen_date": "2026-11-27"
+   "last_seen_date": "2026-11-28"
   }
  ]
 }

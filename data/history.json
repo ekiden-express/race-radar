@@ -209,6 +209,7 @@
 "registration_url": "https://worldsmarathons.com/marathon/phnom-penh-half-marathon",
 "sources": [
 "World's Marathons",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -386,7 +387,8 @@
 "region": "Canada",
 "registration_url": "https://worldsmarathons.com/marathon/marathon-oasis-de-montreal",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -778,6 +780,26 @@
 "registration_url": "https://worldsmarathons.com/marathon/niagara-falls-womens-half-marathon",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"Canada|ottawamarathon": {
+"aims_certified": false,
+"city": "Ottawa",
+"country": "Canada",
+"dates": [
+"2027-05-30"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Ottawa Marathon",
+"popularity_flag": false,
+"region": "Canada",
+"registration_url": "https://marathon-index.com/races/ottawa-marathon/",
+"sources": [
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -2854,6 +2876,25 @@
 ],
 "surface": "Road"
 },
+"Japan|mtfujimarathon": {
+"aims_certified": false,
+"city": "Kawaguchiko",
+"country": "Japan",
+"dates": [
+"2026-12-13"
+],
+"distances": [
+"Marathon"
+],
+"name": "Mt. Fuji Marathon",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://marathon-index.com/races/mount-fuji-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
 "Japan|naganomarathon": {
 "aims_certified": true,
 "city": "Nagano",
@@ -2871,6 +2912,7 @@
 "registration_url": "https://worldsmarathons.com/marathon/nagano-olympic-commemorative-marathon",
 "sources": [
 "World's Marathons",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -2890,7 +2932,8 @@
 "region": "East Asia",
 "registration_url": "https://worldsmarathons.com/marathon/naha-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -3813,6 +3856,7 @@
 "sources": [
 "運動筆記",
 "World's Marathons",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -3953,6 +3997,7 @@
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13187",
 "sources": [
 "運動筆記",
+"Marathon Index",
 "World's Marathons",
 "AIMS"
 ],
@@ -5982,6 +6027,28 @@
 "registration_url": "https://www.jomrun.com/event/OG-NIGHT-RUSH-2027",
 "sources": [
 "JomRun"
+],
+"surface": "Road"
+},
+"Malaysia|penangbridgemarathon": {
+"aims_certified": false,
+"city": "Penang",
+"country": "Malaysia",
+"dates": [
+"2026-12-13"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Penang Bridge Marathon",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://marathon-index.com/races/penang-bridge-marathon/",
+"sources": [
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -12615,6 +12682,25 @@
 ],
 "surface": "Road"
 },
+"Thailand|bangkok10": {
+"aims_certified": false,
+"city": "Bangkok",
+"country": "Thailand",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"Marathon"
+],
+"name": "Bangkok 10",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://worldsmarathons.com/marathon/bangkok-10",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Thailand|bangkok21kparkrun": {
 "aims_certified": false,
 "city": "Krung Thep Maha Nakhon",
@@ -13108,7 +13194,8 @@
 "region": "Southeast Asia",
 "registration_url": "https://worldsmarathons.com/marathon/laguna-phuket-international-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
