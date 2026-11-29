@@ -1,13 +1,14 @@
 [
  {
-  "name": "Mt. Fuji Marathon",
+  "name": "Singapore Half Marathon",
   "name_local": null,
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "Kawaguchiko",
-  "race_date": "2026-12-13",
+  "region": "Southeast Asia",
+  "country": "Singapore",
+  "city": "Singapore",
+  "race_date": "2026-12-05",
   "date_tbd": false,
   "distances": [
+   "Half Marathon",
    "Marathon"
   ],
   "distances_raw": null,
@@ -23,39 +24,78 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://marathon-index.com/races/mount-fuji-marathon/",
+  "registration_url": "https://marathon-index.com/races/singapore-half-marathon/",
   "source_urls": [
-   "https://marathon-index.com/races/mount-fuji-marathon/"
+   "https://marathon-index.com/races/singapore-half-marathon/",
+   "https://marathon-index.com/races/singapore-marathon/"
   ],
   "sources": [
    "Marathon Index"
   ],
   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
   "date_unconfirmed": true,
-  "id": "fe86ec935164",
+  "id": "cb5afff92de7",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-28",
-  "last_seen_date": "2026-11-28"
+  "first_seen_date": "2026-11-29",
+  "last_seen_date": "2026-11-29"
  },
  {
-  "name": "Penang Bridge Marathon",
-  "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Malaysia",
-  "city": "Penang",
-  "race_date": "2026-12-13",
+  "name": "6th Mountain Ultra (UTMB, ITRA)",
+  "name_local": "제6회 산악울트라 UTMB,ITRA",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "수서역7번출구",
+  "race_date": "2027-04-18",
   "date_tbd": false,
   "distances": [
-   "10K",
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": "90km,38km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://koreatrail.net",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=41930"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "dc02c7a1d11c",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-29",
+  "last_seen_date": "2026-11-29"
+ },
+ {
+  "name": "40th Kim Wan-ki Cup UTMB Jiri-san Traverse",
+  "name_local": "제40회 김완기배 UTMB지리산 종주",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "화엄사,중산리,중산리",
+  "race_date": "2027-08-15",
+  "date_tbd": false,
+  "distances": [
    "Half Marathon",
    "Marathon",
    "Other"
   ],
-  "distances_raw": null,
+  "distances_raw": "42km,40km,34km,21km",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": null,
+  "cost_currency": "KRW",
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
@@ -65,66 +105,65 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://marathon-index.com/races/penang-bridge-marathon/",
+  "registration_url": "http://koreatrail.net",
   "source_urls": [
-   "https://marathon-index.com/races/penang-bridge-marathon/"
+   "http://www.roadrun.co.kr/schedule/view.php?no=42003"
   ],
   "sources": [
-   "Marathon Index"
-  ],
-  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
-  "date_unconfirmed": true,
-  "id": "9bd321c70d99",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-11-28",
-  "last_seen_date": "2026-11-28"
- },
- {
-  "name": "Bangkok 10",
-  "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Thailand",
-  "city": "Bangkok",
-  "race_date": "2027-03-14",
-  "date_tbd": false,
-  "distances": [
-   "Marathon"
-  ],
-  "distances_raw": null,
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": null,
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://worldsmarathons.com/marathon/bangkok-10",
-  "source_urls": [
-   "https://worldsmarathons.com/marathon/bangkok-10"
-  ],
-  "sources": [
-   "World's Marathons"
+   "마라톤온라인"
   ],
   "note": null,
-  "id": "861df73982dc",
+  "id": "98e0cd3af17f",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-28",
-  "last_seen_date": "2026-11-28"
+  "first_seen_date": "2026-11-29",
+  "last_seen_date": "2026-11-29"
  },
  {
-  "name": "Ottawa Marathon",
+  "name": "Jangsu Trail Race Fall with The North Face",
+  "name_local": "장수트레일레이스 Fall with 노스페이스",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "장수종합경기장",
+  "race_date": "2027-09-25",
+  "date_tbd": false,
+  "distances": [
+   "Ultra"
+  ],
+  "distances_raw": "100km,JTR Miler,JTR 40J",
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://rocknrun.kr",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=41998"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "6cb8ec9c26aa",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-29",
+  "last_seen_date": "2026-11-29"
+ },
+ {
+  "name": "Tokyo Legacy Half Marathon",
   "name_local": null,
-  "region": "Canada",
-  "country": "Canada",
-  "city": "Ottawa",
-  "race_date": "2027-05-30",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "Tokyo",
+  "race_date": "2027-10-17",
   "date_tbd": false,
   "distances": [
    "Half Marathon",
@@ -143,19 +182,19 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://marathon-index.com/races/ottawa-marathon/",
+  "registration_url": "https://marathon-index.com/races/tokyo-half-marathon/",
   "source_urls": [
-   "https://marathon-index.com/races/ottawa-marathon/"
+   "https://marathon-index.com/races/tokyo-half-marathon/"
   ],
   "sources": [
    "Marathon Index"
   ],
   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
   "date_unconfirmed": true,
-  "id": "91636c20d6e6",
+  "id": "52b3a8b8864c",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-28",
-  "last_seen_date": "2026-11-28"
+  "first_seen_date": "2026-11-29",
+  "last_seen_date": "2026-11-29"
  }
 ]

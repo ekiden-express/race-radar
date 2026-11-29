@@ -1045,7 +1045,8 @@
 "region": "Canada",
 "registration_url": "https://worldsmarathons.com/marathon/toronto-waterfront-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -1773,7 +1774,8 @@
 "region": "East Asia",
 "registration_url": "https://worldsmarathons.com/marathon/shanghai-sports-expo",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -3243,16 +3245,19 @@
 "city": "Tokyo",
 "country": "Japan",
 "dates": [
-"2026-10-18"
+"2026-10-18",
+"2027-10-17"
 ],
 "distances": [
-"Half Marathon"
+"Half Marathon",
+"Marathon"
 ],
 "name": "Tokyo Legacy Half Marathon",
+"popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://worldsmarathons.com/marathon/tokyo-legacy-half-marathon",
+"registration_url": "https://marathon-index.com/races/tokyo-half-marathon/",
 "sources": [
-"World's Marathons"
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -4394,6 +4399,7 @@
 "sources": [
 "運動筆記",
 "World's Marathons",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -7104,6 +7110,26 @@
 ],
 "surface": "Road"
 },
+"Singapore|singaporehalfmarathon": {
+"aims_certified": false,
+"city": "Singapore",
+"country": "Singapore",
+"dates": [
+"2026-12-05"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Singapore Half Marathon",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://marathon-index.com/races/singapore-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
 "Singapore|singaporeinternationaltriathlonbytrifactor": {
 "aims_certified": false,
 "city": "Singapore",
@@ -7483,6 +7509,7 @@
 "sources": [
 "運動筆記",
 "World's Marathons",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -7737,6 +7764,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://www.djrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|김완기배utmb지리산종주": {
+"aims_certified": false,
+"city": "화엄사,중산리,중산리",
+"country": "South Korea",
+"dates": [
+"2027-08-15"
+],
+"distances": [
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "40th Kim Wan-ki Cup UTMB Jiri-san Traverse",
+"name_local": "제40회 김완기배 UTMB지리산 종주",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://koreatrail.net",
 "sources": [
 "마라톤온라인"
 ],
@@ -8248,7 +8297,8 @@
 "city": "수서역7번출구",
 "country": "South Korea",
 "dates": [
-"2027-04-11"
+"2027-04-11",
+"2027-04-18"
 ],
 "distances": [
 "Ultra",
@@ -8850,6 +8900,26 @@
 "마라톤온라인"
 ],
 "surface": "Road"
+},
+"South Korea|장수트레일레이스fallwith노스페이스": {
+"aims_certified": false,
+"city": "장수종합경기장",
+"country": "South Korea",
+"dates": [
+"2027-09-25"
+],
+"distances": [
+"Ultra"
+],
+"name": "Jangsu Trail Race Fall with The North Face",
+"name_local": "장수트레일레이스 Fall with 노스페이스",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://rocknrun.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Trail"
 },
 "South Korea|전국마라톤협회골드런레이스": {
 "aims_certified": false,
@@ -9746,7 +9816,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13073",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -10833,7 +10904,8 @@
 ],
 "name": "10th Fenqihu Dahua Highway 100K Challenge",
 "name_local": "第十屆奮起雲擁_大華公路159甲經典百K馬拉松挑戰賽",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=12943",
 "sources": [
