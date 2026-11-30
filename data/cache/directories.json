@@ -8129,5 +8129,260 @@
 "skip": true,
 "country_code": "ZA"
 }
+},
+"https://marathon-index.com/races/ulaanbaatar-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/ulm-einstein-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/valencia-half-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "ES"
+}
+},
+"https://marathon-index.com/races/valencia-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "ES"
+}
+},
+"https://marathon-index.com/races/valparaiso-half-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/vancouver-half-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"name": "Vancouver Half Marathon",
+"race_date": "2027-05-02",
+"country": "Canada",
+"region": "Canada",
+"city": "Vancouver",
+"distances": [
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/vancouver-half-marathon/"
+}
+},
+"https://marathon-index.com/races/vancouver-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"name": "Vancouver Marathon",
+"race_date": "2027-05-02",
+"country": "Canada",
+"region": "Canada",
+"city": "Vancouver",
+"distances": [
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/vancouver-marathon/"
+}
+},
+"https://marathon-index.com/races/venice-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "IT"
+}
+},
+"https://marathon-index.com/races/vermont-city-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "US"
+}
+},
+"https://marathon-index.com/races/verona-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/victoria-falls-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "ZW"
+}
+},
+"https://marathon-index.com/races/vienna-city-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "AT"
+}
+},
+"https://marathon-index.com/races/vienna-half-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "AT"
+}
+},
+"https://marathon-index.com/races/vientiane-half-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"name": "Vientiane Half Marathon",
+"race_date": "2027-03-07",
+"country": "Laos",
+"region": "Southeast Asia",
+"city": "Vientiane",
+"distances": [
+"10K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/vientiane-half-marathon/"
+}
+},
+"https://marathon-index.com/races/vilnius-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "LT"
+}
+},
+"https://marathon-index.com/races/vladivostok-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/walt-disney-world-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "US"
+}
+},
+"https://marathon-index.com/races/warsaw-half-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "PL"
+}
+},
+"https://marathon-index.com/races/warsaw-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/wellington-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "NZ"
+}
+},
+"https://marathon-index.com/races/white-nights-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/windhoek-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/wine-marathon-bordeaux/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "FR"
+}
+},
+"https://marathon-index.com/races/wineglass-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "US"
+}
+},
+"https://marathon-index.com/races/wroclaw-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/wuhan-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/xian-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/yangon-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/yokohama-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"name": "Yokohama Marathon",
+"race_date": "2027-10-31",
+"country": "Japan",
+"region": "East Asia",
+"city": "Yokohama",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/yokohama-marathon/"
+}
+},
+"https://marathon-index.com/races/york-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "GB"
+}
+},
+"https://marathon-index.com/races/zagreb-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/zanzibar-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": null
+},
+"https://marathon-index.com/races/zurich-marathon/": {
+"fetched": "2026-11-30",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "CH"
+}
 }
 }

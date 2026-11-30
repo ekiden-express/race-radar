@@ -1,58 +1,324 @@
 [
  {
-  "name": "Singapore Half Marathon",
+  "name": "2026國家地理雜誌野生動物路跑",
   "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Singapore",
-  "city": "Singapore",
-  "race_date": "2026-12-05",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "New Taipei",
+  "race_date": "2026-12-13",
   "date_tbd": false,
   "distances": [
-   "Half Marathon",
-   "Marathon"
+   "5K",
+   "Other"
   ],
-  "distances_raw": null,
+  "distances_raw": "11.7K, 5.5K, 5K",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "TWD",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-08-25",
+  "reg_close_date": "2026-11-13",
+  "reg_state_raw": "已截止報名",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13281",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13281"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "6817673a9644",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "Mercedes-Benz BR Jaya Run 2026 - Kuching (EVENT CANCELLED)",
+  "name_local": null,
+  "region": "Southeast Asia",
+  "country": "Malaysia",
+  "city": "Sarawak",
+  "race_date": "2026-12-13",
+  "date_tbd": false,
+  "distances": [
+   "10K"
+  ],
+  "distances_raw": "10KM",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
-  "reg_close_date": null,
+  "reg_close_date": "2026-11-11",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://marathon-index.com/races/singapore-half-marathon/",
+  "registration_url": "https://www.jomrun.com/event/Mercedes-Benz-BR-Jaya-Run-2026-Kuching",
   "source_urls": [
-   "https://marathon-index.com/races/singapore-half-marathon/",
-   "https://marathon-index.com/races/singapore-marathon/"
+   "https://www.jomrun.com/event/Mercedes-Benz-BR-Jaya-Run-2026-Kuching"
   ],
   "sources": [
-   "Marathon Index"
+   "JomRun"
   ],
-  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
-  "date_unconfirmed": true,
-  "id": "cb5afff92de7",
+  "note": "JomRun shows fees only after you log in – check site.",
+  "id": "f7b200e97dc2",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-29",
-  "last_seen_date": "2026-11-29"
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
  },
  {
-  "name": "6th Mountain Ultra (UTMB, ITRA)",
-  "name_local": "제6회 산악울트라 UTMB,ITRA",
+  "name": "島あじマラソン2027",
+  "name_local": null,
   "region": "East Asia",
-  "country": "South Korea",
-  "city": "수서역7번출구",
+  "country": "Japan",
+  "city": "天草市, Kumamoto",
+  "race_date": "2027-02-20",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-11-20",
+  "reg_close_date": "2026-12-14",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=157732&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=157732&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "734a82dfc01b",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "2027屏東玉皇宮三陽開泰路跑活動",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "Pingtung",
+  "race_date": "2027-03-01",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "distances_raw": "11K, 5K",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "TWD",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": "報名時間未定",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13279",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13279"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "be9d7bf55d03",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "【東京・豊洲】THE CHALLENGE RACE TOYOSU 22【日本陸連公認】",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "江東区, Tokyo",
+  "race_date": "2027-03-27",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-09-27",
+  "reg_close_date": "2027-03-22",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=155095&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=155095&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "b4ec15834920",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "第34回津山加茂郷フルマラソン全国大会",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "津山市, Okayama",
   "race_date": "2027-04-18",
   "date_tbd": false,
   "distances": [
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "フルマラソン（42.195km）, ミニマラソン（4.2195km）",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-11-25",
+  "reg_close_date": "2027-01-31",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399855&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399855&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "2286c212e05e",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "2027年新竹縣第十一屆「戀戀桐花」全國馬拉松",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "Hsinchu County",
+  "race_date": "2027-04-25",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "42K, 21K, 8.5K",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "TWD",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-12-01",
+  "reg_close_date": "2027-01-31",
+  "reg_state_raw": "01-31截止",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13282",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13282"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "3caeb12d5633",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "2027 第一屆普法道濟寺半程馬拉松",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "Tainan",
+  "race_date": "2027-05-02",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": "21K",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "TWD",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": "報名時間未定",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13280",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13280"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "0a2288c6f58e",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
+ },
+ {
+  "name": "제39회지리산UTMB INDEX/ITRA국제",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "화엄사주차징 성삼재 중산리",
+  "race_date": "2027-05-16",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
    "Ultra",
    "Other"
   ],
-  "distances_raw": "90km,38km",
+  "distances_raw": "48km,40km,34km,21km",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "KRW",
@@ -67,32 +333,32 @@
   "aims_certified": false,
   "registration_url": "http://koreatrail.net",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=41930"
+   "http://www.roadrun.co.kr/schedule/view.php?no=41964"
   ],
   "sources": [
    "마라톤온라인"
   ],
   "note": null,
-  "id": "dc02c7a1d11c",
+  "id": "c24a6bb472c7",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-29",
-  "last_seen_date": "2026-11-29"
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
  },
  {
-  "name": "40th Kim Wan-ki Cup UTMB Jiri-san Traverse",
-  "name_local": "제40회 김완기배 UTMB지리산 종주",
+  "name": "제40회UTMBINDEX/ITRA 지리산 종주",
+  "name_local": null,
   "region": "East Asia",
   "country": "South Korea",
-  "city": "화엄사,중산리,중산리",
+  "city": "화엄사 성삼재 중산리",
   "race_date": "2027-08-15",
   "date_tbd": false,
   "distances": [
    "Half Marathon",
-   "Marathon",
+   "Ultra",
    "Other"
   ],
-  "distances_raw": "42km,40km,34km,21km",
+  "distances_raw": "48km,40km,34km,21km",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "KRW",
@@ -113,60 +379,21 @@
    "마라톤온라인"
   ],
   "note": null,
-  "id": "98e0cd3af17f",
+  "id": "b77027297b1f",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-29",
-  "last_seen_date": "2026-11-29"
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
  },
  {
-  "name": "Jangsu Trail Race Fall with The North Face",
-  "name_local": "장수트레일레이스 Fall with 노스페이스",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "장수종합경기장",
-  "race_date": "2027-09-25",
-  "date_tbd": false,
-  "distances": [
-   "Ultra"
-  ],
-  "distances_raw": "100km,JTR Miler,JTR 40J",
-  "surface": "Trail",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://rocknrun.kr",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=41998"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "6cb8ec9c26aa",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-11-29",
-  "last_seen_date": "2026-11-29"
- },
- {
-  "name": "Tokyo Legacy Half Marathon",
+  "name": "Yokohama Marathon",
   "name_local": null,
   "region": "East Asia",
   "country": "Japan",
-  "city": "Tokyo",
-  "race_date": "2027-10-17",
+  "city": "Yokohama",
+  "race_date": "2027-10-31",
   "date_tbd": false,
   "distances": [
-   "Half Marathon",
    "Marathon"
   ],
   "distances_raw": null,
@@ -182,19 +409,19 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://marathon-index.com/races/tokyo-half-marathon/",
+  "registration_url": "https://marathon-index.com/races/yokohama-marathon/",
   "source_urls": [
-   "https://marathon-index.com/races/tokyo-half-marathon/"
+   "https://marathon-index.com/races/yokohama-marathon/"
   ],
   "sources": [
    "Marathon Index"
   ],
   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
   "date_unconfirmed": true,
-  "id": "52b3a8b8864c",
+  "id": "cb67b2f162e2",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-11-29",
-  "last_seen_date": "2026-11-29"
+  "first_seen_date": "2026-11-30",
+  "last_seen_date": "2026-11-30"
  }
 ]
