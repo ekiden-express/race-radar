@@ -8384,5 +8384,35 @@
 "skip": true,
 "country_code": "CH"
 }
+},
+"https://worldsmarathons.com/marathon/bougebouge-calgary-15-skywalk": {
+"fetched": "2026-12-01",
+"v": 1,
+"data": {
+"name": "BougeBouge Calgary +15 Skywalk",
+"race_date": "2027-03-07",
+"country": "Canada",
+"region": "Canada",
+"city": "Calgary",
+"distances": [
+"5K"
+],
+"url": "https://worldsmarathons.com/marathon/bougebouge-calgary-15-skywalk"
+}
+},
+"https://worldsmarathons.com/marathon/bougebouge-ottawa-la-cite": {
+"fetched": "2026-12-01",
+"v": 1,
+"data": {
+"name": "BougeBouge Ottawa La Cité",
+"race_date": "2027-02-21",
+"country": "Canada",
+"region": "Canada",
+"city": "Ottawa",
+"distances": [
+"5K"
+],
+"url": "https://worldsmarathons.com/marathon/bougebouge-ottawa-la-cite"
+}
 }
 }

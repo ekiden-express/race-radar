@@ -495,6 +495,25 @@
 ],
 "surface": "Road"
 },
+"Canada|bougebougecalgary15skywalk": {
+"aims_certified": false,
+"city": "Calgary",
+"country": "Canada",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"5K"
+],
+"name": "BougeBouge Calgary +15 Skywalk",
+"popularity_flag": false,
+"region": "Canada",
+"registration_url": "https://worldsmarathons.com/marathon/bougebouge-calgary-15-skywalk",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Canada|bougebougemontrealunderground": {
 "aims_certified": false,
 "city": "Montréal",
@@ -509,6 +528,25 @@
 "popularity_flag": false,
 "region": "Canada",
 "registration_url": "https://worldsmarathons.com/marathon/bougebouge-montreal-underground-souterrain",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Canada|bougebougeottawalacité": {
+"aims_certified": false,
+"city": "Ottawa",
+"country": "Canada",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"5K"
+],
+"name": "BougeBouge Ottawa La Cité",
+"popularity_flag": false,
+"region": "Canada",
+"registration_url": "https://worldsmarathons.com/marathon/bougebouge-ottawa-la-cite",
 "sources": [
 "World's Marathons"
 ],
@@ -3229,7 +3267,8 @@
 "dates": [
 "2027-03-27"
 ],
-"name": "【東京・豊洲】THE CHALLENGE RACE TOYOSU 22【日本陸連公認】",
+"name": "[Tokyo/Toyosu] THE CHALLENGE RACE TOYOSU 22 [Japan Association of Athletics Federations Approved]",
+"name_local": "【東京・豊洲】THE CHALLENGE RACE TOYOSU 22【日本陸連公認】",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=155095&div=1",
@@ -3779,6 +3818,23 @@
 ],
 "surface": "Road"
 },
+"Japan|仙台国際ハーフマラソン": {
+"aims_certified": false,
+"city": "仙台市, Miyagi",
+"country": "Japan",
+"dates": [
+"2027-05-09"
+],
+"name": "Sendai International Half Marathon 2027 [Charity Category (General Category 2)]",
+"name_local": "仙台国際ハーフマラソン2027【チャリティ枠（一般の部２）】",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404455&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|別府大分毎日マラソン大会": {
 "aims_certified": false,
 "city": "別府市・大…, Oita",
@@ -4091,6 +4147,27 @@
 ],
 "surface": "Road"
 },
+"Japan|小田原尊徳マラソン": {
+"aims_certified": false,
+"city": "小田原市, Kanagawa",
+"country": "Japan",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"10K",
+"Half Marathon"
+],
+"name": "40th Odawara Sontoku Marathon",
+"name_local": "第40回小田原尊徳マラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=400333&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|岡の里名水マラソン大会": {
 "aims_certified": false,
 "city": "竹田市, Oita",
@@ -4121,7 +4198,8 @@
 "dates": [
 "2027-02-20"
 ],
-"name": "島あじマラソン2027",
+"name": "Shima-Aji Marathon 2027",
+"name_local": "島あじマラソン2027",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=157732&div=1",
@@ -4559,7 +4637,8 @@
 "Marathon",
 "Other"
 ],
-"name": "第34回津山加茂郷フルマラソン全国大会",
+"name": "34th Tsuyama Kamogō Full Marathon National Tournament",
+"name_local": "第34回津山加茂郷フルマラソン全国大会",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399855&div=1",
@@ -5660,12 +5739,13 @@
 "city": "Johor",
 "country": "Malaysia",
 "dates": [
-"2026-12-13"
+"2026-12-13",
+"2027-01-10"
 ],
 "distances": [
 "5K"
 ],
-"name": "Larian Semangat Johor",
+"name": "Larian Semangat Johor  (EVENT POSPONED TO 10 JAN 2027)",
 "popularity_flag": false,
 "region": "Southeast Asia",
 "registration_url": "https://www.jomrun.com/event/Larian-Semangat-Johor-Powered-By-JomRun",
@@ -7557,7 +7637,8 @@
 "Ultra",
 "Other"
 ],
-"name": "제40회UTMBINDEX/ITRA 지리산 종주",
+"name": "40th UTMBINDEX/ITRA Jirisan Traverse",
+"name_local": "제40회UTMBINDEX/ITRA 지리산 종주",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://koreatrail.net",
@@ -7846,6 +7927,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|김대중평화마라톤": {
+"aims_certified": false,
+"city": "뚝섬한강공원 수변무대",
+"country": "South Korea",
+"dates": [
+"2027-03-27"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "12th Kim Dae-jung Peace Marathon",
+"name_local": "제12회 김대중 평화 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://kdjrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|김완기배utmb지리산종주": {
 "aims_certified": false,
 "city": "화엄사,중산리,중산리",
@@ -7863,6 +7966,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://koreatrail.net",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|나눔레이스인용인": {
+"aims_certified": false,
+"city": "세리박 위드 용인",
+"country": "South Korea",
+"dates": [
+"2027-04-18"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "2027 Sharing Race in Yongin",
+"name_local": "2027 나눔 레이스 인 용인",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://nanumrun.or.kr/main.php",
 "sources": [
 "마라톤온라인"
 ],
@@ -8087,6 +8212,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|마스터즈하프마라톤": {
+"aims_certified": false,
+"city": "뚝섬한강공원 수변무대",
+"country": "South Korea",
+"dates": [
+"2027-05-23"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "4th Masters Half Marathon",
+"name_local": "제4회 마스터즈 하프 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://mastershalf.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|머니투데이방송삼일절마라톤": {
 "aims_certified": false,
 "city": "뚝섬한강공원 수변무대",
@@ -8299,7 +8446,8 @@
 "region": "East Asia",
 "registration_url": "http://www.busanmarathon.com",
 "sources": [
-"마라톤온라인"
+"마라톤온라인",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -9185,7 +9333,8 @@
 "Ultra",
 "Other"
 ],
-"name": "제39회지리산UTMB INDEX/ITRA국제",
+"name": "39th Jirisan UTMB INDEX/ITRA International",
+"name_local": "제39회지리산UTMB INDEX/ITRA국제",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://koreatrail.net",
@@ -9345,6 +9494,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|청춘레이스": {
+"aims_certified": false,
+"city": "우이천 다목적광장",
+"country": "South Korea",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2nd Youth Race",
+"name_local": "제2회 청춘레이스",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://youngrace.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|초코런": {
 "aims_certified": false,
 "city": "신정교하부육상트랙구장",
@@ -9361,6 +9532,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://www.chocorun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|태화강국제마라톤": {
+"aims_certified": false,
+"city": "태화강 국가정원 야외공연장",
+"country": "South Korea",
+"dates": [
+"2027-03-27"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "24th Taehwa River International Marathon",
+"name_local": "제24회 태화강 국제 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.ulsanmaeilmara.com",
 "sources": [
 "마라톤온라인"
 ],
@@ -9870,7 +10064,7 @@
 "name": "2027 ELLE RUN With Style",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13192",
+"registration_url": "https://bao-ming.com/eb/content/7247#reg",
 "sources": [
 "運動筆記"
 ],
@@ -9916,6 +10110,28 @@
 "sources": [
 "運動筆記",
 "Marathon Index"
+],
+"surface": "Road"
+},
+"Taiwan|goodmorningtaipei早安臺北城市路跑": {
+"aims_certified": false,
+"city": "Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-01-23"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 Good Morning Taipei City Run",
+"name_local": "2027 Good Morning Taipei早安臺北城市路跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13283",
+"sources": [
+"運動筆記"
 ],
 "surface": "Road"
 },
@@ -10958,7 +11174,8 @@
 "5K",
 "Other"
 ],
-"name": "2026國家地理雜誌野生動物路跑",
+"name": "2026 National Geographic Wildlife Run",
+"name_local": "2026國家地理雜誌野生動物路跑",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13281",
@@ -11200,7 +11417,8 @@
 "5K",
 "10K"
 ],
-"name": "2027屏東玉皇宮三陽開泰路跑活動",
+"name": "2027 Pingtung Yu-Huang Temple Prosperity Road Race",
+"name_local": "2027屏東玉皇宮三陽開泰路跑活動",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13279",
@@ -11288,7 +11506,8 @@
 "Marathon",
 "Other"
 ],
-"name": "2027年新竹縣第十一屆「戀戀桐花」全國馬拉松",
+"name": "2027 11th Hsinchu County \"Hakka Tung Blossom\" National Marathon",
+"name_local": "2027年新竹縣第十一屆「戀戀桐花」全國馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13282",
@@ -11620,7 +11839,8 @@
 "distances": [
 "Half Marathon"
 ],
-"name": "2027 第一屆普法道濟寺半程馬拉松",
+"name": "2027 1st Pufa Daoji Temple Half Marathon",
+"name_local": "2027 第一屆普法道濟寺半程馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13280",
