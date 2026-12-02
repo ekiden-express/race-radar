@@ -2716,6 +2716,28 @@
 ],
 "surface": "Road"
 },
+"Japan|jal向津具ダブルマラソン": {
+"aims_certified": false,
+"city": "長門市, Yamaguchi",
+"country": "Japan",
+"dates": [
+"2027-06-13"
+],
+"distances": [
+"Marathon",
+"Ultra",
+"Other"
+],
+"name": "11th JAL Mukatsugu Double Marathon",
+"name_local": "第11回 JAL 向津具（むかつく）ダブルマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401513&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|kagawamarugameinternationalhalfmarathon": {
 "aims_certified": true,
 "city": "Marugame",
@@ -3598,6 +3620,28 @@
 ],
 "surface": "Road"
 },
+"Japan|ふくしまシティハーフマラソン": {
+"aims_certified": false,
+"city": "福島市, Fukushima",
+"country": "Japan",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "Fukushima City Half Marathon 2027",
+"name_local": "ふくしまシティハーフマラソン2027",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401413&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|ふくやまイヤーエンドマラソン": {
 "aims_certified": false,
 "city": "福山市, Hiroshima",
@@ -3643,6 +3687,28 @@
 ],
 "surface": "Road"
 },
+"Japan|ゆめしま海道いきなマラソン": {
+"aims_certified": false,
+"city": "上島町, Ehime",
+"country": "Japan",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "38th Yumeshima Kaido Ikina Marathon",
+"name_local": "第38回ゆめしま海道いきなマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398379&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|よろこびのまち久喜マラソン": {
 "aims_certified": false,
 "city": "久喜市, Saitama",
@@ -3681,6 +3747,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=392387&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|カーター記念黒部名水マラソン": {
+"aims_certified": false,
+"city": "黒部市, Toyama",
+"country": "Japan",
+"dates": [
+"2027-05-23"
+],
+"distances": [
+"10K",
+"Marathon",
+"Other"
+],
+"name": "44th Carter Memorial Kurobe Meisui Marathon",
+"name_local": "第44回カーター記念黒部名水マラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402414&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -11406,6 +11494,27 @@
 ],
 "surface": "Road"
 },
+"Taiwan|屏東玉皇宮三陽開泰路跑": {
+"aims_certified": false,
+"city": "Pingtung",
+"country": "Taiwan",
+"dates": [
+"2027-03-01"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Pingtung Yuhuang Temple Prosperity Road Race",
+"name_local": "2027屏東玉皇宮三陽開泰路跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13279",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|屏東玉皇宮三陽開泰路跑活動": {
 "aims_certified": false,
 "city": "Pingtung",
@@ -12939,7 +13048,7 @@
 "name_local": "2027鳳山跑三校越野馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://www.joinnow.com.tw/run-step1.php?cnt_id=153",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13111",
 "sources": [
 "運動筆記"
 ],
