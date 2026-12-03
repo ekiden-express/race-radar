@@ -1,241 +1,193 @@
 [
  {
-  "name": "2027 Pingtung Yuhuang Temple Prosperity Road Race",
-  "name_local": "2027屏東玉皇宮三陽開泰路跑",
+  "name": "87th Vegetable Marathon in Tachikawa",
+  "name_local": "第87回 ベジタブルマラソンin立川",
   "region": "East Asia",
-  "country": "Taiwan",
-  "city": "Pingtung",
-  "race_date": "2027-03-01",
+  "country": "Japan",
+  "city": "立川市, Tokyo",
+  "race_date": "2026-12-26",
   "date_tbd": false,
   "distances": [
    "5K",
-   "10K"
+   "10K",
+   "Half Marathon",
+   "Other"
   ],
-  "distances_raw": "11K, 5K",
+  "distances_raw": "ハーフ, 10km, 5km, 親子1.5km, 親子1.5km",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "TWD",
+  "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-12-01",
-  "reg_close_date": "2027-01-03",
-  "reg_state_raw": "01-03截止",
+  "reg_open_date": "2026-05-30",
+  "reg_close_date": "2026-12-06",
+  "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13279",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=393674&div=1",
   "source_urls": [
-   "https://running.biji.co/index.php?q=competition&act=info&cid=13279"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=393674&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "bb9ca49985b9",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-03",
+  "last_seen_date": "2026-12-03"
+ },
+ {
+  "name": "Osaka RUNRUNRUN 2027 at Expo Commemoration Park",
+  "name_local": "大阪RUNRUNRUN 2027 in 万博記念公園",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "吹田市, Osaka",
+  "race_date": "2027-01-30",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon"
+  ],
+  "distances_raw": "ハーフマラソン（21.0975km）, リレーラン（5km×4人）",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-08-05",
+  "reg_close_date": "2026-12-09",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=394018&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=394018&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "03eebc341d7d",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-03",
+  "last_seen_date": "2026-12-03"
+ },
+ {
+  "name": "\"Safe Entry for Runners\" PRESENTS Japan National Stadium Relay Marathon (Half Marathon Part 1)",
+  "name_local": "“安心エントリー for ランナー” PRESENTS 国立競技場リレーマラソン（ハーフ第1部 ）",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "新宿区, Tokyo",
+  "race_date": "2027-02-07",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-09-26",
+  "reg_close_date": "2027-01-17",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154558&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154558&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "998dcf9e39ca",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-03",
+  "last_seen_date": "2026-12-03"
+ },
+ {
+  "name": "2027 Tunghai University Story Cup Marathon",
+  "name_local": "2027東海大學故事盃馬拉松",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "Taichung",
+  "race_date": "2027-03-20",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Other"
+  ],
+  "distances_raw": "21K, 8.4K, 4.2K",
+  "surface": "Road",
+  "cost_original": "NT$750–900",
+  "cost_currency": "TWD",
+  "cost_cad": 32.41,
+  "cost_cad_max": 38.89,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": "報名時間未定",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://www.focusline.com.tw/270327JA/personal",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13284"
   ],
   "sources": [
    "運動筆記"
   ],
   "note": null,
-  "id": "4e7e643f4acc",
+  "id": "d590f939dba7",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-02",
-  "last_seen_date": "2026-12-02"
+  "first_seen_date": "2026-12-03",
+  "last_seen_date": "2026-12-03"
  },
  {
-  "name": "38th Yumeshima Kaido Ikina Marathon",
-  "name_local": "第38回ゆめしま海道いきなマラソン",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "上島町, Ehime",
-  "race_date": "2027-03-07",
+  "name": "MIRI MEOW RUN",
+  "name_local": null,
+  "region": "Southeast Asia",
+  "country": "Malaysia",
+  "city": "Sarawak",
+  "race_date": "2027-05-02",
   "date_tbd": false,
-  "distances": [
-   "10K",
-   "Half Marathon",
-   "Other"
-  ],
-  "distances_raw": "ハーフ, 10km, 3km, 健康マラソン3km",
+  "distances": [],
+  "distances_raw": null,
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "JPY",
+  "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-10-01",
-  "reg_close_date": "2026-12-10",
+  "reg_open_date": null,
+  "reg_close_date": "2027-04-05",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398379&div=1",
+  "registration_url": "https://www.jomrun.com/event/Miri-Meow-Run-2027",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398379&div=1"
+   "https://www.jomrun.com/event/Miri-Meow-Run-2027"
   ],
   "sources": [
-   "RUNNET"
+   "JomRun"
   ],
-  "note": null,
-  "id": "3dfd75b1dd3e",
+  "note": "JomRun shows fees only after you log in – check site.",
+  "id": "555fbb5ac427",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-02",
-  "last_seen_date": "2026-12-02"
- },
- {
-  "name": "Kasumigaura Marathon 2027 [Standard Entry]",
-  "name_local": "かすみがうらマラソン2027【通常エントリー】",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "土浦市, Ibaraki",
-  "race_date": "2027-04-18",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "Marathon",
-   "Other"
-  ],
-  "distances_raw": "フルマラソン, 10マイル（約16.09km）, 5km, ウオーキング約16km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-12-01",
-  "reg_close_date": "2027-01-25",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398913&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398913&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "995303f4b672",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-02",
-  "last_seen_date": "2026-12-02"
- },
- {
-  "name": "Fukushima City Half Marathon 2027",
-  "name_local": "ふくしまシティハーフマラソン2027",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "福島市, Fukushima",
-  "race_date": "2027-05-16",
-  "date_tbd": false,
-  "distances": [
-   "10K",
-   "Half Marathon",
-   "Other"
-  ],
-  "distances_raw": "ハーフマラソン（21.0975km）, 10km, 3km, 2kmペアの部（ファンラン）, 1kmチャレンジ車いす（ファンラン）",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-12-01",
-  "reg_close_date": "2027-03-05",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401413&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401413&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "e96eeaa5ae9e",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-02",
-  "last_seen_date": "2026-12-02"
- },
- {
-  "name": "44th Carter Memorial Kurobe Meisui Marathon",
-  "name_local": "第44回カーター記念黒部名水マラソン",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "黒部市, Toyama",
-  "race_date": "2027-05-23",
-  "date_tbd": false,
-  "distances": [
-   "10K",
-   "Marathon",
-   "Other"
-  ],
-  "distances_raw": "マラソン（42.195km）, 10km, 車いす（7.3km）, 3km, 3km, ジョギング（3km）",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-12-01",
-  "reg_close_date": "2027-02-28",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402414&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402414&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "262cf5e1dfeb",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-02",
-  "last_seen_date": "2026-12-02"
- },
- {
-  "name": "11th JAL Mukatsugu Double Marathon",
-  "name_local": "第11回 JAL 向津具（むかつく）ダブルマラソン",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "長門市, Yamaguchi",
-  "race_date": "2027-06-13",
-  "date_tbd": false,
-  "distances": [
-   "Marathon",
-   "Ultra",
-   "Other"
-  ],
-  "distances_raw": "ダブルフルマラソン（84.39km）, シングルフルマラソン（42.195km）, 棚田ウォーク（約30km）",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-11-26",
-  "reg_close_date": "2027-02-26",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401513&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401513&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "1f9ce9f49e00",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-02",
-  "last_seen_date": "2026-12-02"
+  "first_seen_date": "2026-12-03",
+  "last_seen_date": "2026-12-03"
  }
 ]
