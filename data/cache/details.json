@@ -1349,5 +1349,20 @@
 "venue": "Marina Park City, MCC Hall",
 "reg_close_date": "2027-04-05"
 }
+},
+"https://www.jomrun.com/event/Borneo-Runfest": {
+"fetched": "2026-12-05",
+"v": 1,
+"data": {
+"race_date": "2027-04-11",
+"venue": "Tapak Dataran Likas",
+"reg_close_date": "2027-04-10",
+"distances_raw": "5KM, 10KM, 21.1KM",
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+]
+}
 }
 }
