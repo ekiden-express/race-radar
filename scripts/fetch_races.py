@@ -26,6 +26,7 @@ import biji  # noqa: E402
 import jomrun  # noqa: E402
 import roadrun  # noqa: E402
 import runnet  # noqa: E402
+import zuicool  # noqa: E402
 from common import ROOT, TODAY, Fetcher, fmt_money, race_id  # noqa: E402
 
 DATA = ROOT / "data" / "races.json"
@@ -171,6 +172,49 @@ def run_roadrun(f: Fetcher, cache: dict) -> list[dict]:
     return out
 
 
+def run_zuicool(f: Fetcher, cache: dict) -> list[dict]:
+    """最酷: mainland China (wanted provinces in full, elsewhere certified races only), Hong Kong and Macau."""
+    cfg = src_cfg("zuicool")
+    months_ahead = cfg.get("months_ahead", 6)
+    provinces = cfg.get("provinces", ["广东", "广西", "香港", "澳门"])
+    classes = [c.upper() for c in cfg.get("nationwide_classes", ["A"])]
+    months, d = [], TODAY.replace(day=1)
+    for _ in range(months_ahead):
+        months.append(d.month)
+        d = (d + dt.timedelta(days=32)).replace(day=1)
+    out: dict[str, dict] = {}
+    parsed = 0
+    for typ in cfg.get("types", ["run", "trail-run"]):
+        for m in months:
+            for page in range(1, cfg.get("pages_per_month", 1) + 1):
+                try:
+                    html = f.get(zuicool.LIST_URL.format(type=typ, month=m, page=page), f"zuicool_{typ}_{m}_{page}")
+                except Exception as e:  # noqa: BLE001
+                    log("  最酷 list failed", typ, m, page, e)
+                    continue
+                rows = zuicool.parse_list(html, trail=typ == "trail-run")
+                parsed += len(rows)
+                for r in rows:
+                    if zuicool.keep(r, provinces, classes):
+                        out.setdefault(r["detail_url"], r)
+                if not rows or max(r["race_date"] for r in rows) < TODAY.isoformat():
+                    break  # this page already reached past years
+    if not parsed:
+        raise RuntimeError("no races read from any 最酷 list page – the site layout may have changed")
+    races = list(out.values())
+    budget = [cfg.get("detail_pages_per_run", 40)]
+    for r in sorted(races, key=lambda r: (r.get("_province") not in provinces, r["race_date"])):
+        if worth_detail(r):
+            det = cached_detail(cache, r["detail_url"], lambda u: zuicool.parse_detail(f.get(u)), budget, zuicool.PARSER_VERSION)
+            if det:
+                apply_detail(r, det)
+        cls = r.pop("_cn_class", None)
+        r.pop("_province", None)
+        if cls and not r.get("note"):
+            r["note"] = f"Chinese Athletics Association class {cls} race"
+    return races
+
+
 PAST_EDITIONS: list[dict] = []
 DIRECTORY_STATS: dict = {}
 
@@ -183,7 +227,8 @@ def run_directories(f: Fetcher, cache: dict) -> list[dict]:
     return up
 
 
-SOURCES = {"directories": run_directories, "biji": run_biji, "jomrun": run_jomrun, "runnet": run_runnet, "roadrun": run_roadrun}
+SOURCES = {"directories": run_directories, "biji": run_biji, "jomrun": run_jomrun, "runnet": run_runnet, "roadrun": run_roadrun,
+           "zuicool": run_zuicool}
 
 
 def apply_detail(r: dict, d: dict) -> None:
