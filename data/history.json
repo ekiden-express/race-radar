@@ -1813,8 +1813,7 @@
 "region": "East Asia",
 "registration_url": "https://worldsmarathons.com/marathon/shanghai-sports-expo",
 "sources": [
-"World's Marathons",
-"Marathon Index"
+"World's Marathons"
 ],
 "surface": "Road"
 },
@@ -2558,6 +2557,23 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398213&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|boostyearendrun多摩川": {
+"aims_certified": false,
+"city": "川崎市高津…, Kanagawa",
+"country": "Japan",
+"dates": [
+"2026-12-27"
+],
+"name": "BOOST YEAR-END RUN 2026 @ Tamagawa【Half Marathon/10 km/5 km】",
+"name_local": "BOOST YEAR END RUN 2026＠多摩川【HALF/10km/5km】",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=149387&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -4207,6 +4223,23 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=394018&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|大阪淀川マラソン": {
+"aims_certified": false,
+"city": "大阪市淀川…, Osaka",
+"country": "Japan",
+"dates": [
+"2027-01-17"
+],
+"name": "25th Osaka Yodogawa Marathon",
+"name_local": "第25回大阪淀川マラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=151928&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -7488,6 +7521,25 @@
 ],
 "surface": "Road"
 },
+"Singapore|singaporemarathon": {
+"aims_certified": false,
+"city": "Singapore",
+"country": "Singapore",
+"dates": [
+"2026-12-06"
+],
+"distances": [
+"Marathon"
+],
+"name": "Singapore Marathon",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://marathon-index.com/races/singapore-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
 "Singapore|singaporet100triathlon": {
 "aims_certified": false,
 "country": "Singapore",
@@ -10089,7 +10141,7 @@
 "name_local": "20261226鄉鎮之美公益馬拉松—臺中后里場",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://www.focusline.com.tw/261226IA/personal",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13153",
 "sources": [
 "運動筆記"
 ],
@@ -11280,7 +11332,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=12893",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },

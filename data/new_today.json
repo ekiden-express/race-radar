@@ -1,78 +1,113 @@
 [
  {
-  "name": "Borneo Runfest",
+  "name": "Singapore Marathon",
   "name_local": null,
   "region": "Southeast Asia",
-  "country": "Malaysia",
-  "city": "Sabah",
-  "race_date": "2027-04-11",
+  "country": "Singapore",
+  "city": "Singapore",
+  "race_date": "2026-12-06",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K",
-   "Half Marathon"
+   "Marathon"
   ],
-  "distances_raw": "5KM, 10KM, 21.1KM",
+  "distances_raw": null,
   "surface": "Road",
   "cost_original": null,
   "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
-  "reg_close_date": "2027-04-10",
+  "reg_close_date": null,
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://www.jomrun.com/event/Borneo-Runfest",
+  "registration_url": "https://marathon-index.com/races/singapore-marathon/",
   "source_urls": [
-   "https://www.jomrun.com/event/Borneo-Runfest"
+   "https://marathon-index.com/races/singapore-marathon/"
   ],
   "sources": [
-   "JomRun"
+   "Marathon Index"
   ],
-  "note": "JomRun shows fees only after you log in – check site.",
-  "id": "1cb358e5b689",
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "db9906ba892c",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-05",
-  "last_seen_date": "2026-12-05"
+  "first_seen_date": "2026-12-06",
+  "last_seen_date": "2026-12-06"
  },
  {
-  "name": "Sendai International Half Marathon 2027 [Elite Division/Japan Association of Athletics Federations Registered Athletes Division]",
-  "name_local": "仙台国際ハーフマラソン2027【エリートの部／日本陸連登録競技者の部】",
+  "name": "BOOST YEAR-END RUN 2026 @ Tamagawa【Half Marathon/10 km/5 km】",
+  "name_local": "BOOST YEAR END RUN 2026＠多摩川【HALF/10km/5km】",
   "region": "East Asia",
   "country": "Japan",
-  "city": "仙台市, Miyagi",
-  "race_date": "2027-05-09",
+  "city": "川崎市高津…, Kanagawa",
+  "race_date": "2026-12-27",
   "date_tbd": false,
   "distances": [],
-  "distances_raw": "エリートの部, 日本陸連登録競技者の部, 一般の部（１・２）, 車いすの部",
+  "distances_raw": null,
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-12-01",
-  "reg_close_date": "2026-12-07",
+  "reg_open_date": "2026-07-08",
+  "reg_close_date": "2026-12-13",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404014&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=149387&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404014&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=149387&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "c7a159ed4313",
+  "id": "fbdd1f36fd27",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-05",
-  "last_seen_date": "2026-12-05"
+  "first_seen_date": "2026-12-06",
+  "last_seen_date": "2026-12-06"
+ },
+ {
+  "name": "25th Osaka Yodogawa Marathon",
+  "name_local": "第25回大阪淀川マラソン",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "大阪市淀川…, Osaka",
+  "race_date": "2027-01-17",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-08-13",
+  "reg_close_date": "2027-01-10",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=151928&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=151928&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "1cd134fa1b73",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-06",
+  "last_seen_date": "2026-12-06"
  }
 ]
