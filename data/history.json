@@ -3383,6 +3383,22 @@
 ],
 "surface": "Road"
 },
+"Japan|thechallengeraceyokohama13日本陸連公認": {
+"aims_certified": false,
+"city": "横浜市港北…, Kanagawa",
+"country": "Japan",
+"dates": [
+"2026-12-26"
+],
+"name": "【横浜】THE CHALLENGE RACE YOKOHAMA 13｜日本陸連公認",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=146029&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|tokushimamarathon": {
 "aims_certified": true,
 "country": "Japan",
@@ -3766,6 +3782,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399433&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|やまぐちきららニューイヤーハーフマラソン２０２７": {
+"aims_certified": false,
+"city": "山口市, Yamaguchi",
+"country": "Japan",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Other"
+],
+"name": "Yamaguchi Kirara New Year Half Marathon 2027",
+"name_local": "やまぐちきららニューイヤーハーフマラソン　２０２７",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398614&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -5345,6 +5383,29 @@
 ],
 "surface": "Road"
 },
+"Japan|鹿沼さつきマラソン": {
+"aims_certified": false,
+"city": "鹿沼市, Tochigi",
+"country": "Japan",
+"dates": [
+"2027-05-09"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "47th Kanuma Satsuki Marathon",
+"name_local": "第47回鹿沼さつきマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402457&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Laos|luangprabanghalfmarathon": {
 "aims_certified": false,
 "city": "Luang Prabang",
@@ -6716,6 +6777,27 @@
 "registration_url": "https://www.aims-worldrunning.org/races/10445.html",
 "sources": [
 "AIMS"
+],
+"surface": "Road"
+},
+"Malaysia|serembanhalf": {
+"aims_certified": false,
+"city": "Negeri Sembilan",
+"country": "Malaysia",
+"dates": [
+"2027-07-18"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "Seremban Half 2027",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://www.jomrun.com/event/Seremban-Half-2027-Powered-By-JomRun",
+"sources": [
+"JomRun"
 ],
 "surface": "Road"
 },
@@ -8450,6 +8532,49 @@
 "마라톤온라인"
 ],
 "surface": "Trail"
+},
+"South Korea|낭만러너마라톤": {
+"aims_certified": false,
+"city": "신정교 하부 영롱이 억새구장",
+"country": "South Korea",
+"dates": [
+"2027-02-20"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 Romantic Runner Marathon",
+"name_local": "2027 낭만러너마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://hope-young.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|네버스탑1500k돌파팀마라톤": {
+"aims_certified": false,
+"city": "전국",
+"country": "South Korea",
+"dates": [
+"2027-01-04"
+],
+"distances": [
+"Ultra"
+],
+"name": "2027 Never Stop 1.5M Breakthrough Team Marathon",
+"name_local": "2027 네버스탑 1500K 돌파 팀 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://comport.kr/sub/NEVERSTOP/index.html",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
 },
 "South Korea|대관령시리즈겨울편트레일런트레킹": {
 "aims_certified": false,
@@ -10508,7 +10633,7 @@
 "name_local": "2027 第八屆BC台灣柏釧公益路跑",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13184",
+"registration_url": "https://signup.lohasnet.tw/signup/4307",
 "sources": [
 "運動筆記"
 ],
@@ -10903,7 +11028,7 @@
 "name_local": "SKY HUNTER 奇岩連峰越野挑戰賽",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13287",
+"registration_url": "https://bao-ming.com/eb/content/7251#reg",
 "sources": [
 "運動筆記"
 ],
