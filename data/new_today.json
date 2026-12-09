@@ -1,11 +1,89 @@
 [
  {
-  "name": "【横浜】THE CHALLENGE RACE YOKOHAMA 13｜日本陸連公認",
-  "name_local": null,
+  "name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, January Edition",
+  "name_local": "最強市民飆5K－新北市5000公尺挑戰賽 一月場",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "New Taipei",
+  "race_date": "2027-01-13",
+  "date_tbd": false,
+  "distances": [
+   "5K"
+  ],
+  "distances_raw": "5K",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "TWD",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2027-01-04",
+  "reg_close_date": "2027-01-10",
+  "reg_state_raw": "01-10截止",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://twrunner.soonnet.org/road_run/index.html",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13290"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "a2ff65b0ea6d",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
+ },
+ {
+  "name": "Osaka Full Relay Marathon Festival 2027",
+  "name_local": "大阪フル・リレーマラソンフェスティバル2027",
   "region": "East Asia",
   "country": "Japan",
-  "city": "横浜市港北…, Kanagawa",
-  "race_date": "2026-12-26",
+  "city": "大阪市, Osaka",
+  "race_date": "2027-02-07",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "フルリレーマラソン（42.195km）, ハーフリレーマラソン（23.1km）, 親子ファミリーラン（約3.3km）",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-10-09",
+  "reg_close_date": "2027-01-20",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396937&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396937&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "e524ad59e0b6",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
+ },
+ {
+  "name": "SUMIDA Arakawa Skyview Marathon",
+  "name_local": "SUMIDA荒川スカイビューマラソン",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "墨田区, Tokyo",
+  "race_date": "2027-02-13",
   "date_tbd": false,
   "distances": [],
   "distances_raw": null,
@@ -14,263 +92,183 @@
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-04-29",
-  "reg_close_date": "2026-12-21",
+  "reg_open_date": "2026-09-09",
+  "reg_close_date": "2027-02-07",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=146029&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153981&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=146029&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153981&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "5576b8e5f508",
+  "id": "7cc1c24d8139",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
  },
  {
-  "name": "2027 Never Stop 1.5M Breakthrough Team Marathon",
-  "name_local": "2027 네버스탑 1500K 돌파 팀 마라톤",
+  "name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, February Edition",
+  "name_local": "最強市民飆5K－新北市5000公尺挑戰賽 二月場",
   "region": "East Asia",
-  "country": "South Korea",
-  "city": "전국",
-  "race_date": "2027-01-04",
+  "country": "Taiwan",
+  "city": "New Taipei",
+  "race_date": "2027-02-24",
   "date_tbd": false,
   "distances": [
-   "Ultra"
+   "5K"
   ],
-  "distances_raw": "팀마라톤1500K",
+  "distances_raw": "5K",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": "TWD",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
+  "reg_open_date": "2027-02-15",
+  "reg_close_date": "2027-02-21",
+  "reg_state_raw": "02-21截止",
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://comport.kr/sub/NEVERSTOP/index.html",
+  "registration_url": "https://twrunner.soonnet.org/road_run/index.html",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42027"
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13291"
   ],
   "sources": [
-   "마라톤온라인"
+   "運動筆記"
   ],
   "note": null,
-  "id": "bb1a5f45ab5b",
+  "id": "cd704d3b0a54",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
  },
  {
-  "name": "Southville City RoboRun 7KM Powered by Mah Sing",
-  "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Malaysia",
-  "city": "Selangor",
-  "race_date": "2027-01-09",
+  "name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, March Edition (Wan Jin Shi Co-branded Event)",
+  "name_local": "最強市民飆5K－新北市5000公尺挑戰賽 三月場 (萬金石聯名場)",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "New Taipei",
+  "race_date": "2027-03-18",
   "date_tbd": false,
   "distances": [
-   "Other"
+   "5K"
   ],
-  "distances_raw": "7KM",
+  "distances_raw": "5K",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": null,
+  "cost_currency": "TWD",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": "2027-01-08",
-  "reg_state_raw": null,
+  "reg_open_date": "2027-03-08",
+  "reg_close_date": "2027-03-14",
+  "reg_state_raw": "03-14截止",
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://www.jomrun.com/event/Southville-City-RoboRun-7KM-Powered-by-Mah-Sing",
+  "registration_url": "https://twrunner.soonnet.org/road_run/index.html",
   "source_urls": [
-   "https://www.jomrun.com/event/Southville-City-RoboRun-7KM-Powered-by-Mah-Sing"
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13292"
   ],
   "sources": [
-   "JomRun"
+   "運動筆記"
   ],
-  "note": "JomRun shows fees only after you log in – check site.",
-  "id": "8959d5990417",
+  "note": null,
+  "id": "9e97c6b39dd5",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
  },
  {
-  "name": "Yamaguchi Kirara New Year Half Marathon 2027",
-  "name_local": "やまぐちきららニューイヤーハーフマラソン　２０２７",
+  "name": "Akabane Sakura Marathon 2027, Kita Ward, Tokyo",
+  "name_local": "東京都北区赤羽さくらマラソン2027",
   "region": "East Asia",
   "country": "Japan",
-  "city": "山口市, Yamaguchi",
-  "race_date": "2027-01-10",
+  "city": "北区, Tokyo",
+  "race_date": "2027-04-03",
   "date_tbd": false,
   "distances": [
    "5K",
+   "10K",
    "Half Marathon",
    "Other"
   ],
-  "distances_raw": "ハーフマラソン, ハイブリッド駅伝（ハーフマラソン）, 5km, 3km, 3km親子ペア, 1km, 1km親子ペア",
+  "distances_raw": "スリークォーター（31.64625km）, ハーフ（21.0975km）, クォーター（10.54875km）, ワンエイト（5.274375km）, ハーフリレー（4区間）",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-10-06",
-  "reg_close_date": "2026-12-19",
+  "reg_open_date": "2026-11-14",
+  "reg_close_date": "2027-02-28",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398614&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401836&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398614&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401836&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "f3f2a23dc3bc",
+  "id": "67c9ab9f7607",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
  },
  {
-  "name": "2027 Romantic Runner Marathon",
-  "name_local": "2027 낭만러너마라톤",
+  "name": "2027 Banqiao Marathon Road Race",
+  "name_local": "2027板橋馬拉松路跑賽",
   "region": "East Asia",
-  "country": "South Korea",
-  "city": "신정교 하부 영롱이 억새구장",
-  "race_date": "2027-02-20",
+  "country": "Taiwan",
+  "city": "New Taipei",
+  "race_date": "2027-11-14",
   "date_tbd": false,
   "distances": [
    "5K",
    "10K",
    "Half Marathon",
-   "Other"
+   "Marathon"
   ],
-  "distances_raw": "하프,10km,5km,32 km",
+  "distances_raw": "42K, 21K, 10K, 5K",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": "TWD",
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
   "reg_close_date": null,
-  "reg_state_raw": null,
+  "reg_state_raw": "報名時間未定",
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://hope-young.kr",
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13293",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=41960"
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13293"
   ],
   "sources": [
-   "마라톤온라인"
+   "運動筆記"
   ],
   "note": null,
-  "id": "c23a7b6cdeee",
+  "id": "5b104ce4a93e",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
- },
- {
-  "name": "47th Kanuma Satsuki Marathon",
-  "name_local": "第47回鹿沼さつきマラソン",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "鹿沼市, Tochigi",
-  "race_date": "2027-05-09",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K",
-   "Half Marathon",
-   "Other"
-  ],
-  "distances_raw": "松波コース（ハーフ）, 晃山コース（10km）, 華宝コース（5km）, 貴公子コース（3km）, 白玲コース（2km）",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-12-01",
-  "reg_close_date": "2027-02-11",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402457&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402457&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "bbb851afc28a",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
- },
- {
-  "name": "Seremban Half 2027",
-  "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Malaysia",
-  "city": "Negeri Sembilan",
-  "race_date": "2027-07-18",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K",
-   "Half Marathon"
-  ],
-  "distances_raw": "5KM, 10KM, 21.1KM",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": null,
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": "2027-07-17",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://www.jomrun.com/event/Seremban-Half-2027-Powered-By-JomRun",
-  "source_urls": [
-   "https://www.jomrun.com/event/Seremban-Half-2027-Powered-By-JomRun"
-  ],
-  "sources": [
-   "JomRun"
-  ],
-  "note": "JomRun shows fees only after you log in – check site.",
-  "id": "023bdeebe52e",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-08",
-  "last_seen_date": "2026-12-08"
+  "first_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-09"
  }
 ]

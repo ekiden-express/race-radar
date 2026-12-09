@@ -3224,6 +3224,23 @@
 ],
 "surface": "Road"
 },
+"Japan|sumida荒川スカイビューマラソン": {
+"aims_certified": false,
+"city": "墨田区, Tokyo",
+"country": "Japan",
+"dates": [
+"2027-02-13"
+],
+"name": "SUMIDA Arakawa Skyview Marathon",
+"name_local": "SUMIDA荒川スカイビューマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153981&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|takasakicityはるな梅マラソン": {
 "aims_certified": false,
 "city": "高崎市, Gunma",
@@ -4378,6 +4395,28 @@
 ],
 "surface": "Road"
 },
+"Japan|大阪フルリレーマラソンフェスティバル": {
+"aims_certified": false,
+"city": "大阪市, Osaka",
+"country": "Japan",
+"dates": [
+"2027-02-07"
+],
+"distances": [
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Osaka Full Relay Marathon Festival 2027",
+"name_local": "大阪フル・リレーマラソンフェスティバル2027",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396937&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|大阪淀川マラソン": {
 "aims_certified": false,
 "city": "大阪市淀川…, Osaka",
@@ -4775,6 +4814,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=395577&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|東京都北区赤羽さくらマラソン": {
+"aims_certified": false,
+"city": "北区, Tokyo",
+"country": "Japan",
+"dates": [
+"2027-04-03"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "Akabane Sakura Marathon 2027, Kita Ward, Tokyo",
+"name_local": "東京都北区赤羽さくらマラソン2027",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401836&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -12633,6 +12695,66 @@
 ],
 "surface": "Road"
 },
+"Taiwan|最強市民飆5k新北市5000公尺挑戰賽一月場": {
+"aims_certified": false,
+"city": "New Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-01-13"
+],
+"distances": [
+"5K"
+],
+"name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, January Edition",
+"name_local": "最強市民飆5K－新北市5000公尺挑戰賽 一月場",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://twrunner.soonnet.org/road_run/index.html",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|最強市民飆5k新北市5000公尺挑戰賽三月場": {
+"aims_certified": false,
+"city": "New Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-03-18"
+],
+"distances": [
+"5K"
+],
+"name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, March Edition (Wan Jin Shi Co-branded Event)",
+"name_local": "最強市民飆5K－新北市5000公尺挑戰賽 三月場 (萬金石聯名場)",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://twrunner.soonnet.org/road_run/index.html",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|最強市民飆5k新北市5000公尺挑戰賽二月場": {
+"aims_certified": false,
+"city": "New Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-02-24"
+],
+"distances": [
+"5K"
+],
+"name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, February Edition",
+"name_local": "最強市民飆5K－新北市5000公尺挑戰賽 二月場",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://twrunner.soonnet.org/road_run/index.html",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|最強市民飆5k新北市5000公尺挑戰賽十一月場": {
 "aims_certified": false,
 "city": "New Taipei",
@@ -12757,6 +12879,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://www.focusline.com.tw/270327JA/personal",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|板橋馬拉松路跑賽": {
+"aims_certified": false,
+"city": "New Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-11-14"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "2027 Banqiao Marathon Road Race",
+"name_local": "2027板橋馬拉松路跑賽",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13293",
 "sources": [
 "運動筆記"
 ],
