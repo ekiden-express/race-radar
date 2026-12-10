@@ -1,89 +1,11 @@
 [
  {
-  "name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, January Edition",
-  "name_local": "最強市民飆5K－新北市5000公尺挑戰賽 一月場",
-  "region": "East Asia",
-  "country": "Taiwan",
-  "city": "New Taipei",
-  "race_date": "2027-01-13",
-  "date_tbd": false,
-  "distances": [
-   "5K"
-  ],
-  "distances_raw": "5K",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "TWD",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2027-01-04",
-  "reg_close_date": "2027-01-10",
-  "reg_state_raw": "01-10截止",
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://twrunner.soonnet.org/road_run/index.html",
-  "source_urls": [
-   "https://running.biji.co/index.php?q=competition&act=info&cid=13290"
-  ],
-  "sources": [
-   "運動筆記"
-  ],
-  "note": null,
-  "id": "a2ff65b0ea6d",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
- },
- {
-  "name": "Osaka Full Relay Marathon Festival 2027",
-  "name_local": "大阪フル・リレーマラソンフェスティバル2027",
+  "name": "Tamagawa Marathon Grand Prix 2027 New Year",
+  "name_local": "多摩川マラソングランプリ2027 NewYear",
   "region": "East Asia",
   "country": "Japan",
-  "city": "大阪市, Osaka",
-  "race_date": "2027-02-07",
-  "date_tbd": false,
-  "distances": [
-   "Half Marathon",
-   "Marathon",
-   "Other"
-  ],
-  "distances_raw": "フルリレーマラソン（42.195km）, ハーフリレーマラソン（23.1km）, 親子ファミリーラン（約3.3km）",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-10-09",
-  "reg_close_date": "2027-01-20",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396937&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396937&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "e524ad59e0b6",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
- },
- {
-  "name": "SUMIDA Arakawa Skyview Marathon",
-  "name_local": "SUMIDA荒川スカイビューマラソン",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "墨田区, Tokyo",
-  "race_date": "2027-02-13",
+  "city": "調布市, Tokyo",
+  "race_date": "2027-01-03",
   "date_tbd": false,
   "distances": [],
   "distances_raw": null,
@@ -92,110 +14,151 @@
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-09-09",
-  "reg_close_date": "2027-02-07",
+  "reg_open_date": "2026-10-17",
+  "reg_close_date": "2026-12-21",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153981&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=156399&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153981&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=156399&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "7cc1c24d8139",
+  "id": "e0d9a8d14bba",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
  },
  {
-  "name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, February Edition",
-  "name_local": "最強市民飆5K－新北市5000公尺挑戰賽 二月場",
-  "region": "East Asia",
-  "country": "Taiwan",
-  "city": "New Taipei",
-  "race_date": "2027-02-24",
-  "date_tbd": false,
-  "distances": [
-   "5K"
-  ],
-  "distances_raw": "5K",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "TWD",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2027-02-15",
-  "reg_close_date": "2027-02-21",
-  "reg_state_raw": "02-21截止",
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://twrunner.soonnet.org/road_run/index.html",
-  "source_urls": [
-   "https://running.biji.co/index.php?q=competition&act=info&cid=13291"
-  ],
-  "sources": [
-   "運動筆記"
-  ],
-  "note": null,
-  "id": "cd704d3b0a54",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
- },
- {
-  "name": "The Strongest Citizen 5K Race – New Taipei City 5000-Meter Challenge, March Edition (Wan Jin Shi Co-branded Event)",
-  "name_local": "最強市民飆5K－新北市5000公尺挑戰賽 三月場 (萬金石聯名場)",
-  "region": "East Asia",
-  "country": "Taiwan",
-  "city": "New Taipei",
-  "race_date": "2027-03-18",
-  "date_tbd": false,
-  "distances": [
-   "5K"
-  ],
-  "distances_raw": "5K",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "TWD",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2027-03-08",
-  "reg_close_date": "2027-03-14",
-  "reg_state_raw": "03-14截止",
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://twrunner.soonnet.org/road_run/index.html",
-  "source_urls": [
-   "https://running.biji.co/index.php?q=competition&act=info&cid=13292"
-  ],
-  "sources": [
-   "運動筆記"
-  ],
-  "note": null,
-  "id": "9e97c6b39dd5",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
- },
- {
-  "name": "Akabane Sakura Marathon 2027, Kita Ward, Tokyo",
-  "name_local": "東京都北区赤羽さくらマラソン2027",
+  "name": "Yodo River Eco Marathon 2027 New Year's Special (Full, Half, 10K, Fun Run 5K)",
+  "name_local": "淀川エコマラソン２０２７新春スペシャル（フル・ハーフ・１０キロ・ファンラン５キロ））",
   "region": "East Asia",
   "country": "Japan",
-  "city": "北区, Tokyo",
-  "race_date": "2027-04-03",
+  "city": "大阪市淀川…, Osaka",
+  "race_date": "2027-01-10",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-09-27",
+  "reg_close_date": "2026-12-28",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154908&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154908&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "1cf808d701b3",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "2027 Goguryeo Marathon",
+  "name_local": "2027 고구려마라톤",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "성북구 우이천 다목적광장",
+  "race_date": "2027-02-21",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "풀,하프,10km,32Km 코스",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://runable.me",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=42035"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "88a0e70702f5",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "2027 Anyangcheon Spring Marathon",
+  "name_local": "2027 안양천 새봄맞이 마라톤",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "신정교 하부 영롱이 억새구장",
+  "race_date": "2027-03-06",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": "하프,10km,5km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://new-spring.kr/",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=42039"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "d3b538bd122a",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "2027 ZEPRO RUN National Half Marathon - Taoyuan",
+  "name_local": "2027 ZEPRO RUN 全國半程馬拉松 - 桃園場",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "Taoyuan",
+  "race_date": "2027-03-21",
   "date_tbd": false,
   "distances": [
    "5K",
@@ -203,40 +166,80 @@
    "Half Marathon",
    "Other"
   ],
-  "distances_raw": "スリークォーター（31.64625km）, ハーフ（21.0975km）, クォーター（10.54875km）, ワンエイト（5.274375km）, ハーフリレー（4区間）",
+  "distances_raw": "21K, 10K, 3.5K",
+  "surface": "Road",
+  "cost_original": "NT$980–2,080",
+  "cost_currency": "TWD",
+  "cost_cad": 42.38,
+  "cost_cad_max": 89.95,
+  "reg_open_date": "2026-12-10",
+  "reg_close_date": "2027-01-14",
+  "reg_state_raw": "01-14截止",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=379&Register=true&ActionStr=Create&Team=false",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13294"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "ede48052c219",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "22nd Fuefuki City Momonosato Marathon",
+  "name_local": "第22回 笛吹市桃の里マラソン大会",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "笛吹市, Yamanashi",
+  "race_date": "2027-04-04",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Other"
+  ],
+  "distances_raw": "ハーフ, 3.5km（ペア）, 3.5km（個人）, 10km",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-11-14",
-  "reg_close_date": "2027-02-28",
+  "reg_open_date": "2026-12-01",
+  "reg_close_date": "2027-02-12",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401836&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=403313&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401836&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=403313&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "67c9ab9f7607",
+  "id": "28d607bb33d6",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
  },
  {
-  "name": "2027 Banqiao Marathon Road Race",
-  "name_local": "2027板橋馬拉松路跑賽",
+  "name": "2027 World Run Marathon Festa",
+  "name_local": "2027 월드런 마라톤 페스타",
   "region": "East Asia",
-  "country": "Taiwan",
-  "city": "New Taipei",
-  "race_date": "2027-11-14",
+  "country": "South Korea",
+  "city": "금산세계인삼엑스포광장",
+  "race_date": "2027-04-10",
   "date_tbd": false,
   "distances": [
    "5K",
@@ -244,31 +247,189 @@
    "Half Marathon",
    "Marathon"
   ],
-  "distances_raw": "42K, 21K, 10K, 5K",
+  "distances_raw": "풀,하프,10km,5km",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "TWD",
+  "cost_currency": "KRW",
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
   "reg_close_date": null,
-  "reg_state_raw": "報名時間未定",
+  "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13293",
+  "registration_url": "http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
   "source_urls": [
-   "https://running.biji.co/index.php?q=competition&act=info&cid=13293"
+   "http://www.roadrun.co.kr/schedule/view.php?no=42040"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "0c972063a3fc",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "23rd Cheongnamdae Ultramarathon",
+  "name_local": "제23회 청남대울트라마라톤대회",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "청남대",
+  "race_date": "2027-04-10",
+  "date_tbd": false,
+  "distances": [
+   "Ultra"
+  ],
+  "distances_raw": "100km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://cndu.kr",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=42034"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "0ee17d924cd5",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "2027 ZEPRO RUN National Half Marathon - Kaohsiung",
+  "name_local": "2027 ZEPRO RUN 全國半程馬拉松 - 高雄場",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "Kaohsiung",
+  "race_date": "2027-04-11",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Other"
+  ],
+  "distances_raw": "21K, 10K, 4K",
+  "surface": "Road",
+  "cost_original": "NT$980–2,080",
+  "cost_currency": "TWD",
+  "cost_cad": 42.38,
+  "cost_cad_max": 89.95,
+  "reg_open_date": "2026-12-11",
+  "reg_close_date": "2027-01-14",
+  "reg_state_raw": "01-14截止",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13295",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13295"
   ],
   "sources": [
    "運動筆記"
   ],
   "note": null,
-  "id": "5b104ce4a93e",
+  "id": "0a4b1a10c08b",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-09",
-  "last_seen_date": "2026-12-09"
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "2nd Anyangcheon Cherry Blossom Marathon",
+  "name_local": "제2회 안양천 벚꽃 마라톤",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "안양천 영롱이 억새구장",
+  "race_date": "2027-04-11",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": "하프,10km,5km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://flowerrun.kr/",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=42037"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "97b14ca28aeb",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
+ },
+ {
+  "name": "2nd Anyangcheon Rose Festival Marathon",
+  "name_local": "제2회 안양천 장미꽃 축제 마라톤",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "신정교 하부 영롱이 억새구장",
+  "race_date": "2027-05-22",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": "하프,10km,5km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://roserun.kr/",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=42038"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "6b36f3cdf8d1",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-10",
+  "last_seen_date": "2026-12-10"
  }
 ]

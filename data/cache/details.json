@@ -1306,7 +1306,7 @@
 }
 },
 "https://running.biji.co/index.php?q=competition&act=info&cid=13273": {
-"fetched": "2026-12-03",
+"fetched": "2026-12-10",
 "v": 4,
 "data": {
 "official_url": "https://great-wall-marathon.com/race",
@@ -1353,7 +1353,7 @@
 }
 },
 "https://running.biji.co/index.php?q=competition&act=info&cid=13284": {
-"fetched": "2026-12-03",
+"fetched": "2026-12-10",
 "v": 4,
 "data": {
 "registration_url": "https://www.focusline.com.tw/270327JA/personal",
@@ -1364,7 +1364,7 @@
 }
 },
 "https://www.jomrun.com/event/Miri-Meow-Run-2027": {
-"fetched": "2026-12-03",
+"fetched": "2026-12-10",
 "v": 1,
 "data": {
 "race_date": "2027-05-02",
@@ -1460,6 +1460,27 @@
 "v": 4,
 "data": {
 "fee_hint": "大會服務 | 集結主會場動線流暢度及大會流程安排是否得宜 | 點擊評分 | 賽事CP值 | 報名費用及參賽紀念品的性價比，賽程中補給是否豐盛 | 點擊評分 | 賽道特色 | 賽道沿線風景與其他人文特色 | 點擊評分 | 跑者貼心服務 | 主辦單位是否提供其他貼心服務，例如交通接駁、停車安排；或者應援團安排、沖澡服務等 | 點擊評分 | 請選擇參賽組別 | 42K 42K | 21K 21K | 10K 10K | 5K 5K | 送出 | 賽事提問 | 2027板橋馬拉松路跑賽 | 送出 | 已收藏，可至個人專頁 | 收藏專區 | 查看已收藏的賽事 | 關於筆記 | 行銷合作 | 跑步學堂 | 服務條款及隱私權政策 | 照片線上服務條款 | 聯絡我們 | H2U永悅健康股份有限公司 版權所有 轉載必究 | 請在此留"
+}
+},
+"https://running.biji.co/index.php?q=competition&act=info&cid=13294": {
+"fetched": "2026-12-10",
+"v": 4,
+"data": {
+"registration_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=379&Register=true&ActionStr=Create&Team=false",
+"cost_currency": "TWD",
+"cost_low": 980.0,
+"cost_high": 2080.0,
+"cost_original": "NT$980–2,080"
+}
+},
+"https://running.biji.co/index.php?q=competition&act=info&cid=13295": {
+"fetched": "2026-12-10",
+"v": 4,
+"data": {
+"cost_currency": "TWD",
+"cost_low": 980.0,
+"cost_high": 2080.0,
+"cost_original": "NT$980–2,080"
 }
 }
 }

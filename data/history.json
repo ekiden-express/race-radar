@@ -4351,6 +4351,23 @@
 ],
 "surface": "Road"
 },
+"Japan|多摩川マラソングランプリnewyear": {
+"aims_certified": false,
+"city": "調布市, Tokyo",
+"country": "Japan",
+"dates": [
+"2027-01-03"
+],
+"name": "Tamagawa Marathon Grand Prix 2027 New Year",
+"name_local": "多摩川マラソングランプリ2027 NewYear",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=156399&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|大島大橋開通50周年サザンセト大島ロードレース": {
 "aims_certified": false,
 "city": "周防大島町, Yamaguchi",
@@ -5085,6 +5102,23 @@
 ],
 "surface": "Road"
 },
+"Japan|淀川エコマラソン２０２７新春スペシャル": {
+"aims_certified": false,
+"city": "大阪市淀川…, Osaka",
+"country": "Japan",
+"dates": [
+"2027-01-10"
+],
+"name": "Yodo River Eco Marathon 2027 New Year's Special (Full, Half, 10K, Fun Run 5K)",
+"name_local": "淀川エコマラソン２０２７新春スペシャル（フル・ハーフ・１０キロ・ファンラン５キロ））",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154908&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|淀川マラソンウォーク": {
 "aims_certified": false,
 "city": "大阪市・守…, Osaka",
@@ -5319,6 +5353,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398693&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|笛吹市桃の里マラソン大会": {
+"aims_certified": false,
+"city": "笛吹市, Yamanashi",
+"country": "Japan",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "22nd Fuefuki City Momonosato Marathon",
+"name_local": "第22回 笛吹市桃の里マラソン大会",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=403313&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -8340,6 +8396,7 @@
 "city": "한강시민공원 뚝섬유원지 수변마",
 "country": "South Korea",
 "dates": [
+"2027-02-21",
 "2027-02-28"
 ],
 "distances": [
@@ -9485,6 +9542,72 @@
 ],
 "surface": "Road"
 },
+"South Korea|안양천벚꽃마라톤": {
+"aims_certified": false,
+"city": "안양천 영롱이 억새구장",
+"country": "South Korea",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2nd Anyangcheon Cherry Blossom Marathon",
+"name_local": "제2회 안양천 벚꽃 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://flowerrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|안양천새봄맞이마라톤": {
+"aims_certified": false,
+"city": "신정교 하부 영롱이 억새구장",
+"country": "South Korea",
+"dates": [
+"2027-03-06"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Anyangcheon Spring Marathon",
+"name_local": "2027 안양천 새봄맞이 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://new-spring.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|안양천장미꽃축제마라톤": {
+"aims_certified": false,
+"city": "신정교 하부 영롱이 억새구장",
+"country": "South Korea",
+"dates": [
+"2027-05-22"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2nd Anyangcheon Rose Festival Marathon",
+"name_local": "제2회 안양천 장미꽃 축제 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://roserun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|안중근평화마라톤": {
 "aims_certified": false,
 "city": "여의도한강공원 물빛광장",
@@ -9703,6 +9826,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://wonju.raceplan.co.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|월드런마라톤페스타": {
+"aims_certified": false,
+"city": "금산세계인삼엑스포광장",
+"country": "South Korea",
+"dates": [
+"2027-04-10"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "2027 World Run Marathon Festa",
+"name_local": "2027 월드런 마라톤 페스타",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
 "sources": [
 "마라톤온라인"
 ],
@@ -10222,6 +10368,26 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://runwithus.co.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|청남대울트라마라톤대회": {
+"aims_certified": false,
+"city": "청남대",
+"country": "South Korea",
+"dates": [
+"2027-04-10"
+],
+"distances": [
+"Ultra"
+],
+"name": "23rd Cheongnamdae Ultramarathon",
+"name_local": "제23회 청남대울트라마라톤대회",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://cndu.kr",
 "sources": [
 "마라톤온라인"
 ],
@@ -11399,6 +11565,51 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13230",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|zeprorun全國半程馬拉松桃園場": {
+"aims_certified": false,
+"city": "Taoyuan",
+"country": "Taiwan",
+"dates": [
+"2027-03-21"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 ZEPRO RUN National Half Marathon - Taoyuan",
+"name_local": "2027 ZEPRO RUN 全國半程馬拉松 - 桃園場",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=379&Register=true&ActionStr=Create&Team=false",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|zeprorun全國半程馬拉松高雄場": {
+"aims_certified": false,
+"city": "Kaohsiung",
+"country": "Taiwan",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 ZEPRO RUN National Half Marathon - Kaohsiung",
+"name_local": "2027 ZEPRO RUN 全國半程馬拉松 - 高雄場",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13295",
 "sources": [
 "運動筆記"
 ],
