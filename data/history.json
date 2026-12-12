@@ -4542,6 +4542,23 @@
 ],
 "surface": "Road"
 },
+"Japan|安心エントリーforランナーpresentsmufgスタジアムリレーマラソン": {
+"aims_certified": false,
+"city": "新宿区, Tokyo",
+"country": "Japan",
+"dates": [
+"2027-02-07"
+],
+"name": "Peace of Mind Entry for Runners PRESENTS MUFG Stadium Relay Marathon (Half Part 1)",
+"name_local": "安心エントリー for ランナー PRESENTS MUFGスタジアムリレーマラソン（ハーフ第1部）",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154558&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|安心エントリーforランナーpresents国立競技場リレーマラソン": {
 "aims_certified": false,
 "city": "新宿区, Tokyo",
@@ -5415,6 +5432,27 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=154606&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|軽井沢ハーフマラソン": {
+"aims_certified": false,
+"city": "軽井沢町, Nagano",
+"country": "Japan",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"Half Marathon",
+"Other"
+],
+"name": "Karuizawa Half Marathon 2027",
+"name_local": "軽井沢ハーフマラソン2027",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402435&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -8784,6 +8822,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|대구붕어빵트레일": {
+"aims_certified": false,
+"city": "앞산 강당골입구",
+"country": "South Korea",
+"dates": [
+"2027-02-14"
+],
+"distances": [
+"10K",
+"Half Marathon"
+],
+"name": "2027 Daegu Fish-Shaped Pastry Trail",
+"name_local": "2027 대구 붕어빵트레일",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.mtrailrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Trail"
+},
 "South Korea|대전보문산트레일": {
 "aims_certified": false,
 "city": "오월드 주차장",
@@ -11567,7 +11626,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13099",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
