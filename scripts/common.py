@@ -216,12 +216,14 @@ def parse_fees(text: str, default_currency: str | None = None) -> tuple[str | No
 
 def plausible(cur: str, v: float) -> bool:
     lo, hi = {"TWD": (200, 10000), "HKD": (50, 3000), "MYR": (20, 1000), "SGD": (10, 500),
-              "JPY": (1000, 60000), "KRW": (10000, 400000), "THB": (200, 10000), "CAD": (10, 500)}.get(cur, (1, 10**7))
+              "JPY": (1000, 60000), "KRW": (10000, 400000), "THB": (200, 10000), "CAD": (10, 500),
+              "CNY": (30, 3000), "MOP": (50, 3000)}.get(cur, (1, 10**7))
     return lo <= v <= hi
 
 
 def fmt_money(cur: str, lo: float, hi: float | None = None) -> str:
-    sym = {"TWD": "NT$", "HKD": "HK$", "MYR": "RM", "SGD": "S$", "JPY": "¥", "KRW": "₩", "THB": "฿", "CAD": "C$"}.get(cur, cur + " ")
+    sym = {"TWD": "NT$", "HKD": "HK$", "MYR": "RM", "SGD": "S$", "JPY": "¥", "KRW": "₩", "THB": "฿", "CAD": "C$",
+           "CNY": "CN¥", "MOP": "MOP$"}.get(cur, cur + " ")
     f = lambda v: f"{v:,.0f}" if v == int(v) else f"{v:,.2f}"
     return f"{sym}{f(lo)}" + (f"–{f(hi)}" if hi and hi != lo else "")
 

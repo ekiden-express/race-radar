@@ -33,6 +33,30 @@
    "detail_pages_per_run": 30
   },
   {
+   "id": "zuicool",
+   "name": "最酷",
+   "enabled": true,
+   "priority": 5,
+   "region": "East Asia",
+   "types": [
+    "run",
+    "trail-run"
+   ],
+   "months_ahead": 6,
+   "pages_per_month": 1,
+   "detail_pages_per_run": 40,
+   "provinces": [
+    "广东",
+    "广西",
+    "香港",
+    "澳门"
+   ],
+   "nationwide_classes": [
+    "A"
+   ],
+   "_note": "zuicool.com, mainland China's main race calendar. Lists every race in the provinces above (Greater Bay Area and Guilin by default; add e.g. \"福建\" or \"云南\" to widen) and Chinese Athletics Association class A races anywhere in China. Some races accept Chinese nationals only; the race note says so when the page does."
+  },
+  {
    "id": "directories",
    "name": "Race directories",
    "enabled": true,
