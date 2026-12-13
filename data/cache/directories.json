@@ -8414,5 +8414,21 @@
 ],
 "url": "https://worldsmarathons.com/marathon/bougebouge-ottawa-la-cite"
 }
+},
+"https://worldsmarathons.com/marathon/mandalay-international-marathon": {
+"fetched": "2026-12-13",
+"v": 1,
+"data": {
+"name": "Yoma Mandalay International Marathon",
+"race_date": "2027-01-10",
+"country": "Myanmar",
+"region": "Southeast Asia",
+"city": "Mandalay",
+"distances": [
+"Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/mandalay-international-marathon"
+}
 }
 }

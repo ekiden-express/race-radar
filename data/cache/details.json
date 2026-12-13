@@ -1482,5 +1482,16 @@
 "cost_high": 2080.0,
 "cost_original": "NT$980–2,080"
 }
+},
+"https://running.biji.co/index.php?q=competition&act=info&cid=13296": {
+"fetched": "2026-12-13",
+"v": 4,
+"data": {
+"registration_url": "https://www.focusline.com.tw/270509KA/personal",
+"cost_currency": "TWD",
+"cost_low": 800.0,
+"cost_high": 1000.0,
+"cost_original": "NT$800–1,000"
+}
 }
 }

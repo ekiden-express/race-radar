@@ -6283,9 +6283,8 @@
 "name": "Langkawi International Half Marathon",
 "popularity_flag": false,
 "region": "Southeast Asia",
-"registration_url": "https://worldsmarathons.com/marathon/langkawi-international-half-marathon",
+"registration_url": "https://marathon-index.com/races/langkawi-marathon/",
 "sources": [
-"World's Marathons",
 "Marathon Index"
 ],
 "surface": "Road"
@@ -6414,7 +6413,7 @@
 "distances": [
 "10K"
 ],
-"name": "Mercedes-Benz BR Jaya Run 2026 - Kuching",
+"name": "Mercedes-Benz BR Jaya Run 2026 - Kuching (EVENT CANCELLED)",
 "popularity_flag": false,
 "region": "Southeast Asia",
 "registration_url": "https://www.jomrun.com/event/Mercedes-Benz-BR-Jaya-Run-2026-Kuching",
@@ -7227,6 +7226,26 @@
 "name": "KBZ Community 10-mile Run",
 "region": "Southeast Asia",
 "registration_url": "https://worldsmarathons.com/marathon/yangon-community-run",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Myanmar|yomamandalayinternationalmarathon": {
+"aims_certified": false,
+"city": "Mandalay",
+"country": "Myanmar",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"Marathon",
+"Other"
+],
+"name": "Yoma Mandalay International Marathon",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://worldsmarathons.com/marathon/mandalay-international-marathon",
 "sources": [
 "World's Marathons"
 ],
@@ -8471,6 +8490,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://runable.me",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|고래마라톤": {
+"aims_certified": false,
+"city": "울산광역시 태화강 둔치",
+"country": "South Korea",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Whale Marathon",
+"name_local": "2027 고래마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
 "sources": [
 "마라톤온라인"
 ],
@@ -11581,7 +11622,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13063",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -11831,6 +11873,26 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://www.focusline.com.tw/270214KV/personal",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|元宵節一起追火星太空漫步35k": {
+"aims_certified": false,
+"city": "Taichung",
+"country": "Taiwan",
+"dates": [
+"2027-02-20"
+],
+"distances": [
+"5K"
+],
+"name": "Let's Chase Mars Together on the Lantern Festival – A 3–5K Space Walk",
+"name_local": "元宵節一起追火星～太空漫步 3–5K",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13286",
 "sources": [
 "運動筆記"
 ],
@@ -12563,6 +12625,28 @@
 ],
 "surface": "Road"
 },
+"Taiwan|年rise媽祖祈福路跑鹿港場": {
+"aims_certified": false,
+"city": "Changhua",
+"country": "Taiwan",
+"dates": [
+"2027-05-09"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "2027 3rd Rise Mazu Blessing Run - Lukang Event",
+"name_local": "2027年第三屆Rise媽祖祈福路跑-鹿港場",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://www.focusline.com.tw/270509KA/personal",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|年嘉義半程馬拉松": {
 "aims_certified": false,
 "city": "Chiayi County",
@@ -12980,7 +13064,7 @@
 "name": "Zengwen Reservoir Marathon",
 "name_local": "2026第43屆曾文水庫馬拉松",
 "popularity_flag": true,
-"popularity_reason": "AIMS Certified",
+"popularity_reason": "AIMS Certified, Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13088",
 "sources": [
@@ -14181,7 +14265,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13098",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
