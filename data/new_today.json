@@ -1,96 +1,13 @@
 [
  {
-  "name": "Marathon Festival at Showa Kinen Park 2027",
-  "name_local": "マラソンフェスティバル in 国営昭和記念公園 2027",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "立川市, Tokyo",
-  "race_date": "2027-01-16",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K",
-   "Half Marathon",
-   "Other"
-  ],
-  "distances_raw": "30km, ハーフ, 10km, 5km, 親子ペア1km①, 親子ペア1km②",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-06-06",
-  "reg_close_date": "2026-12-23",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=392380&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=392380&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "96e4e3ee94ac",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
- },
- {
-  "name": "Eximbank Ho Chi Minh City Marathon",
-  "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Vietnam",
-  "city": "Ho Chi Minh City",
-  "race_date": "2027-01-17",
-  "date_tbd": false,
-  "distances": [
-   "Marathon"
-  ],
-  "distances_raw": null,
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": null,
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://worldsmarathons.com/marathon/ho-chi-minh-city-marathon",
-  "source_urls": [
-   "https://worldsmarathons.com/marathon/ho-chi-minh-city-marathon",
-   "https://marathon-index.com/races/ho-chi-minh-marathon/"
-  ],
-  "sources": [
-   "World's Marathons",
-   "Marathon Index"
-  ],
-  "note": null,
-  "id": "ce30a5d577b4",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
- },
- {
-  "name": "Indonesia Women Half Marathon",
+  "name": "Biznet Sanur Bali International Half Marathon",
   "name_local": null,
   "region": "Southeast Asia",
   "country": "Indonesia",
-  "city": "Banten",
-  "race_date": "2027-01-17",
+  "city": "Bali",
+  "race_date": "2027-02-07",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K",
    "Half Marathon"
   ],
   "distances_raw": null,
@@ -106,67 +23,107 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://worldsmarathons.com/marathon/indonesia-women-half-marathon",
+  "registration_url": "https://worldsmarathons.com/marathon/sanur-bali-international-half-marathon",
   "source_urls": [
-   "https://worldsmarathons.com/marathon/indonesia-women-half-marathon"
+   "https://worldsmarathons.com/marathon/sanur-bali-international-half-marathon"
   ],
   "sources": [
    "World's Marathons"
   ],
   "note": null,
-  "id": "b969d889f2f5",
+  "id": "50427056a632",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
  },
  {
-  "name": "49th Osaka 42.195km Full Marathon/20th Osaka Half Marathon",
-  "name_local": "第49回大阪42.195kmフルマラソン/第20回大阪ハーフマラソン",
+  "name": "49th Kyoto Arashiyama Half Marathon",
+  "name_local": "第49回京都嵐山ハーフマラソン",
   "region": "East Asia",
   "country": "Japan",
-  "city": "大阪市, Osaka",
-  "race_date": "2027-03-07",
+  "city": "京都",
+  "race_date": "2027-03-21",
   "date_tbd": false,
   "distances": [
-   "10K",
+   "5K",
    "Half Marathon",
-   "Marathon"
+   "Other"
   ],
-  "distances_raw": "42.195km, ハーフ, 10km",
+  "distances_raw": "ハーフマラソン, 5km, 3km",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-12-05",
-  "reg_close_date": "2027-02-12",
+  "reg_open_date": "2026-11-17",
+  "reg_close_date": "2027-01-13",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=405013&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401013&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=405013&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401013&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "e9923379aaf0",
+  "id": "4274d36fe56a",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
  },
  {
-  "name": "17th Yeouido Cherry Blossom Marathon",
-  "name_local": "제17회 여의도 벚꽃 마라톤대회",
+  "name": "2027 New Taipei City Tucheng Tung Blossom Festival Run",
+  "name_local": "2027年新北市土城桐花祭路跑",
+  "region": "East Asia",
+  "country": "Taiwan",
+  "city": "New Taipei",
+  "race_date": "2027-04-11",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": "21K, 10.5K, 5K",
+  "surface": "Road",
+  "cost_original": "NT$500–1,100",
+  "cost_currency": "TWD",
+  "cost_cad": 21.77,
+  "cost_cad_max": 47.9,
+  "reg_open_date": "2026-11-01",
+  "reg_close_date": "2027-01-31",
+  "reg_state_raw": "01-31截止",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://bao-ming.com/eb/content/7240#reg",
+  "source_urls": [
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13298"
+  ],
+  "sources": [
+   "運動筆記"
+  ],
+  "note": null,
+  "id": "ac97335649cd",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
+ },
+ {
+  "name": "2027 Muan Coastal Sunset Trail Walk and Marathon",
+  "name_local": "2027 무안 해안 노을길 걷기 및 마라톤",
   "region": "East Asia",
   "country": "South Korea",
-  "city": "신정교하부육상트랙구장",
-  "race_date": "2027-03-20",
+  "city": "무안 낙지공원",
+  "race_date": "2027-04-17",
   "date_tbd": false,
   "distances": [
    "5K",
@@ -186,136 +143,104 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://xn--js0bk9fwvdgzcd5e88r2kcx06a.kr/",
+  "registration_url": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42046"
+   "http://www.roadrun.co.kr/schedule/view.php?no=42050"
   ],
   "sources": [
    "마라톤온라인"
   ],
   "note": null,
-  "id": "c55db80ce00e",
+  "id": "2bcf2e9c049d",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
  },
  {
-  "name": "7th Fukutomi Dam [Health Marathon] Festival (Higashihiroshima City)",
-  "name_local": "第7回福富ダム【健康マラソン】フェスタ（東広島市）",
+  "name": "2027 Songdo Lee Bong-ju Marathon",
+  "name_local": "2027 송도이봉주 마라톤",
+  "region": "East Asia",
+  "country": "South Korea",
+  "city": "인천대학교 송도캠퍼스",
+  "race_date": "2027-04-18",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": "하프,10km,5km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "KRW",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "http://runsongdo.co.kr",
+  "source_urls": [
+   "http://www.roadrun.co.kr/schedule/view.php?no=42049"
+  ],
+  "sources": [
+   "마라톤온라인"
+  ],
+  "note": null,
+  "id": "b0f95361e0b6",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
+ },
+ {
+  "name": "31st East Japan International Friendship Marathon",
+  "name_local": "第31回東日本国際親善マラソン",
   "region": "East Asia",
   "country": "Japan",
-  "city": "東広島市, Hiroshima",
-  "race_date": "2027-03-22",
+  "city": "相模原市, Kanagawa",
+  "race_date": "2027-04-25",
   "date_tbd": false,
-  "distances": [],
-  "distances_raw": null,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Other"
+  ],
+  "distances_raw": "ハーフマラソン, 10km, 5km, 2km",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": "2026-12-01",
-  "reg_close_date": "2027-02-28",
+  "reg_close_date": "2027-03-15",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=158957&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404154&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=158957&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404154&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "ba5b90ecdd43",
+  "id": "09c53e6a7bd0",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
  },
  {
-  "name": "25th Ulsan Couples Marathon",
-  "name_local": "제25회 울산커플마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "울산대공원 남문광장",
-  "race_date": "2027-04-25",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K"
-  ],
-  "distances_raw": "10km,5km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://run.ksilbo.co.kr",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42043"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "ce869a28cf92",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
- },
- {
-  "name": "20th Daejeon Hanbat Ultramarathon",
-  "name_local": "제20회 대전한밭 울트라마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "대전광역시 서구 둔산대로117",
-  "race_date": "2027-05-08",
-  "date_tbd": false,
-  "distances": [
-   "Ultra"
-  ],
-  "distances_raw": "100km,50km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://dhultra.kr",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42048"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "44c8eeff35be",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
- },
- {
-  "name": "2027 Sunmoon University Hope Sharing Marathon",
-  "name_local": "2027 선문대 희망나눔 마라톤",
+  "name": "2027 Asan Lee Bong-ju Hope Sharing Marathon",
+  "name_local": "2027 아산 이봉주 희망나눔 마라톤",
   "region": "East Asia",
   "country": "South Korea",
   "city": "선문대학교",
@@ -346,29 +271,27 @@
    "마라톤온라인"
   ],
   "note": null,
-  "id": "cb751d0492ff",
+  "id": "9bb5ce6ed752",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
  },
  {
-  "name": "Ulsan Run Festa (U-RUN)",
-  "name_local": "울산 런 페스타 (U-RUN)",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "울산 문수 국제양궁장",
-  "race_date": "2027-05-16",
+  "name": "Beneva Quebec City Marathon presented by Brunet",
+  "name_local": null,
+  "region": "Canada",
+  "country": "Canada",
+  "city": "Quebec City",
+  "race_date": "2027-10-01",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K",
-   "Half Marathon"
+   "Marathon"
   ],
-  "distances_raw": "하프,10km,5km",
+  "distances_raw": null,
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
@@ -378,56 +301,18 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://www.ulsanrunfesta.com",
+  "registration_url": "https://worldsmarathons.com/marathon/quebec-marathon",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42047"
+   "https://worldsmarathons.com/marathon/quebec-marathon"
   ],
   "sources": [
-   "마라톤온라인"
+   "World's Marathons"
   ],
   "note": null,
-  "id": "8b829784bd10",
+  "id": "244e074f7a5f",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
- },
- {
-  "name": "2027 Mizuno Marathon Relay",
-  "name_local": "2027 MIZUNO 美津濃馬拉松接力賽",
-  "region": "East Asia",
-  "country": "Taiwan",
-  "city": "New Taipei",
-  "race_date": "2027-12-01",
-  "date_tbd": false,
-  "distances": [
-   "Marathon"
-  ],
-  "distances_raw": "43K",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "TWD",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": "原2026/11/08因故延期，賽事日期待最新公告",
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=12891",
-  "source_urls": [
-   "https://running.biji.co/index.php?q=competition&act=info&cid=12891"
-  ],
-  "sources": [
-   "運動筆記"
-  ],
-  "note": "Rescheduled: 原2026/11/08因故延期，賽事日期待最新公告",
-  "id": "a5c741e02ec9",
-  "popularity_flag": true,
-  "popularity_reason": "Popular on 運動筆記",
-  "first_seen_date": "2026-12-15",
-  "last_seen_date": "2026-12-15"
+  "first_seen_date": "2026-12-16",
+  "last_seen_date": "2026-12-16"
  }
 ]

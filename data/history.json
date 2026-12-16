@@ -410,6 +410,25 @@
 ],
 "surface": "Road"
 },
+"Canada|benevaquebeccitymarathonpresentedbybrunet": {
+"aims_certified": false,
+"city": "Quebec City",
+"country": "Canada",
+"dates": [
+"2027-10-01"
+],
+"distances": [
+"Marathon"
+],
+"name": "Beneva Quebec City Marathon presented by Brunet",
+"popularity_flag": false,
+"region": "Canada",
+"registration_url": "https://worldsmarathons.com/marathon/quebec-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Canada|benevaquebecmarathon": {
 "aims_certified": false,
 "city": "Quebec City",
@@ -2403,6 +2422,25 @@
 ],
 "surface": "Road"
 },
+"Indonesia|biznetsanurbaliinternationalhalfmarathon": {
+"aims_certified": false,
+"city": "Bali",
+"country": "Indonesia",
+"dates": [
+"2027-02-07"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Biznet Sanur Bali International Half Marathon",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://worldsmarathons.com/marathon/sanur-bali-international-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Indonesia|indonesiawomenhalfmarathon": {
 "aims_certified": true,
 "country": "Indonesia",
@@ -4130,6 +4168,28 @@
 ],
 "surface": "Road"
 },
+"Japan|京都嵐山ハーフマラソン": {
+"aims_certified": false,
+"city": "京都",
+"country": "Japan",
+"dates": [
+"2027-03-21"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Other"
+],
+"name": "49th Kyoto Arashiyama Half Marathon",
+"name_local": "第49回京都嵐山ハーフマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401013&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|京都馬拉松": {
 "aims_certified": true,
 "city": "Kyoto",
@@ -5110,6 +5170,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397171&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|東日本国際親善マラソン": {
+"aims_certified": false,
+"city": "相模原市, Kanagawa",
+"country": "Japan",
+"dates": [
+"2027-04-25"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "31st East Japan International Friendship Marathon",
+"name_local": "第31回東日本国際親善マラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404154&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -9318,6 +9401,28 @@
 ],
 "surface": "Trail"
 },
+"South Korea|무안해안노을길걷기및마라톤": {
+"aims_certified": false,
+"city": "무안 낙지공원",
+"country": "South Korea",
+"dates": [
+"2027-04-17"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Muan Coastal Sunset Trail Walk and Marathon",
+"name_local": "2027 무안 해안 노을길 걷기 및 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|무주반딧불평화마라톤": {
 "aims_certified": false,
 "city": "무주 등나무운동장",
@@ -9840,6 +9945,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|송도이봉주마라톤": {
+"aims_certified": false,
+"city": "인천대학교 송도캠퍼스",
+"country": "South Korea",
+"dates": [
+"2027-04-18"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Songdo Lee Bong-ju Marathon",
+"name_local": "2027 송도이봉주 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://runsongdo.co.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|시즌마감마라톤대회": {
 "aims_certified": false,
 "city": "인천아사이드 경기장 북측 광장",
@@ -9857,6 +9984,27 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://42195race.com/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|아산이봉주희망나눔마라톤": {
+"aims_certified": false,
+"city": "선문대학교",
+"country": "South Korea",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Asan Lee Bong-ju Hope Sharing Marathon",
+"name_local": "2027 아산 이봉주 희망나눔 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://sunmoonrun2027.imweb.me/",
 "sources": [
 "마라톤온라인"
 ],
@@ -12975,6 +13123,28 @@
 ],
 "surface": "Road"
 },
+"Taiwan|年新北市土城桐花祭路跑": {
+"aims_certified": false,
+"city": "New Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 New Taipei City Tucheng Tung Blossom Festival Run",
+"name_local": "2027年新北市土城桐花祭路跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://bao-ming.com/eb/content/7240#reg",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|年新北都會國際半程馬拉松": {
 "aims_certified": false,
 "city": "New Taipei",
@@ -13496,7 +13666,7 @@
 "name_local": "2027木架山馬拉松暨尾牙馬",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://bao-ming.com/eb/content/7164#reg",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13095",
 "sources": [
 "運動筆記"
 ],
