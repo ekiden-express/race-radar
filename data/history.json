@@ -3625,6 +3625,27 @@
 ],
 "surface": "Road"
 },
+"Japan|おきなわマラソン": {
+"aims_certified": false,
+"city": "沖縄市, Okinawa",
+"country": "Japan",
+"dates": [
+"2027-02-20"
+],
+"distances": [
+"Marathon",
+"Other"
+],
+"name": "31st Okinawa Marathon 2027 [Additional Entry]",
+"name_local": "第31回2027おきなわマラソン【追加エントリー】",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=405353&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|おきなわマラソン受付": {
 "aims_certified": false,
 "city": "沖縄市, Okinawa",
@@ -5908,6 +5929,7 @@
 "city": "Vang Vieng",
 "country": "Laos",
 "dates": [
+"2027-02-14",
 "2027-02-21"
 ],
 "distances": [
@@ -7517,12 +7539,14 @@
 "city": "ရန်ကုန်",
 "country": "Myanmar",
 "dates": [
-"2020-01-19"
+"2020-01-19",
+"2027-01-31"
 ],
 "distances": [
 "Marathon"
 ],
 "name": "Yoma Yangon International Marathon",
+"popularity_flag": false,
 "region": "Southeast Asia",
 "registration_url": "https://worldsmarathons.com/marathon/yoma-yangon-international-marathon",
 "sources": [
@@ -9619,6 +9643,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|부안해변마라톤": {
+"aims_certified": false,
+"city": "부안군 변산해수욕장",
+"country": "South Korea",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Buan Beach Marathon",
+"name_local": "2027 부안해변마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://buan.myrunup.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|부천국제10km로드레이스": {
 "aims_certified": false,
 "city": "부천시청 차없는거리",
@@ -9747,6 +9793,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|서대문독립민주마라톤": {
+"aims_certified": false,
+"city": "서대문형무소공원",
+"country": "South Korea",
+"dates": [
+"2027-03-01"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "Seodaemun Independence and Democracy Marathon",
+"name_local": "서대문독립민주마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://sdmrun.com",
 "sources": [
 "마라톤온라인"
 ],
@@ -11032,6 +11100,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|코리아오픈레이스": {
+"aims_certified": false,
+"city": "서울 뚝섬한강공원 수변광장",
+"country": "South Korea",
+"dates": [
+"2027-03-13"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "5th Korea Open Race",
+"name_local": "제5회 코리아 오픈 레이스",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.koreaopenrace.com",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|태화강국제마라톤": {
 "aims_certified": false,
 "city": "태화강 국가정원 야외공연장",
@@ -11049,7 +11139,7 @@
 "name_local": "제24회 태화강 국제 마라톤",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "http://www.ulsanmaeilmara.com",
+"registration_url": "http://marathon.iusm.co.kr",
 "sources": [
 "마라톤온라인"
 ],
@@ -12022,7 +12112,8 @@
 "aims_certified": true,
 "country": "Taiwan",
 "dates": [
-"2027-11-13"
+"2027-11-13",
+"2027-11-14"
 ],
 "distances": [
 "Marathon"
@@ -12102,6 +12193,29 @@
 "sources": [
 "運動筆記",
 "AIMS"
+],
+"surface": "Road"
+},
+"Taiwan|zeprorun全國半程馬拉松台中場": {
+"aims_certified": false,
+"city": "Taichung",
+"country": "Taiwan",
+"dates": [
+"2027-04-25"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 ZEPRO RUN National Half Marathon - Taichung Event",
+"name_local": "2027 ZEPRO RUN 全國半程馬拉松 - 台中場",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=384&Register=true&ActionStr=Create&Team=false",
+"sources": [
+"運動筆記"
 ],
 "surface": "Road"
 },
@@ -12521,7 +12635,8 @@
 ],
 "name": "2026 Nankunshen Marathon",
 "name_local": "2026南鯤鯓馬拉松",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13032",
 "sources": [
@@ -13386,6 +13501,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://bao-ming.com/eb/content/7246?fbclid=IwY2xjawVhZf1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWloMEhwTGVTRW80NEU5RFRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfDdWBHTHlr-W6vhRtsd6i3C-Ge7oX5cWgtV0DEzhY7D2DnYpDmrzNP-UYLsg_aem_Qj1e5516okwTPkRhta5C2Q#reg",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|新屋魚米之鄉馬拉松": {
+"aims_certified": false,
+"city": "Taoyuan",
+"country": "Taiwan",
+"dates": [
+"2027-10-03"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 Xinwu Land of Fish and Rice Marathon",
+"name_local": "2027新屋魚米之鄉馬拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13302",
 "sources": [
 "運動筆記"
 ],
