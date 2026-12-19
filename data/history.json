@@ -1462,7 +1462,7 @@
 "surface": "Road"
 },
 "China|chongqingmarathon": {
-"aims_certified": false,
+"aims_certified": true,
 "city": "Chongqing",
 "country": "China",
 "dates": [
@@ -1472,11 +1472,13 @@
 "Marathon"
 ],
 "name": "Chongqing Marathon",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
 "region": "East Asia",
 "registration_url": "https://worldsmarathons.com/marathon/chongqing-international-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"AIMS"
 ],
 "surface": "Road"
 },
@@ -6567,9 +6569,9 @@
 "name": "Langkawi International Half Marathon",
 "popularity_flag": false,
 "region": "Southeast Asia",
-"registration_url": "https://marathon-index.com/races/langkawi-marathon/",
+"registration_url": "https://worldsmarathons.com/marathon/langkawi-international-half-marathon",
 "sources": [
-"Marathon Index"
+"World's Marathons"
 ],
 "surface": "Road"
 },
@@ -9924,6 +9926,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://ssrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|서천마라톤": {
+"aims_certified": false,
+"city": "서천종합운동장",
+"country": "South Korea",
+"dates": [
+"2027-04-24"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Seocheon Marathon",
+"name_local": "2027 서천마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://scrun.co.kr/",
 "sources": [
 "마라톤온라인"
 ],
@@ -14505,7 +14529,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13129",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
