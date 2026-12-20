@@ -18,7 +18,7 @@ BASE = "https://zuicool.com"
 LIST_URL = BASE + "/events?type={type}&when={month}&page={page}&per-page=100"
 EVENT_HREF = re.compile(r"^(?:https?://(?:www\.)?zuicool\.com)?/event/(\d+)/?$")
 DATE_LINE = re.compile(r"(20\d\d)\.(\d{1,2})\.(\d{1,2})\s*[·•・]\s*(.+?)(?=\s*(?:报名|关注|已截止|点此|即将|一键|$))")
-PARSER_VERSION = 1
+PARSER_VERSION = 2
 
 # Leave out walks, rides, kids' runs, camps and multisport – the dashboard is for running races.
 EXCLUDE = re.compile(r"徒步|健行|健步|骑行|自行车|单车|铁人|三项|游泳|训练营|少儿|儿童|小勇士|亲子|KidsTrail|"
@@ -187,8 +187,11 @@ def parse_detail(html: str) -> dict:
         s.decompose()
     text = soup.get_text("\n", strip=True)
     upd: dict = {}
-    cats = re.findall(r"[^\n]{0,30}(?:马拉松|半程|公里|越野|km|KM|K)[^\n]{0,30}", text)
-    dists = chinese_distances(" ".join(cats))
+    # Entry categories carry the distance in brackets, e.g. "女子半程马拉松个人组（21.0975公里）".
+    # Only those count: the rest of the page names other races and would add false distances.
+    cats = re.findall(r"[^\n（(]{0,30}[（(]\s*\d+(?:\.\d+)?\s*(?:公里|km|KM|Km|K)\s*[)）]", text)
+    kms = [float(x) for x in re.findall(r"[（(]\s*(\d+(?:\.\d+)?)\s*(?:公里|km|KM|Km|K)\s*[)）]", " ".join(cats))]
+    dists = chinese_distances(" ".join(f"{k}公里" for k in kms))
     if dists:
         upd["distances"] = dists
         upd["distances_raw"] = "; ".join(dict.fromkeys(c.strip() for c in cats[:8]))
