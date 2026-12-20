@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:59:44+00:00",
+ "generated_at": "2026-12-20T14:44:54+00:00",
  "fx": {
   "date": "2026-12-20",
   "provider": "ExchangeRate-API (open.er-api.com)",
@@ -29,7 +29,7 @@
    "count": 123,
    "error": null,
    "last_success": "2026-12-20",
-   "seconds": 8
+   "seconds": 3
   },
   "RUNNET": {
    "ok": true,
@@ -50,21 +50,21 @@
    "count": 35,
    "error": null,
    "last_success": "2026-12-20",
-   "seconds": 319
+   "seconds": 315
   },
   "最酷": {
    "ok": true,
    "count": 42,
    "error": null,
    "last_success": "2026-12-20",
-   "seconds": 81
+   "seconds": 45
   },
   "Race directories": {
    "ok": true,
    "count": 123,
    "error": null,
    "last_success": "2026-12-20",
-   "seconds": 413
+   "seconds": 405
   },
   "AIMS": {
    "ok": true,
@@ -79,17 +79,17 @@
    "last_success": "2026-12-20"
   }
  },
- "requests_made": 285,
+ "requests_made": 266,
  "english_names": {
   "manual": 172,
-  "cached": 106,
-  "machine": 44,
+  "cached": 150,
+  "machine": 0,
   "untranslated": 1
  },
  "directories": {
   "opened": 89,
-  "cached": 604,
-  "in_regions": 359,
+  "cached": 693,
+  "in_regions": 355,
   "candidates": 814
  },
  "races": [
@@ -3777,23 +3777,17 @@
    "city": "Shenzhen",
    "race_date": "2027-01-01",
    "date_tbd": false,
-   "distances": [
-    "5K",
-    "10K",
-    "Half Marathon",
-    "Marathon",
-    "Other"
-   ],
-   "distances_raw": "深圳湾会场：集合地点深圳湾海风运动广场，组别设置：5.6公里个人组（8:05-10:00）、10.6公里个人组（7:55; -11:00）、2.2公里亲子组（9:40-10:30）; 宝安公园会场：集合地点宝安公园东门广场醒狮乐园，组别设置：9公里个人组（7:45-11:00）、3公里亲子组（9:30-11; 花山·笔架山会场：集合地点笔架山公园福联桥，组别设置：4.5公里个人组（9:00-10:00）、11.2公里个人组（8:10; （本会场分批出发，请按所选批次到场），组别设置：10.95 公里个人组（分批出发：7:15/7:45/8:15/8:45）; 口（本会场分批出发，请按所选批次到场），组别设置20.75 公里个人组（分批出发：7:00/7:30/8:00/8:30）; 深圳湾会场-5.6公里个人组（8:05-10:00）; 深圳湾会场-10.6公里个人组（7:55-11:00）",
+   "distances": [],
+   "distances_raw": null,
    "surface": "Road",
-   "cost_original": "CN¥98–198",
+   "cost_original": null,
    "cost_currency": "CNY",
-   "cost_cad": 21.06,
-   "cost_cad_max": 42.56,
+   "cost_cad": null,
+   "cost_cad_max": null,
    "reg_open_date": null,
    "reg_close_date": "2026-12-20",
-   "reg_state_raw": "点此报名",
-   "reg_closed": false,
+   "reg_state_raw": "已截止",
+   "reg_closed": true,
    "entry_type": null,
    "sold_out": false,
    "aims_certified": false,
@@ -3933,23 +3927,17 @@
    "city": "Guangzhou",
    "race_date": "2027-01-01",
    "date_tbd": false,
-   "distances": [
-    "5K",
-    "10K",
-    "Marathon",
-    "Ultra",
-    "Other"
-   ],
-   "distances_raw": "天河三山MAX越野系列赛之中体∙OGGO 2027火龙凤越野挑战赛; 天河三山MAX越野系列赛之中体∙OGGO 2027火龙凤越野挑战赛定于2027年1月1日在广东成至飞行学院（广州市天河区; 广汕一路500号）开跑，设40km、30km、12km、5km（少儿专属）等组别；先报先得，额满即止！10月31日18:0; 40km：实际距离39.2km，累计爬升2090m，比赛时间2027年1月1日07:00-; 30km：实际距离28.5km，累计爬升1478m，比赛时间2027年1月1日08:00-; 12km：实际距离12.4km，累计爬升640m，比赛时间2027年1月1日09:00-1; 5km（少儿专属）：实际距离4.6km，累计爬升252m，比赛时间2027年1月1日09:30-1",
+   "distances": [],
+   "distances_raw": null,
    "surface": "Trail",
-   "cost_original": "CN¥178–756",
+   "cost_original": null,
    "cost_currency": "CNY",
-   "cost_cad": 38.26,
-   "cost_cad_max": 162.49,
+   "cost_cad": null,
+   "cost_cad_max": null,
    "reg_open_date": null,
    "reg_close_date": "2026-12-20",
-   "reg_state_raw": "点此报名",
-   "reg_closed": false,
+   "reg_state_raw": "已截止",
+   "reg_closed": true,
    "entry_type": null,
    "sold_out": false,
    "aims_certified": false,
@@ -4862,7 +4850,7 @@
    "cost_cad": 55.67,
    "cost_cad_max": 105.1,
    "reg_open_date": null,
-   "reg_close_date": "2026-12-20",
+   "reg_close_date": "2026-12-22",
    "reg_state_raw": "点此报名",
    "reg_closed": false,
    "entry_type": null,
@@ -4970,22 +4958,19 @@
    "race_date": "2027-01-10",
    "date_tbd": false,
    "distances": [
-    "10K",
-    "Half Marathon",
-    "Marathon",
-    "Ultra"
+    "Marathon"
    ],
-   "distances_raw": "2027人民保险茂名马拉松赛; 田协A类赛事！2027人民保险茂名马拉松赛定于2027年1月10日（周日）上午7:30在广东省茂名市; 中国第一滩景区开赛，赛事规模12000人，设马拉松（42.195公里）3000人、半程马拉松（21.0975公; 马拉松（42.195公里）; （仅限中国籍报名（含港澳台））（不抽签了，先报先得）马拉松项目资格要求：报名截止日前24个月内，需至少有1次马拉松或2; 次半程马拉松赛事完赛记录（线下/线上赛事），上传有效完赛成绩证书，轨迹截; 半程马拉松（21.0975公里）",
+   "distances_raw": null,
    "surface": "Road",
-   "cost_original": "CN¥180–200",
+   "cost_original": null,
    "cost_currency": "CNY",
-   "cost_cad": 38.69,
-   "cost_cad_max": 42.99,
+   "cost_cad": null,
+   "cost_cad_max": null,
    "reg_open_date": null,
    "reg_close_date": "2026-12-20",
-   "reg_state_raw": "点此报名",
-   "reg_closed": false,
-   "entry_type": "Lottery",
+   "reg_state_raw": "已截止",
+   "reg_closed": true,
+   "entry_type": null,
    "sold_out": false,
    "aims_certified": false,
    "registration_url": "https://zuicool.com/event/76811",
@@ -4995,10 +4980,10 @@
    "sources": [
     "最酷"
    ],
-   "note": "Chinese nationals only (incl. HK/Macau/Taiwan) – check before planning",
+   "note": null,
    "id": "fe15bacc8532",
-   "popularity_flag": true,
-   "popularity_reason": "Lottery Entry",
+   "popularity_flag": false,
+   "popularity_reason": null,
    "first_seen_date": "2026-12-20",
    "last_seen_date": "2026-12-20"
   },
@@ -17133,7 +17118,7 @@
    "name_local": "제2회 안양천 벚꽃 마라톤",
    "region": "East Asia",
    "country": "South Korea",
-   "city": "안양천 영롱이 억새구장",
+   "city": "신정교하부영롱이 억새구장",
    "race_date": "2027-04-11",
    "date_tbd": false,
    "distances": [
@@ -30697,7 +30682,7 @@
     "Marathon"
    ],
    "surface": "Road",
-   "registration_url": "https://marathon-index.com/races/shanghai-marathon/",
+   "registration_url": "https://worldsmarathons.com/marathon/shanghai-international-marathon",
    "aims_certified": false,
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
@@ -30706,7 +30691,7 @@
    "expected": true,
    "last_held": "2026-12-06",
    "sources": [
-    "Marathon Index"
+    "World's Marathons"
    ],
    "source_urls": [],
    "cost_original": null,

@@ -1918,9 +1918,9 @@
 "popularity_flag": true,
 "popularity_reason": "AIMS Certified",
 "region": "East Asia",
-"registration_url": "https://marathon-index.com/races/shanghai-marathon/",
+"registration_url": "https://worldsmarathons.com/marathon/shanghai-international-marathon",
 "sources": [
-"Marathon Index"
+"World's Marathons"
 ],
 "surface": "Road"
 },
@@ -2441,14 +2441,11 @@
 "2027-01-10"
 ],
 "distances": [
-"10K",
-"Half Marathon",
-"Marathon",
-"Ultra"
+"Marathon"
 ],
 "name": "2027 PICC Maoming Marathon",
 "name_local": "2027人民保险茂名马拉松赛",
-"popularity_flag": true,
+"popularity_flag": false,
 "popularity_reason": "Lottery Entry",
 "region": "East Asia",
 "registration_url": "https://zuicool.com/event/76811",
@@ -11076,7 +11073,7 @@
 },
 "South Korea|안양천벚꽃마라톤": {
 "aims_certified": false,
-"city": "안양천 영롱이 억새구장",
+"city": "신정교하부영롱이 억새구장",
 "country": "South Korea",
 "dates": [
 "2027-04-11"
