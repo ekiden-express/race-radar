@@ -1,21 +1,97 @@
 [
  {
-  "name": "2027 Seocheon Marathon",
-  "name_local": "2027 서천마라톤",
+  "name": "2026 GAC Toyota Guangzhou Marathon",
+  "name_local": "2026广汽丰田广州马拉松赛",
   "region": "East Asia",
-  "country": "South Korea",
-  "city": "서천종합운동장",
-  "race_date": "2027-04-24",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2026-12-20",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K",
-   "Half Marathon"
+   "Marathon"
   ],
-  "distances_raw": "하프,10km,5km,3km가족런",
+  "distances_raw": null,
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-09-11",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/16059",
+  "source_urls": [
+   "https://zuicool.com/event/16059"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "ff3f036f08f3",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Jiangmen Marathon",
+  "name_local": "2026江门马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Jiangmen",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-10-31",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/18807",
+  "source_urls": [
+   "https://zuicool.com/event/18807"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "c10f1ab9e30e",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Liuzhou Half Marathon",
+  "name_local": "2026柳州半程马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Liuzhou",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": "2026柳州半程马拉松; 2027 FUGA巴图鲁关门山壹佰越野赛; 2027百里杜鹃花径越野挑战赛; 2027 MAMMUT山野荣耀调兵山越野赛; MAMMUT赞助！辽宁铁岭第一大越野赛！; 2027中国田径协会10公里精英赛（昆明）; 最酷马拉松报名 ZUICOOL",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
@@ -25,18 +101,1608 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://scrun.co.kr/",
+  "registration_url": "https://zuicool.com/event/12477",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42055"
+   "https://zuicool.com/event/12477"
   ],
   "sources": [
-   "마라톤온라인"
+   "最酷"
   ],
   "note": null,
-  "id": "e64035027f72",
+  "id": "60209b31dc52",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-19",
-  "last_seen_date": "2026-12-19"
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Nanning Marathon",
+  "name_local": "2026南宁马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Nanning",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-01",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/86520",
+  "source_urls": [
+   "https://zuicool.com/event/86520"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "a2335b53984c",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 RunManMan 10KM City League (Dongguan Binhai Bay Stop)",
+  "name_local": "2026运满满10KM城市联赛（东莞滨海湾站）",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Dongguan",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "10K"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-16",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/40799",
+  "source_urls": [
+   "https://zuicool.com/event/40799"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "62b0fa8ff9c9",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Shantou Marathon",
+  "name_local": "2026汕头马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shantou",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-09-28",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/91761",
+  "source_urls": [
+   "https://zuicool.com/event/91761"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "98ff295e9e89",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Shenzhen Great Wall Trail Race",
+  "name_local": "2026深圳大G大利跑山赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shenzhen",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-26",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/45857",
+  "source_urls": [
+   "https://zuicool.com/event/45857"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "47ffc6525f02",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Shenzhen Nanshan Half Marathon",
+  "name_local": "2026深圳南山半程马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shenzhen",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-25",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/98403",
+  "source_urls": [
+   "https://zuicool.com/event/98403"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "e434a977c820",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 WSE 10KM OPEN Zhuhai Stop",
+  "name_local": "2026 WSE 10KM OPEN 珠海站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Zhuhai",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "10K"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-09",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/39209",
+  "source_urls": [
+   "https://zuicool.com/event/39209"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "d1e4b5f1fdfd",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Yangjiang Hailing Island Marathon",
+  "name_local": "2026阳江海陵岛马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Yangjiang",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-30",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/37382",
+  "source_urls": [
+   "https://zuicool.com/event/37382"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "5a94784d4522",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Zhongshan Cuiheng New Area Half Marathon",
+  "name_local": "2026中山翠亨新区半程马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Zhongshan",
+  "race_date": "2026-12-20",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-10",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/37616",
+  "source_urls": [
+   "https://zuicool.com/event/37616"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "35d4e3349ad8",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 FUGA Shenzhen 100 Trail Race and TORX® China",
+  "name_local": "2026 FUGA深圳100跑山赛暨TORX®中国站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shenzhen",
+  "race_date": "2026-12-25",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-09-07",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/13375",
+  "source_urls": [
+   "https://zuicool.com/event/13375"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "46acdc4f2133",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Green and Beautiful Guangzhou \"Labor\" Fun Run – Guangzhou Mountains and Cities Challenge, Dafushan Station",
+  "name_local": "2026绿美广州“工”享趣跑——走读广州山脉城市挑战赛大夫山站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2026-12-26",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-18",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/16373",
+  "source_urls": [
+   "https://zuicool.com/event/16373"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "2a47b2898bf9",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 SALT Guangzhou · Huadu Wangzishan Loop Trail Running Training",
+  "name_local": "2026 SALT广州·花都王子山环线越野训练跑",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2026-12-26",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Marathon",
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": "2026 SALT广州·花都王子山环线越野训练跑; 2026SALT广州·花都王子山环线越野训练跑定于12月26日（周六）在广州花都·王子山开赛，集合地; 动群更新)，集合时间8:30，起跑时间9:00，活动距离15km，累计爬升627m，有ITRA表现分，先报先得，额满即止！; 节。没有闷热的压迫，也没有湿滑的泥泞，空气干爽路面紧实，15km的环线在冬日里呈现出另一种性格。; 15KM; 广州跑友走起！2026SALT广州·花都王子山环线越野训练跑 报名开启; 2027凯乐石FUGA广州100越野赛",
+  "surface": "Trail",
+  "cost_original": "CN¥249",
+  "cost_currency": "CNY",
+  "cost_cad": 53.52,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-22",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/50108",
+  "source_urls": [
+   "https://zuicool.com/event/50108"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "a0370bae4bbe",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "\"Run Across Sichuan\" Grand Final · 2026 Ya'an Yucheng Half Marathon",
+  "name_local": "“跑遍四川”总决赛·2026雅安雨城半程马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "雅安",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-16",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/86435",
+  "source_urls": [
+   "https://zuicool.com/event/86435"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": "Chinese Athletics Association class A race",
+  "id": "1fd41886058e",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Baihuaizhai Vertical Climbing Race",
+  "name_local": "2026白水寨垂直登山赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-15",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/82314",
+  "source_urls": [
+   "https://zuicool.com/event/82314"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "d372cf45bcf9",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Hengqin Life Insurance Hengqin Marathon",
+  "name_local": "2026横琴人寿保险横琴马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Zhuhai",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-09-12",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/23165",
+  "source_urls": [
+   "https://zuicool.com/event/23165"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "f9d0591491d8",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Heyuan Wanlv Lake Marathon",
+  "name_local": "2026河源万绿湖马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Heyuan",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-30",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/37587",
+  "source_urls": [
+   "https://zuicool.com/event/37587"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "6f50aefaa5fd",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Huangpu Marathon",
+  "name_local": "2026黄埔马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-16",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/58617",
+  "source_urls": [
+   "https://zuicool.com/event/58617"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "6b95b3780def",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Humen Half Marathon",
+  "name_local": "2026虎门半程马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Dongguan",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-16",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/96969",
+  "source_urls": [
+   "https://zuicool.com/event/96969"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "e8a1ea8eae05",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Jinxiu Trail Race",
+  "name_local": "2026金秀越野赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Laibin",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-11",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/75494",
+  "source_urls": [
+   "https://zuicool.com/event/75494"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "214828a84923",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Meizhou Marathon",
+  "name_local": "2026梅州马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Meizhou",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-26",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/70360",
+  "source_urls": [
+   "https://zuicool.com/event/70360"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "3b029acd0afe",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 WSE 10KM OPEN Foshan Stop",
+  "name_local": "2026 WSE 10KM OPEN 佛山站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Foshan",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "10K"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-16",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/76264",
+  "source_urls": [
+   "https://zuicool.com/event/76264"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "6a4606ed9422",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Yulin Marathon",
+  "name_local": "2026玉林马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Yulin",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-05",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/58057",
+  "source_urls": [
+   "https://zuicool.com/event/58057"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "7be950600d0c",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "BYD Ocean 2026 THE COLOR RUN Guangzhou",
+  "name_local": "比亚迪汽车海洋 2026 THE COLOR RUN 广州站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": "在The Color Run™如何玩？全程五公里，不计时，可走、可跑。穿好参赛包里的白色T-shirt，准备; 2027济宁银行·济宁马拉松; 2027 MAMMUT山野荣耀调兵山越野赛; MAMMUT赞助！辽宁铁岭第一大越野赛！; 思凯乐·2027第五届下花园超级越野赛; 悍途户外·2027晋江穿越三山越野赛; 最酷马拉松报名 ZUICOOL; - 跑马拉松 就上最酷",
+  "surface": "Road",
+  "cost_original": "CN¥238–468",
+  "cost_currency": "CNY",
+  "cost_cad": 51.15,
+  "cost_cad_max": 100.59,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/60217",
+  "source_urls": [
+   "https://zuicool.com/event/60217"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "d587a8dec517",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "Biobor · 2026 \"Lady 18\" Women's 10KM (Shenzhen)",
+  "name_local": "Biobor贝欧宝·2026“丽人18”女子10KM（深圳站）",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shenzhen",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "Biobor贝欧宝·2026“丽人18”女子10KM（深圳站）; Biobor贝欧宝·2026“丽人18”女子10KM（深圳站）定于12月27日（周日）上午7:30在深圳湾海风运; 动公园开跑，赛事规模980人，设女子10.6公里（680人）、欢乐跑5.6公里（300人）等组别；2026年; 女子10.6公里; （仅限女性报名）女子组10.6公里：年龄限16周岁以上(2010年12月27日（含当日）之前出; 欢乐跑5.6公里; （男女均可报名）2.欢乐跑5.6公里：年龄限8周岁以上（2018年12月27日（含当日）之前出生",
+  "surface": "Road",
+  "cost_original": "CN¥80–160",
+  "cost_currency": "CNY",
+  "cost_cad": 17.19,
+  "cost_cad_max": 34.39,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/70004",
+  "source_urls": [
+   "https://zuicool.com/event/70004"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "7d551521f14d",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "[Arakawa, Tokyo] THE CHALLENGE RACE GOAT 3 [Certified by the Japan Association of Athletics Federations]",
+  "name_local": "【東京荒川】THE CHALLENGE RACE GOAT 3【日本陸連公認】",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "板橋区, Tokyo",
+  "race_date": "2026-12-27",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-06-04",
+  "reg_close_date": "2026-12-21",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=147977&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=147977&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "8c8900143e08",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "\"Benefit\" Together - China Sports Lottery 2027 Huadu Tanbu Ancient-Style Ten-Li Dengke Run",
+  "name_local": "“益”起来·中国体育彩票 2027花都炭步古风十里登科跑",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-01",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": "东省广州市花都区炭步镇塱头村塱那头草地开跑，活动距离6.66公里，关门时间1小时30分，先报先得，额满即止！; 6.66公里单人行（12-65岁）; 6.66公里双人行（12-65岁）; 6.66公里三人行（12-65岁）; 6.66公里双人行（1名3-11岁儿童加1名家长）; 6.66公里三人行（1名3-11岁儿童加2名家长）; 2027 MAMMUT山野荣耀调兵山越野赛; MAMMUT赞助！辽宁铁岭第一大越野赛！",
+  "surface": "Road",
+  "cost_original": "CN¥68–168",
+  "cost_currency": "CNY",
+  "cost_cad": 14.62,
+  "cost_cad_max": 36.11,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/39896",
+  "source_urls": [
+   "https://zuicool.com/event/39896"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "c2635eca8100",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 Guangdong-Hong Kong-Macao Greater Bay Area Women's Half Marathon",
+  "name_local": "2027粤港澳大湾区女子半程马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-01",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-22",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/64432",
+  "source_urls": [
+   "https://zuicool.com/event/64432"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "bf18e8576407",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 Tomato Station Joggie Light Horse Park New Year's Day Run",
+  "name_local": "2027番茄站Joggie轻马公园元旦迎新跑",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shenzhen",
+  "race_date": "2027-01-01",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "深圳湾会场：集合地点深圳湾海风运动广场，组别设置：5.6公里个人组（8:05-10:00）、10.6公里个人组（7:55; -11:00）、2.2公里亲子组（9:40-10:30）; 宝安公园会场：集合地点宝安公园东门广场醒狮乐园，组别设置：9公里个人组（7:45-11:00）、3公里亲子组（9:30-11; 花山·笔架山会场：集合地点笔架山公园福联桥，组别设置：4.5公里个人组（9:00-10:00）、11.2公里个人组（8:10; （本会场分批出发，请按所选批次到场），组别设置：10.95 公里个人组（分批出发：7:15/7:45/8:15/8:45）; 口（本会场分批出发，请按所选批次到场），组别设置20.75 公里个人组（分批出发：7:00/7:30/8:00/8:30）; 深圳湾会场-5.6公里个人组（8:05-10:00）; 深圳湾会场-10.6公里个人组（7:55-11:00）",
+  "surface": "Road",
+  "cost_original": "CN¥98–198",
+  "cost_currency": "CNY",
+  "cost_cad": 21.06,
+  "cost_cad_max": 42.56,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/72688",
+  "source_urls": [
+   "https://zuicool.com/event/72688"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "897093c80421",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "Tianhe Sanshan MAX Trail Series - Zhongti∙OGGO 2027 Dragon and Phoenix Trail Challenge",
+  "name_local": "天河三山MAX越野系列赛之中体∙OGGO 2027火龙凤越野挑战赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-01",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Marathon",
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": "天河三山MAX越野系列赛之中体∙OGGO 2027火龙凤越野挑战赛; 天河三山MAX越野系列赛之中体∙OGGO 2027火龙凤越野挑战赛定于2027年1月1日在广东成至飞行学院（广州市天河区; 广汕一路500号）开跑，设40km、30km、12km、5km（少儿专属）等组别；先报先得，额满即止！10月31日18:0; 40km：实际距离39.2km，累计爬升2090m，比赛时间2027年1月1日07:00-; 30km：实际距离28.5km，累计爬升1478m，比赛时间2027年1月1日08:00-; 12km：实际距离12.4km，累计爬升640m，比赛时间2027年1月1日09:00-1; 5km（少儿专属）：实际距离4.6km，累计爬升252m，比赛时间2027年1月1日09:30-1",
+  "surface": "Trail",
+  "cost_original": "CN¥178–756",
+  "cost_currency": "CNY",
+  "cost_cad": 38.26,
+  "cost_cad_max": 162.49,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/31546",
+  "source_urls": [
+   "https://zuicool.com/event/31546"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "56ae841a16a6",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 Wanhe Shunde Ronggui Marathon",
+  "name_local": "2027万和顺德容桂马拉松",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Foshan",
+  "race_date": "2027-01-03",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-09-30",
+  "reg_state_raw": "已截止",
+  "reg_closed": true,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/60915",
+  "source_urls": [
+   "https://zuicool.com/event/60915"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "56d3dfd26a44",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "China CITIC Bank 2027 WSE 10KM OPEN Guangzhou Leg",
+  "name_local": "中信银行 2027 WSE 10KM OPEN 广州站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-09",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "中信银行 2027 WSE 10KM OPEN 广州站; 中信银行 2027 WSE 10KM OPEN 广州站定于2027年1月9日在广州海珠湿地公园开; 跑，设十公里精英赛、五公里精英赛、五公里亲子跑、三公里亲子跑等组别；先报先得，额满即止！; 07:00-09:00：10K精英赛，不同组别分枪出发; 09:00-10:00：5K 精英赛，不同组别分枪出发; 09:30-10:30：5K 亲子赛，不同组别分枪出发; 10:00-11:00：3K 亲子赛，不同组别分枪出发",
+  "surface": "Road",
+  "cost_original": "CN¥138–198",
+  "cost_currency": "CNY",
+  "cost_cad": 29.66,
+  "cost_cad_max": 42.56,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-31",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/53067",
+  "source_urls": [
+   "https://zuicool.com/event/53067"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": "Chinese nationals only (incl. HK/Macau/Taiwan) – check before planning",
+  "id": "ea8204127a82",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2026 Huangpu Knowledge City Cross-Country Race and Outdoor Agent Guangzhou Mountain Challenge Race – Knowledge City Stage",
+  "name_local": "2026黄埔知识城越野赛暨户外特工广州山野挑战赛知识城站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-10",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "2026黄埔知识城越野赛暨户外特工广州山野挑战赛知识城站; 2026黄埔知识城越野赛暨户外特工广州山野挑战赛知识城站定于2027年1月9日-1; 九龙坊古村文创街区开赛，设1月9日 - 小勇士·山野探索12KM、1月9日 - 小勇士·山野同行8KM、1月9日 - 小勇士; ·休闲组6KM（不计时）、1月10日 - 进阶组24KM、1月10日 - 欢乐组13KM、1月9-10日 - 卓越组; 36KM（两日赛）等组别；先报先得，额满即止！; 1月9日 - 小勇士·山野探索12KM：150人，出发时间2027年1月9日8:30，关门时间20; 1月9日 - 小勇士·山野同行8KM：150人，出发时间2027年1月9日8:45，关门时间20",
+  "surface": "Trail",
+  "cost_original": "CN¥259–489",
+  "cost_currency": "CNY",
+  "cost_cad": 55.67,
+  "cost_cad_max": 105.1,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/81550",
+  "source_urls": [
+   "https://zuicool.com/event/81550"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "aae94828c55c",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 PICC Maoming Marathon",
+  "name_local": "2027人民保险茂名马拉松赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Maoming",
+  "race_date": "2027-01-10",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": "2027人民保险茂名马拉松赛; 田协A类赛事！2027人民保险茂名马拉松赛定于2027年1月10日（周日）上午7:30在广东省茂名市; 中国第一滩景区开赛，赛事规模12000人，设马拉松（42.195公里）3000人、半程马拉松（21.0975公; 马拉松（42.195公里）; （仅限中国籍报名（含港澳台））（不抽签了，先报先得）马拉松项目资格要求：报名截止日前24个月内，需至少有1次马拉松或2; 次半程马拉松赛事完赛记录（线下/线上赛事），上传有效完赛成绩证书，轨迹截; 半程马拉松（21.0975公里）",
+  "surface": "Road",
+  "cost_original": "CN¥180–200",
+  "cost_currency": "CNY",
+  "cost_cad": 38.69,
+  "cost_cad_max": 42.99,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": "Lottery",
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/76811",
+  "source_urls": [
+   "https://zuicool.com/event/76811"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": "Chinese nationals only (incl. HK/Macau/Taiwan) – check before planning",
+  "id": "fe15bacc8532",
+  "popularity_flag": true,
+  "popularity_reason": "Lottery Entry",
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 Tour de Taiwan - East Coast Circuit Race",
+  "name_local": "2027格旅·东澳环岛赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Zhuhai",
+  "race_date": "2027-01-10",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Marathon",
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": "点南沙湾钻石沙滩（格力东澳大酒店），赛事规模900人，设20公里、10公里、6公里等组别；即日起-12月20日开放报名，额满; 一座岛卧在深蓝里。海湾蜿蜒如凹，可泊舟楫，故名「东澳」。15公里海岸线，82%森林覆盖率，水清沙白，游客叫它「广东小塞班」。; 间起伏；转身，是整片海。一路跑过果冻海岸，邂逅风车森林。20KM挑战，10KM尽兴，6KM慢慢跑，想跑多远，你自己定。; 2027 MAMMUT山野荣耀调兵山越野赛; MAMMUT赞助！辽宁铁岭第一大越野赛！; Outopia·2027得意羊羊虞山新年轻越野跑; 思凯乐·2027第五届下花园超级越野赛; 2027千山越野赛",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-20",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/97531",
+  "source_urls": [
+   "https://zuicool.com/event/97531"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "6fb9e54e5e48",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "Mount Everest 2027 Causeway Bay Wings of Angels Training Race",
+  "name_local": "珠峰2027铜锣湾天使之翼训练赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Shenzhen",
+  "race_date": "2027-01-10",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "深圳元月越野盛宴！; 元月越野盛宴！珠峰2027铜锣湾天使之翼训练赛定于2027年1月10; 山举办，起终点招商银行雅宝支行旁（地铁十号线雅宝站），设27公里竞速组、16公里体验组等组别；先报先得，额满即止！; 27公里竞速组：路程距离约27.18KM，累计爬升约1559米，ITRA积分1积分，关门时间8小时; 16公里体验组：路程距离约16.57KM，累计爬升约908米，关门时间5小时，无ITRA积分; 当丙午岁末的风掠过鲲鹏径的山野，当越野跑者的热血撞上年度终极挑战，一场兼具荣誉与积分的巅峰赛事已然; 是追逐ITRA积分的进阶跑者，还是渴望在年终赛道上突破自我的越野爱好者，这场融合自然野趣与竞技激情的赛事，都将成为你年终最值; 27公里竞速组",
+  "surface": "Trail",
+  "cost_original": "CN¥138–668",
+  "cost_currency": "CNY",
+  "cost_cad": 29.66,
+  "cost_cad_max": 143.58,
+  "reg_open_date": null,
+  "reg_close_date": "2026-12-28",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/28156",
+  "source_urls": [
+   "https://zuicool.com/event/28156"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "7f6ac26117da",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 Kailas FUGA Guangzhou 100 Trail Race",
+  "name_local": "2027凯乐石FUGA广州100越野赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-15",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Trail",
+  "cost_original": null,
+  "cost_currency": "CNY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2026-11-13",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/41753",
+  "source_urls": [
+   "https://zuicool.com/event/41753"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "d01f990dc133",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "WSE 10KM OPEN Huizhou Stop",
+  "name_local": "WSE 10KM OPEN 惠州站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Huizhou",
+  "race_date": "2027-01-16",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "WSE 10KM OPEN 惠州站; WSE 10KM OPEN 惠州站定于2027年1月16日（周六）在惠州桃花; 源园区开跑，设十公里精英赛、五公里精英赛、五公里亲子跑、三公里亲子跑等组别；先报先得，额满即止！; 07:00-09:00：10K精英赛，不同组别分枪出发; 09:00-10:00：5K 精英赛，不同组别分枪出发; 09:30-10:30：5K 亲子赛，不同组别分枪出发; 10:00-11:00：3K 亲子赛，不同组别分枪出发",
+  "surface": "Road",
+  "cost_original": "CN¥138–198",
+  "cost_currency": "CNY",
+  "cost_cad": 29.66,
+  "cost_cad_max": 42.56,
+  "reg_open_date": null,
+  "reg_close_date": "2027-01-04",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/39137",
+  "source_urls": [
+   "https://zuicool.com/event/39137"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "78d072a93250",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 Guangzhou Tianhe 10K Championship",
+  "name_local": "2027广州天河10公里锦标赛",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-17",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": "2027广州天河10公里锦标赛; 2027广州天河10公里锦标赛定于2027年1月17日（周日）上午8:00在广州黄埔; 区东润时光营（天河龙洞水库店）开跑，设5公里迷你马、10公里锦标赛等组别；先报先得，额满即止！; 10公里锦标赛; 5公里迷你马; 5公里迷你马亲子组（1大1小）; 在天河森林赛道奔跑！2027广州天河10公里锦标赛 报名开启",
+  "surface": "Road",
+  "cost_original": "CN¥108–216",
+  "cost_currency": "CNY",
+  "cost_cad": 23.21,
+  "cost_cad_max": 46.43,
+  "reg_open_date": null,
+  "reg_close_date": "2027-01-07",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/33265",
+  "source_urls": [
+   "https://zuicool.com/event/33265"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "475c7d5f6419",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 SALT Aranya Jiulonghu, Guangzhou He BURGER Trail Running Training",
+  "name_local": "2027 SALT 广州阿那亚·九龙湖He BURGER越野训练跑",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guangzhou",
+  "race_date": "2027-01-23",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "2027 SALT 广州阿那亚·九龙湖He BURGER越野训练跑; 2027 SALT 广州阿那亚·九龙湖He BURGER越野训练跑定于2027年1月23日（周六）上午8:30在广州阿那; 亚·九龙湖He BURGER开跑，路线距离19KM，累计爬升600M+，活动时间8:30-13:00，年龄要求; 腻的湿气，也没有燥热的压迫，空气是清透的，林间是安静的，19km的环线在冬日的九龙湖呈现出一种更松弛、也更立体的性格。; 19KM; 路线距离19KM，累计爬升600M+，活动时间8:30-13:00，年龄要求; | 2027 SALT 广州阿那亚·九龙湖He BURGER越野训练跑",
+  "surface": "Trail",
+  "cost_original": "CN¥369",
+  "cost_currency": "CNY",
+  "cost_cad": 79.31,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": "2027-01-16",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/11564",
+  "source_urls": [
+   "https://zuicool.com/event/11564"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "47297a02ba55",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "2027 WSE 10KM OPEN Shunde Stop",
+  "name_local": "2027 WSE 10KM OPEN 顺德站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Foshan",
+  "race_date": "2027-01-24",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "2027 WSE 10KM OPEN 顺德站; 2027 WSE 10KM OPEN 顺德站定于2027年1月24日（周日）在广东顺德; 德胜滨水体育公园开跑，设十公里精英赛、五公里精英赛、五公里亲子跑、三公里亲子跑等组别；先报先得，额满即止！; 07:00-09:00：10K精英赛，不同组别分枪出发; 09:00-10:00：5K 精英赛，不同组别分枪出发; 09:30-10:30：5K 亲子赛，不同组别分枪出发; 10:00-11:00：3K 亲子赛，不同组别分枪出发",
+  "surface": "Road",
+  "cost_original": "CN¥138–198",
+  "cost_currency": "CNY",
+  "cost_cad": 29.66,
+  "cost_cad_max": 42.56,
+  "reg_open_date": null,
+  "reg_close_date": "2027-01-15",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/24108",
+  "source_urls": [
+   "https://zuicool.com/event/24108"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": "Chinese nationals only (incl. HK/Macau/Taiwan) – check before planning",
+  "id": "99ced5e7c6fe",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "WSE 10KM OPEN Guilin Stop",
+  "name_local": "WSE 10KM OPEN 桂林站",
+  "region": "East Asia",
+  "country": "China",
+  "city": "Guilin",
+  "race_date": "2027-03-14",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": "WSE 10KM OPEN 桂林站; 「WSE 10KM OPEN 桂林站」定于2027年3月14日在广西·桂林市·; 秀峰区·张家村傩文化展示馆开跑，设十公里精英赛（7点起跑）、五公里精英赛（9点起跑）、五公里亲子跑（; 9点半起跑）、三公里亲子跑（10点起跑）等组别；先报先得，额满即止！; 07:00-09:00：10K精英赛，不同组别分枪出发; 09:00-10:00：5K 精英赛，不同组别分枪出发; 09:30-10:30：5K 亲子赛，不同组别分枪出发",
+  "surface": "Road",
+  "cost_original": "CN¥138–198",
+  "cost_currency": "CNY",
+  "cost_cad": 29.66,
+  "cost_cad_max": 42.56,
+  "reg_open_date": null,
+  "reg_close_date": "2027-03-01",
+  "reg_state_raw": "点此报名",
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://zuicool.com/event/35270",
+  "source_urls": [
+   "https://zuicool.com/event/35270"
+  ],
+  "sources": [
+   "最酷"
+  ],
+  "note": null,
+  "id": "d1d526da831b",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
+ },
+ {
+  "name": "47th Uozu Shinkiro Marathon",
+  "name_local": "第47回魚津しんきろうマラソン",
+  "region": "East Asia",
+  "country": "Japan",
+  "city": "魚津市, Toyama",
+  "race_date": "2027-04-25",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Other"
+  ],
+  "distances_raw": "ハーフ, 10km, 6km車いす, 5km, 2km, ジョギング2km",
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": "JPY",
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": "2026-12-19",
+  "reg_close_date": "2027-02-28",
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402434&div=1",
+  "source_urls": [
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402434&div=1"
+  ],
+  "sources": [
+   "RUNNET"
+  ],
+  "note": null,
+  "id": "9878b124b41d",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-20",
+  "last_seen_date": "2026-12-20"
  }
 ]

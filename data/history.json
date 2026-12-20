@@ -1356,6 +1356,29 @@
 ],
 "surface": "Road"
 },
+"China|biobor贝欧宝丽人18女子10km": {
+"aims_certified": false,
+"city": "Shenzhen",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Biobor · 2026 \"Lady 18\" Women's 10KM (Shenzhen)",
+"name_local": "Biobor贝欧宝·2026“丽人18”女子10KM（深圳站）",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/70004",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
 "China|challengexiamen": {
 "aims_certified": false,
 "city": "Xiamen",
@@ -1519,6 +1542,23 @@
 "AIMS"
 ],
 "surface": "Road"
+},
+"China|fuga深圳100跑山赛暨torx中国站": {
+"aims_certified": false,
+"city": "Shenzhen",
+"country": "China",
+"dates": [
+"2026-12-25"
+],
+"name": "2026 FUGA Shenzhen 100 Trail Race and TORX® China",
+"name_local": "2026 FUGA深圳100跑山赛暨TORX®中国站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/13375",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
 },
 "China|geelyautohangzhoumarathon": {
 "aims_certified": false,
@@ -1820,6 +1860,50 @@
 ],
 "surface": "Road"
 },
+"China|salt广州花都王子山环线越野训练跑": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2026-12-26"
+],
+"distances": [
+"10K",
+"Marathon",
+"Ultra",
+"Other"
+],
+"name": "2026 SALT Guangzhou · Huadu Wangzishan Loop Trail Running Training",
+"name_local": "2026 SALT广州·花都王子山环线越野训练跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/50108",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|salt广州阿那亚九龙湖heburger越野训练跑": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-23"
+],
+"distances": [
+"Marathon",
+"Other"
+],
+"name": "2027 SALT Aranya Jiulonghu, Guangzhou He BURGER Trail Running Training",
+"name_local": "2027 SALT 广州阿那亚·九龙湖He BURGER越野训练跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/11564",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
 "China|shanghaimarathon": {
 "aims_certified": false,
 "city": "Shanghai",
@@ -2100,6 +2184,115 @@
 ],
 "surface": "Road"
 },
+"China|wse10kmopen佛山站": {
+"aims_certified": false,
+"city": "Foshan",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"10K"
+],
+"name": "2026 WSE 10KM OPEN Foshan Stop",
+"name_local": "2026 WSE 10KM OPEN 佛山站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/76264",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|wse10kmopen惠州站": {
+"aims_certified": false,
+"city": "Huizhou",
+"country": "China",
+"dates": [
+"2027-01-16"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Other"
+],
+"name": "WSE 10KM OPEN Huizhou Stop",
+"name_local": "WSE 10KM OPEN 惠州站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/39137",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|wse10kmopen桂林站": {
+"aims_certified": false,
+"city": "Guilin",
+"country": "China",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Other"
+],
+"name": "WSE 10KM OPEN Guilin Stop",
+"name_local": "WSE 10KM OPEN 桂林站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/35270",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|wse10kmopen珠海站": {
+"aims_certified": false,
+"city": "Zhuhai",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"10K"
+],
+"name": "2026 WSE 10KM OPEN Zhuhai Stop",
+"name_local": "2026 WSE 10KM OPEN 珠海站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/39209",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|wse10kmopen顺德站": {
+"aims_certified": false,
+"city": "Foshan",
+"country": "China",
+"dates": [
+"2027-01-24"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Other"
+],
+"name": "2027 WSE 10KM OPEN Shunde Stop",
+"name_local": "2027 WSE 10KM OPEN 顺德站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/24108",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
 "China|wuximarathon": {
 "aims_certified": false,
 "city": "Wuxi",
@@ -2176,6 +2369,198 @@
 ],
 "surface": "Road"
 },
+"China|万和顺德容桂马拉松": {
+"aims_certified": false,
+"city": "Foshan",
+"country": "China",
+"dates": [
+"2027-01-03"
+],
+"distances": [
+"Marathon"
+],
+"name": "2027 Wanhe Shunde Ronggui Marathon",
+"name_local": "2027万和顺德容桂马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/60915",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|中信银行wse10kmopen广州站": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-09"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "China CITIC Bank 2027 WSE 10KM OPEN Guangzhou Leg",
+"name_local": "中信银行 2027 WSE 10KM OPEN 广州站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/53067",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|中山翠亨新区半程马拉松": {
+"aims_certified": false,
+"city": "Zhongshan",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "2026 Zhongshan Cuiheng New Area Half Marathon",
+"name_local": "2026中山翠亨新区半程马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/37616",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|人民保险茂名马拉松赛": {
+"aims_certified": false,
+"city": "Maoming",
+"country": "China",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Ultra"
+],
+"name": "2027 PICC Maoming Marathon",
+"name_local": "2027人民保险茂名马拉松赛",
+"popularity_flag": true,
+"popularity_reason": "Lottery Entry",
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/76811",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|凯乐石fuga广州100越野赛": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-15"
+],
+"name": "2027 Kailas FUGA Guangzhou 100 Trail Race",
+"name_local": "2027凯乐石FUGA广州100越野赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/41753",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|南宁马拉松": {
+"aims_certified": false,
+"city": "Nanning",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Nanning Marathon",
+"name_local": "2026南宁马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/86520",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|天河三山max越野系列赛之中体oggo火龙凤越野挑战赛": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-01"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Ultra",
+"Other"
+],
+"name": "Tianhe Sanshan MAX Trail Series - Zhongti∙OGGO 2027 Dragon and Phoenix Trail Challenge",
+"name_local": "天河三山MAX越野系列赛之中体∙OGGO 2027火龙凤越野挑战赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/31546",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|广州天河10公里锦标赛": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-17"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Ultra"
+],
+"name": "2027 Guangzhou Tianhe 10K Championship",
+"name_local": "2027广州天河10公里锦标赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/33265",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|广汽丰田广州马拉松赛": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 GAC Toyota Guangzhou Marathon",
+"name_local": "2026广汽丰田广州马拉松赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/16059",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
 "China|廈門馬拉松": {
 "aims_certified": true,
 "city": "Xiamen",
@@ -2196,6 +2581,489 @@
 "運動筆記",
 "World's Marathons",
 "AIMS"
+],
+"surface": "Road"
+},
+"China|柳州半程马拉松": {
+"aims_certified": false,
+"city": "Liuzhou",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "2026 Liuzhou Half Marathon",
+"name_local": "2026柳州半程马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/12477",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|格旅东澳环岛赛": {
+"aims_certified": false,
+"city": "Zhuhai",
+"country": "China",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"10K",
+"Marathon",
+"Ultra",
+"Other"
+],
+"name": "2027 Tour de Taiwan - East Coast Circuit Race",
+"name_local": "2027格旅·东澳环岛赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/97531",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|梅州马拉松": {
+"aims_certified": false,
+"city": "Meizhou",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Meizhou Marathon",
+"name_local": "2026梅州马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/70360",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|横琴人寿保险横琴马拉松": {
+"aims_certified": false,
+"city": "Zhuhai",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Hengqin Life Insurance Hengqin Marathon",
+"name_local": "2026横琴人寿保险横琴马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/23165",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|比亚迪汽车海洋thecolorrun广州站": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "BYD Ocean 2026 THE COLOR RUN Guangzhou",
+"name_local": "比亚迪汽车海洋 2026 THE COLOR RUN 广州站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/60217",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|汕头马拉松": {
+"aims_certified": false,
+"city": "Shantou",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Shantou Marathon",
+"name_local": "2026汕头马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/91761",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|江门马拉松": {
+"aims_certified": false,
+"city": "Jiangmen",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Jiangmen Marathon",
+"name_local": "2026江门马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/18807",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|河源万绿湖马拉松": {
+"aims_certified": false,
+"city": "Heyuan",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Heyuan Wanlv Lake Marathon",
+"name_local": "2026河源万绿湖马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/37587",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|深圳南山半程马拉松": {
+"aims_certified": false,
+"city": "Shenzhen",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "2026 Shenzhen Nanshan Half Marathon",
+"name_local": "2026深圳南山半程马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/98403",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|深圳大g大利跑山赛": {
+"aims_certified": false,
+"city": "Shenzhen",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"name": "2026 Shenzhen Great Wall Trail Race",
+"name_local": "2026深圳大G大利跑山赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/45857",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|玉林马拉松": {
+"aims_certified": false,
+"city": "Yulin",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Yulin Marathon",
+"name_local": "2026玉林马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/58057",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|珠峰铜锣湾天使之翼训练赛": {
+"aims_certified": false,
+"city": "Shenzhen",
+"country": "China",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"10K",
+"Marathon",
+"Other"
+],
+"name": "Mount Everest 2027 Causeway Bay Wings of Angels Training Race",
+"name_local": "珠峰2027铜锣湾天使之翼训练赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/28156",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|番茄站joggie轻马公园元旦迎新跑": {
+"aims_certified": false,
+"city": "Shenzhen",
+"country": "China",
+"dates": [
+"2027-01-01"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "2027 Tomato Station Joggie Light Horse Park New Year's Day Run",
+"name_local": "2027番茄站Joggie轻马公园元旦迎新跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/72688",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|白水寨垂直登山赛": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"name": "2026 Baihuaizhai Vertical Climbing Race",
+"name_local": "2026白水寨垂直登山赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/82314",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|益起来中国体育彩票花都炭步古风十里登科跑": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-01"
+],
+"distances": [
+"Marathon",
+"Ultra",
+"Other"
+],
+"name": "\"Benefit\" Together - China Sports Lottery 2027 Huadu Tanbu Ancient-Style Ten-Li Dengke Run",
+"name_local": "“益”起来·中国体育彩票 2027花都炭步古风十里登科跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/39896",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|粤港澳大湾区女子半程马拉松": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-01"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "2027 Guangdong-Hong Kong-Macao Greater Bay Area Women's Half Marathon",
+"name_local": "2027粤港澳大湾区女子半程马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/64432",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|绿美广州工享趣跑走读广州山脉城市挑战赛大夫山站": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2026-12-26"
+],
+"name": "2026 Green and Beautiful Guangzhou \"Labor\" Fun Run – Guangzhou Mountains and Cities Challenge, Dafushan Station",
+"name_local": "2026绿美广州“工”享趣跑——走读广州山脉城市挑战赛大夫山站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/16373",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|虎门半程马拉松": {
+"aims_certified": false,
+"city": "Dongguan",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "2026 Humen Half Marathon",
+"name_local": "2026虎门半程马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/96969",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|跑遍四川总决赛雅安雨城半程马拉松": {
+"aims_certified": false,
+"city": "雅安",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "\"Run Across Sichuan\" Grand Final · 2026 Ya'an Yucheng Half Marathon",
+"name_local": "“跑遍四川”总决赛·2026雅安雨城半程马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/86435",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|运满满10km城市联赛": {
+"aims_certified": false,
+"city": "Dongguan",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"10K"
+],
+"name": "2026 RunManMan 10KM City League (Dongguan Binhai Bay Stop)",
+"name_local": "2026运满满10KM城市联赛（东莞滨海湾站）",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/40799",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|金秀越野赛": {
+"aims_certified": false,
+"city": "Laibin",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"name": "2026 Jinxiu Trail Race",
+"name_local": "2026金秀越野赛",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/75494",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|阳江海陵岛马拉松": {
+"aims_certified": false,
+"city": "Yangjiang",
+"country": "China",
+"dates": [
+"2026-12-20"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Yangjiang Hailing Island Marathon",
+"name_local": "2026阳江海陵岛马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/37382",
+"sources": [
+"最酷"
+],
+"surface": "Road"
+},
+"China|黄埔知识城越野赛暨户外特工广州山野挑战赛知识城站": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"Marathon",
+"Other"
+],
+"name": "2026 Huangpu Knowledge City Cross-Country Race and Outdoor Agent Guangzhou Mountain Challenge Race – Knowledge City Stage",
+"name_local": "2026黄埔知识城越野赛暨户外特工广州山野挑战赛知识城站",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/81550",
+"sources": [
+"最酷"
+],
+"surface": "Trail"
+},
+"China|黄埔马拉松": {
+"aims_certified": false,
+"city": "Guangzhou",
+"country": "China",
+"dates": [
+"2026-12-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "2026 Huangpu Marathon",
+"name_local": "2026黄埔马拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://zuicool.com/event/58617",
+"sources": [
+"最酷"
 ],
 "surface": "Road"
 },
@@ -3088,9 +3956,9 @@
 "name": "Naha Marathon",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://marathon-index.com/races/naha-marathon/",
+"registration_url": "https://worldsmarathons.com/marathon/naha-marathon",
 "sources": [
-"Marathon Index"
+"World's Marathons"
 ],
 "surface": "Road"
 },
@@ -3336,6 +4204,23 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=152696&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|thechallengeracegoat3": {
+"aims_certified": false,
+"city": "板橋区, Tokyo",
+"country": "Japan",
+"dates": [
+"2026-12-27"
+],
+"name": "[Arakawa, Tokyo] THE CHALLENGE RACE GOAT 3 [Certified by the Japan Association of Athletics Federations]",
+"name_local": "【東京荒川】THE CHALLENGE RACE GOAT 3【日本陸連公認】",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=147977&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -4244,11 +5129,11 @@
 "dates": [
 "2027-05-09"
 ],
-"name": "Sendai International Half Marathon 2027 [Elite Division/Japan Association of Athletics Federations Registered Athletes Division]",
-"name_local": "仙台国際ハーフマラソン2027【エリートの部／日本陸連登録競技者の部】",
+"name": "Sendai International Half Marathon 2027 [Charity Category (General Category 2)]",
+"name_local": "仙台国際ハーフマラソン2027【チャリティ枠（一般の部２）】",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404014&div=1",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404455&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -5782,6 +6667,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397818&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|魚津しんきろうマラソン": {
+"aims_certified": false,
+"city": "魚津市, Toyama",
+"country": "Japan",
+"dates": [
+"2027-04-25"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "47th Uozu Shinkiro Marathon",
+"name_local": "第47回魚津しんきろうマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402434&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -14906,7 +15814,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13190",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
