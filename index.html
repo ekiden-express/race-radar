@@ -450,7 +450,7 @@ fetch("data/races.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new
     ? `<b>${esc(k)}</b> ✓ ${v.count}`
     : `<b>${esc(k)}</b> <span style="color:var(--red)">✗ failed today${v.last_success ? " – showing races from " + fmt(v.last_success) : ""}</span>`).join(" &nbsp;·&nbsp; ") +
     (d.fx && d.fx.stale ? ' &nbsp;·&nbsp; <span style="color:var(--warn)">Exchange rates are from an earlier day</span>' : "");
-  $("footer").innerHTML = `Updated every morning from 運動筆記 (running.biji.co), RUNNET, 마라톤온라인 (roadrun.co.kr), JomRun and the AIMS calendar, plus races in <code>config/manual_races.json</code>. <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by Exchange Rate API</a>. Always confirm dates and fees on the official race site before booking.`;
+  $("footer").innerHTML = `Updated every morning from 運動筆記 (running.biji.co), RUNNET, 마라톤온라인 (roadrun.co.kr), JomRun, 最酷 (zuicool.com) and the AIMS calendar, plus races in <code>config/manual_races.json</code>. <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by Exchange Rate API</a>. Always confirm dates and fees on the official race site before booking.`;
   render();
 }).catch(() => {
   $("updated").textContent = "";
