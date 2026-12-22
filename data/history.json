@@ -5426,6 +5426,28 @@
 ],
 "surface": "Road"
 },
+"Japan|国際ブラインドマラソン": {
+"aims_certified": false,
+"city": "土浦市, Ibaraki",
+"country": "Japan",
+"dates": [
+"2027-04-18"
+],
+"distances": [
+"5K",
+"Marathon",
+"Other"
+],
+"name": "International Blind Marathon 2027",
+"name_local": "国際ブラインドマラソン2027",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=405103&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|城南島羽田マラソン": {
 "aims_certified": false,
 "city": "大田区, Tokyo",
@@ -8264,7 +8286,7 @@
 "distances": [
 "Other"
 ],
-"name": "Southville City RoboRun 7KM Powered by Mah Sing (EVENT POSTPONED TO 9 JAN 2027)",
+"name": "Southville City RoboRun 7KM Powered by Mah Sing",
 "popularity_flag": false,
 "region": "Southeast Asia",
 "registration_url": "https://www.jomrun.com/event/Southville-City-RoboRun-7KM-Powered-by-Mah-Sing",
@@ -9615,6 +9637,29 @@
 ],
 "surface": "Road"
 },
+"South Korea|utmbindexitra지리산트레킹": {
+"aims_certified": false,
+"city": "화엄사 성삼재 중산리",
+"country": "South Korea",
+"dates": [
+"2027-05-16",
+"2027-08-15"
+],
+"distances": [
+"Half Marathon",
+"Ultra",
+"Other"
+],
+"name": "40th UTMBINDEX/ITRA Jirisan Trekking",
+"name_local": "제40회UTMBINDEX/ITRA 지리산트레킹",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://koreatrail.net",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|首爾馬拉松": {
 "aims_certified": true,
 "city": "Seoul",
@@ -10746,6 +10791,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|산악울트라utmbitra트래킹": {
+"aims_certified": false,
+"city": "수서역7번출구",
+"country": "South Korea",
+"dates": [
+"2027-04-17"
+],
+"distances": [
+"Ultra",
+"Other"
+],
+"name": "6th Mountain Ultra UTMB, ITRA Trekking",
+"name_local": "제6회 산악울트라 UTMB,ITRA트래킹",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://koreatrail.net",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|새한미디어마라톤": {
 "aims_certified": false,
 "city": "평화의공원 평화광장",
@@ -11496,10 +11562,10 @@
 "2027-04-10"
 ],
 "distances": [
-"5K",
 "10K",
 "Half Marathon",
-"Marathon"
+"Marathon",
+"Other"
 ],
 "name": "2027 World Run Marathon Festa",
 "name_local": "2027 월드런 마라톤 페스타",
@@ -11561,6 +11627,7 @@
 "2027-03-14"
 ],
 "distances": [
+"5K",
 "10K",
 "Half Marathon"
 ],
@@ -11732,7 +11799,8 @@
 ],
 "distances": [
 "5K",
-"10K"
+"10K",
+"Half Marathon"
 ],
 "name": "2027 KMA Goheung Nuri Rocket Marathon",
 "name_local": "2027 전마협 고흥 누리호 마라톤대회",
@@ -14696,7 +14764,7 @@
 "name_local": "2027 第一屆普法道濟寺半程馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13280",
+"registration_url": "https://www.joinnow.com.tw/run-step1.php?cnt_id=157",
 "sources": [
 "運動筆記"
 ],
