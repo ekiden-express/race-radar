@@ -9330,6 +9330,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|31절108주년기념마라톤": {
+"aims_certified": false,
+"city": "국립인천대학교 송도캠퍼스 동문",
+"country": "South Korea",
+"dates": [
+"2027-03-01"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "108th Anniversary of the March 1st Movement Marathon",
+"name_local": "3·1절 108주년 기념 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://31day.co.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|busanbridgemarathon": {
 "aims_certified": false,
 "city": "Busan",
@@ -9900,6 +9922,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|국립창원대mbc경남벚꽃마라톤": {
+"aims_certified": false,
+"city": "국립창원대학교 일원",
+"country": "South Korea",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "3rd National Changwon University & MBC Gyeongnam Cherry Blossom Marathon",
+"name_local": "국립창원대&MBC경남 제3회 벚꽃마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://run.cwnu.ac.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|금강울트라마라톤": {
 "aims_certified": false,
 "city": "금강보행교 남단 수변광장",
@@ -10025,6 +10068,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://koreatrail.net",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|김해부추마라톤": {
+"aims_certified": false,
+"city": "김해대동생태체육공원 축구장",
+"country": "South Korea",
+"dates": [
+"2027-03-06"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "Gimhae Chives Marathon",
+"name_local": "김해 부추 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.gimhae-buchu.kr/",
 "sources": [
 "마라톤온라인"
 ],
@@ -10745,6 +10810,26 @@
 ],
 "surface": "Road"
 },
+"South Korea|빛고을울트라마라톤": {
+"aims_certified": false,
+"city": "전남광주통합특별시청 야외광장",
+"country": "South Korea",
+"dates": [
+"2027-06-12"
+],
+"distances": [
+"Ultra"
+],
+"name": "2027 24th Bitgol Ultramarathon",
+"name_local": "2027 제24회 빛고을울트라마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://gj100k.org",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|산불조심한국서울마라톤": {
 "aims_certified": false,
 "city": "수서 광평교",
@@ -10921,6 +11006,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|서울봄꽃레이스": {
+"aims_certified": false,
+"city": "신정교하부육상트랙구장",
+"country": "South Korea",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Seoul Spring Flower Race",
+"name_local": "2027 서울봄꽃레이스",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|서울사랑마라톤": {
 "aims_certified": false,
 "city": "서울 성북구 석관동",
@@ -11008,6 +11115,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|성남런페스티벌": {
+"aims_certified": false,
+"city": "탄천종합운동장",
+"country": "South Korea",
+"dates": [
+"2027-04-10"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Seongnam Run Festival (Scheduled)",
+"name_local": "2027 성남 런 페스티벌(예정)",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.snrun.co.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|성남헤리티지런": {
 "aims_certified": false,
 "city": "탄천종합운동장",
@@ -11024,6 +11152,26 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://charun.co.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|성지순례222울트라마라톤": {
+"aims_certified": false,
+"city": "명동대성당 가톨릭회관",
+"country": "South Korea",
+"dates": [
+"2027-04-23"
+],
+"distances": [
+"Ultra"
+],
+"name": "18th Pilgrimage 222 Ultramarathon",
+"name_local": "제18회 성지순례222 울트라마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://cprun222k.com",
 "sources": [
 "마라톤온라인"
 ],
@@ -11444,6 +11592,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|영암벚꽃마라톤": {
+"aims_certified": false,
+"city": "왕인박사유적지 일원",
+"country": "South Korea",
+"dates": [
+"2027-04-03"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Yeongam Cherry Blossom Marathon",
+"name_local": "2027 영암벚꽃마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://yeongamrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|영주소백산마라톤": {
 "aims_certified": false,
 "city": "영주시민운동장",
@@ -11829,6 +11998,48 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|전마협새해맞이무료초청10k런": {
+"aims_certified": false,
+"city": "금산세계인삼엑스포광장",
+"country": "South Korea",
+"dates": [
+"2027-01-16"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 KTAA New Year's Free Invitation 10K Run",
+"name_local": "2027 전마협 새해맞이 무료초청10k 런",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|전마협청주무심천노을마라톤": {
+"aims_certified": false,
+"city": "청주 무심천 롤러스케이트장",
+"country": "South Korea",
+"dates": [
+"2027-02-20"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Korea Marathon Association Cheongju Musimcheon Sunset Marathon",
+"name_local": "2027 전마협 청주 무심천 노을 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b02546",
 "sources": [
 "마라톤온라인"
 ],
