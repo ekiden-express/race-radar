@@ -5911,6 +5911,27 @@
 ],
 "surface": "Road"
 },
+"Japan|恵那峡ハーフマラソン": {
+"aims_certified": false,
+"city": "恵那市, Gifu",
+"country": "Japan",
+"dates": [
+"2027-04-18"
+],
+"distances": [
+"Half Marathon",
+"Other"
+],
+"name": "24th Ena Gorge Half Marathon",
+"name_local": "第24回恵那峡ハーフマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397817&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|愛媛馬拉松": {
 "aims_certified": true,
 "city": "Kagoshima",
@@ -7407,6 +7428,26 @@
 ],
 "surface": "Road"
 },
+"Malaysia|kaamatanfunrunkotakinabalu": {
+"aims_certified": false,
+"city": "Sabah",
+"country": "Malaysia",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "Kaamatan Fun Run 2027  - Kota Kinabalu",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://www.jomrun.com/event/Kaamatan-Fun-Run-2027-Powered-by-JomRun",
+"sources": [
+"JomRun"
+],
+"surface": "Road"
+},
 "Malaysia|kosajneonrun": {
 "aims_certified": false,
 "city": "Johor",
@@ -8371,6 +8412,25 @@
 "registration_url": "https://www.aims-worldrunning.org/races/10515.html",
 "sources": [
 "AIMS"
+],
+"surface": "Road"
+},
+"Malaysia|thesilentrun60kuching": {
+"aims_certified": false,
+"city": "Sarawak",
+"country": "Malaysia",
+"dates": [
+"2027-09-26"
+],
+"distances": [
+"5K"
+],
+"name": "THE SILENT RUN 6.0 KUCHING 2027",
+"popularity_flag": false,
+"region": "Southeast Asia",
+"registration_url": "https://www.jomrun.com/event/THE-SILENT-RUN-6.0-KUCHING-2027",
+"sources": [
+"JomRun"
 ],
 "surface": "Road"
 },
@@ -11157,6 +11217,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|성주참외전국마라톤": {
+"aims_certified": false,
+"city": "성주별고을운동장",
+"country": "South Korea",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 Seongju Chamoe National Marathon",
+"name_local": "2027성주참외전국마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://sjmelon.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|성지순례222울트라마라톤": {
 "aims_certified": false,
 "city": "명동대성당 가톨릭회관",
@@ -11605,6 +11687,27 @@
 ],
 "name": "2027 Yeongam Cherry Blossom Marathon",
 "name_local": "2027 영암벚꽃마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://yeongamrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|영암벚꽃전국마라톤대회": {
+"aims_certified": false,
+"city": "왕인박사유적지 일원",
+"country": "South Korea",
+"dates": [
+"2027-04-03"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 2nd Yeongam Cherry Blossom National Marathon",
+"name_local": "2027 제2회 영암벚꽃전국마라톤대회",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://yeongamrun.kr/",
@@ -12925,7 +13028,7 @@
 "name_local": "2027 CTAU超馬系列賽 - 第三站 陽明山超級馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://bao-ming.com/eb/content/7028#reg",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13072",
 "sources": [
 "運動筆記"
 ],
@@ -13986,6 +14089,26 @@
 ],
 "surface": "Road"
 },
+"Taiwan|台北市長跑協會5000公尺挑戰賽": {
+"aims_certified": false,
+"city": "Taipei",
+"country": "Taiwan",
+"dates": [
+"2026-12-23"
+],
+"distances": [
+"5K"
+],
+"name": "Taipei Long-Distance Running Association 5000-Meter Challenge",
+"name_local": "台北市長跑協會5000公尺挑戰賽",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13307",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|台北星光馬拉松": {
 "aims_certified": false,
 "city": "Taipei",
@@ -14951,7 +15074,8 @@
 ],
 "name": "2027 Morning Wheat Marathon",
 "name_local": "2027 晨曦麥香馬拉松",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13170",
 "sources": [
@@ -15167,7 +15291,7 @@
 "name_local": "2027杏輝宜蘭馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://signup.lohasnet.tw/signup/4312",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13214",
 "sources": [
 "運動筆記"
 ],

@@ -1,89 +1,49 @@
 [
  {
-  "name": "2027 KTAA New Year's Free Invitation 10K Run",
-  "name_local": "2027 전마협 새해맞이 무료초청10k 런",
+  "name": "Taipei Long-Distance Running Association 5000-Meter Challenge",
+  "name_local": "台北市長跑協會5000公尺挑戰賽",
   "region": "East Asia",
-  "country": "South Korea",
-  "city": "금산세계인삼엑스포광장",
-  "race_date": "2027-01-16",
+  "country": "Taiwan",
+  "city": "Taipei",
+  "race_date": "2026-12-23",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K"
+   "5K"
   ],
-  "distances_raw": "10km,5km",
+  "distances_raw": "5K",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": "TWD",
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
   "reg_close_date": null,
-  "reg_state_raw": null,
+  "reg_state_raw": "報名時間未定",
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+  "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13307",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42067"
+   "https://running.biji.co/index.php?q=competition&act=info&cid=13307"
   ],
   "sources": [
-   "마라톤온라인"
+   "運動筆記"
   ],
   "note": null,
-  "id": "f7bb7989f05b",
+  "id": "4e93be8396db",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
+  "first_seen_date": "2026-12-24",
+  "last_seen_date": "2026-12-24"
  },
  {
-  "name": "2027 Korea Marathon Association Cheongju Musimcheon Sunset Marathon",
-  "name_local": "2027 전마협 청주 무심천 노을 마라톤",
+  "name": "2027 Seongju Chamoe National Marathon",
+  "name_local": "2027성주참외전국마라톤",
   "region": "East Asia",
   "country": "South Korea",
-  "city": "청주 무심천 롤러스케이트장",
-  "race_date": "2027-02-20",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K"
-  ],
-  "distances_raw": "10km,5km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b02546",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=41988"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "866f0640c86d",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
- },
- {
-  "name": "108th Anniversary of the March 1st Movement Marathon",
-  "name_local": "3·1절 108주년 기념 마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "국립인천대학교 송도캠퍼스 동문",
-  "race_date": "2027-03-01",
+  "city": "성주별고을운동장",
+  "race_date": "2027-03-14",
   "date_tbd": false,
   "distances": [
    "5K",
@@ -103,63 +63,23 @@
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://31day.co.kr/",
+  "registration_url": "http://sjmelon.kr",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42066"
+   "http://www.roadrun.co.kr/schedule/view.php?no=42005"
   ],
   "sources": [
    "마라톤온라인"
   ],
   "note": null,
-  "id": "dcc6ecfe24b7",
+  "id": "b5ff1834f073",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
+  "first_seen_date": "2026-12-24",
+  "last_seen_date": "2026-12-24"
  },
  {
-  "name": "Gimhae Chives Marathon",
-  "name_local": "김해 부추 마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "김해대동생태체육공원 축구장",
-  "race_date": "2027-03-06",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K",
-   "Half Marathon"
-  ],
-  "distances_raw": "하프,10km,5km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://www.gimhae-buchu.kr/",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42059"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "0b6e1eb164b4",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
- },
- {
-  "name": "2027 Yeongam Cherry Blossom Marathon",
-  "name_local": "2027 영암벚꽃마라톤",
+  "name": "2027 2nd Yeongam Cherry Blossom National Marathon",
+  "name_local": "2027 제2회 영암벚꽃전국마라톤대회",
   "region": "East Asia",
   "country": "South Korea",
   "city": "왕인박사유적지 일원",
@@ -190,204 +110,126 @@
    "마라톤온라인"
   ],
   "note": null,
-  "id": "d5b980782236",
+  "id": "0aeebd0b8932",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
+  "first_seen_date": "2026-12-24",
+  "last_seen_date": "2026-12-24"
  },
  {
-  "name": "2027 Seoul Spring Flower Race",
-  "name_local": "2027 서울봄꽃레이스",
+  "name": "24th Ena Gorge Half Marathon",
+  "name_local": "第24回恵那峡ハーフマラソン",
   "region": "East Asia",
-  "country": "South Korea",
-  "city": "신정교하부육상트랙구장",
-  "race_date": "2027-04-04",
+  "country": "Japan",
+  "city": "恵那市, Gifu",
+  "race_date": "2027-04-18",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K",
-   "Half Marathon"
+   "Half Marathon",
+   "Other"
   ],
-  "distances_raw": "하프,10km,5km",
+  "distances_raw": "ハーフ, 3km, 3km",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
+  "reg_open_date": "2026-10-15",
+  "reg_close_date": "2027-01-31",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397817&div=1",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42065"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397817&div=1"
   ],
   "sources": [
-   "마라톤온라인"
+   "RUNNET"
   ],
   "note": null,
-  "id": "3902c1e80217",
+  "id": "79e30898b482",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
+  "first_seen_date": "2026-12-24",
+  "last_seen_date": "2026-12-24"
  },
  {
-  "name": "3rd National Changwon University & MBC Gyeongnam Cherry Blossom Marathon",
-  "name_local": "국립창원대&MBC경남 제3회 벚꽃마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "국립창원대학교 일원",
-  "race_date": "2027-04-04",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K"
-  ],
-  "distances_raw": "10km,5km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://run.cwnu.ac.kr",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42062"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "e171934a153a",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
- },
- {
-  "name": "2027 Seongnam Run Festival (Scheduled)",
-  "name_local": "2027 성남 런 페스티벌(예정)",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "탄천종합운동장",
-  "race_date": "2027-04-10",
+  "name": "Kaamatan Fun Run 2027  - Kota Kinabalu",
+  "name_local": null,
+  "region": "Southeast Asia",
+  "country": "Malaysia",
+  "city": "Sabah",
+  "race_date": "2027-05-02",
   "date_tbd": false,
   "distances": [
    "5K",
    "10K"
   ],
-  "distances_raw": "10km,5km",
+  "distances_raw": "5KM, 10KM",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
-  "reg_close_date": null,
+  "reg_close_date": "2027-05-01",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://www.snrun.co.kr",
+  "registration_url": "https://www.jomrun.com/event/Kaamatan-Fun-Run-2027-Powered-by-JomRun",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42058"
+   "https://www.jomrun.com/event/Kaamatan-Fun-Run-2027-Powered-by-JomRun"
   ],
   "sources": [
-   "마라톤온라인"
+   "JomRun"
   ],
-  "note": null,
-  "id": "471c9734a349",
+  "note": "JomRun shows fees only after you log in – check site.",
+  "id": "b9d663b5c26a",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
+  "first_seen_date": "2026-12-24",
+  "last_seen_date": "2026-12-24"
  },
  {
-  "name": "18th Pilgrimage 222 Ultramarathon",
-  "name_local": "제18회 성지순례222 울트라마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "명동대성당 가톨릭회관",
-  "race_date": "2027-04-23",
+  "name": "THE SILENT RUN 6.0 KUCHING 2027",
+  "name_local": null,
+  "region": "Southeast Asia",
+  "country": "Malaysia",
+  "city": "Sarawak",
+  "race_date": "2027-09-26",
   "date_tbd": false,
   "distances": [
-   "Ultra"
+   "5K"
   ],
-  "distances_raw": "222K,103K",
+  "distances_raw": "5KM",
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "KRW",
+  "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
-  "reg_close_date": null,
+  "reg_close_date": "2027-07-31",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "http://cprun222k.com",
+  "registration_url": "https://www.jomrun.com/event/THE-SILENT-RUN-6.0-KUCHING-2027",
   "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42054"
+   "https://www.jomrun.com/event/THE-SILENT-RUN-6.0-KUCHING-2027"
   ],
   "sources": [
-   "마라톤온라인"
+   "JomRun"
   ],
-  "note": null,
-  "id": "8c3f1a4bf1af",
+  "note": "JomRun shows fees only after you log in – check site.",
+  "id": "c3831d584f0d",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
- },
- {
-  "name": "2027 24th Bitgol Ultramarathon",
-  "name_local": "2027 제24회 빛고을울트라마라톤",
-  "region": "East Asia",
-  "country": "South Korea",
-  "city": "전남광주통합특별시청 야외광장",
-  "race_date": "2027-06-12",
-  "date_tbd": false,
-  "distances": [
-   "Ultra"
-  ],
-  "distances_raw": "100km,50km",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "KRW",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": null,
-  "reg_close_date": null,
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "http://gj100k.org",
-  "source_urls": [
-   "http://www.roadrun.co.kr/schedule/view.php?no=42061"
-  ],
-  "sources": [
-   "마라톤온라인"
-  ],
-  "note": null,
-  "id": "698d42daba42",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-23",
-  "last_seen_date": "2026-12-23"
+  "first_seen_date": "2026-12-24",
+  "last_seen_date": "2026-12-24"
  }
 ]
