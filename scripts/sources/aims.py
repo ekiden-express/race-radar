@@ -17,6 +17,18 @@ COUNTRIES = {
     "PHL": ("Philippines", "Southeast Asia"), "VIE": ("Vietnam", "Southeast Asia"), "VNM": ("Vietnam", "Southeast Asia"),
     "CAM": ("Cambodia", "Southeast Asia"), "KHM": ("Cambodia", "Southeast Asia"), "LAO": ("Laos", "Southeast Asia"),
     "MYA": ("Myanmar", "Southeast Asia"), "BRU": ("Brunei", "Southeast Asia"), "CAN": ("Canada", "Canada"),
+    "AUS": ("Australia", "Oceania"), "NZL": ("New Zealand", "Oceania"), "FIJ": ("Fiji", "Oceania"), "FJI": ("Fiji", "Oceania"),
+    "MEX": ("Mexico", "Latin America"), "GUA": ("Guatemala", "Latin America"), "GTM": ("Guatemala", "Latin America"),
+    "BIZ": ("Belize", "Latin America"), "BLZ": ("Belize", "Latin America"), "ESA": ("El Salvador", "Latin America"),
+    "SLV": ("El Salvador", "Latin America"), "HON": ("Honduras", "Latin America"), "HND": ("Honduras", "Latin America"),
+    "NCA": ("Nicaragua", "Latin America"), "NIC": ("Nicaragua", "Latin America"), "CRC": ("Costa Rica", "Latin America"),
+    "CRI": ("Costa Rica", "Latin America"), "PAN": ("Panama", "Latin America"), "CUB": ("Cuba", "Latin America"),
+    "DOM": ("Dominican Republic", "Latin America"), "PUR": ("Puerto Rico", "Latin America"), "PRI": ("Puerto Rico", "Latin America"),
+    "COL": ("Colombia", "Latin America"), "VEN": ("Venezuela", "Latin America"), "ECU": ("Ecuador", "Latin America"),
+    "PER": ("Peru", "Latin America"), "BOL": ("Bolivia", "Latin America"), "CHI": ("Chile", "Latin America"),
+    "CHL": ("Chile", "Latin America"), "ARG": ("Argentina", "Latin America"), "URU": ("Uruguay", "Latin America"),
+    "URY": ("Uruguay", "Latin America"), "PAR": ("Paraguay", "Latin America"), "PRY": ("Paraguay", "Latin America"),
+    "BRA": ("Brazil", "Latin America"),
 }
 CODES = {"M": "Marathon", "H": "Half Marathon", "U": "Ultra"}
 

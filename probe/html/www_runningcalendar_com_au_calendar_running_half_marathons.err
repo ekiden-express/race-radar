@@ -1,1 +1,0 @@
-RuntimeError('GET https://www.runningcalendar.com.au/calendar/running/half-marathons/ failed: 403 Client Error: Forbidden for url: https://www.runningcalendar.com.au/calendar/running/half-marathons/')

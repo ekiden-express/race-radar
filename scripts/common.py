@@ -169,8 +169,10 @@ def norm_distances(raw: str) -> list[str]:
         km = float(m.group(1)) * (1.609 if m.group(2).startswith("mi") else 1)
         out.add(km_to_label(km))
     words = [
-        (r"half[\s-]?marathon|半程|半馬|ハーフ|하프|\bhm\b|\b21\.1\b", "Half Marathon"),
-        (r"(?<!half )(?<!half-)marathon|全程|全馬|フルマラソン|풀코스|\bfm\b", "Marathon"),
+        (r"half[\s-]?marathon|半程|半馬|ハーフ|하프|\bhm\b|\b21\.1\b|medi[oa][\s-]?marat[oó]n|meia[\s-]?maratona|\b21\s?k\b",
+         "Half Marathon"),
+        (r"(?<!half )(?<!half-)marathon|全程|全馬|フルマラソン|풀코스|\bfm\b|(?<!medio )(?<!media )(?<!medio-)(?<!media-)\bmarat[oó]n\b|"
+         r"(?<!meia )(?<!meia-)\bmaratona\b|\b42\s?k\b", "Marathon"),
         (r"ultra|超馬|超級馬拉松|ウルトラ|울트라", "Ultra"),
         (r"\b10\s?k\b", "10K"),
         (r"\b5\s?k\b", "5K"),
@@ -195,6 +197,15 @@ CURRENCY_HINTS = [
     (r"₩|원|KRW", "KRW"),
     (r"฿|THB|baht", "THB"),
     (r"C\$|CAD", "CAD"),
+    (r"A\$|AUD", "AUD"),
+    (r"NZ\$|NZD", "NZD"),
+    (r"MX\$|MXN|pesos mexicanos", "MXN"),
+    (r"R\$|BRL|reais", "BRL"),
+    (r"CLP|pesos chilenos", "CLP"),
+    (r"ARS|pesos argentinos", "ARS"),
+    (r"COP|pesos colombianos", "COP"),
+    (r"S/\.?|PEN|soles", "PEN"),
+    (r"US\$|USD|dólares", "USD"),
 ]
 
 
@@ -207,7 +218,7 @@ def parse_fees(text: str, default_currency: str | None = None) -> tuple[str | No
             break
     cur = cur or default_currency
     amounts = []
-    for m in re.finditer(r"(?:NT\$|NTD|HK\$|S\$|C\$|RM|¥|₩|฿|\$)\s?([\d,]+(?:\.\d\d)?)|([\d,]{3,}(?:\.\d\d)?)\s?(?:日圓|日元|圓|元|円|원|NTD)", text):
+    for m in re.finditer(r"(?:NT\$|NTD|HK\$|S\$|C\$|A\$|NZ\$|MX\$|R\$|US\$|S/\.?|RM|¥|₩|฿|\$)\s?([\d,]+(?:\.\d\d)?)|([\d,]{3,}(?:\.\d\d)?)\s?(?:日圓|日元|圓|元|円|원|NTD)", text):
         v = float((m.group(1) or m.group(2)).replace(",", ""))
         if v > 0:
             amounts.append(v)
@@ -217,13 +228,16 @@ def parse_fees(text: str, default_currency: str | None = None) -> tuple[str | No
 def plausible(cur: str, v: float) -> bool:
     lo, hi = {"TWD": (200, 10000), "HKD": (50, 3000), "MYR": (20, 1000), "SGD": (10, 500),
               "JPY": (1000, 60000), "KRW": (10000, 400000), "THB": (200, 10000), "CAD": (10, 500),
-              "CNY": (30, 3000), "MOP": (50, 3000)}.get(cur, (1, 10**7))
+              "CNY": (30, 3000), "MOP": (50, 3000),
+              "AUD": (10, 500), "NZD": (10, 500), "MXN": (100, 8000), "BRL": (30, 2000), "CLP": (5000, 300000),
+              "ARS": (5000, 800000), "COP": (20000, 1500000), "PEN": (20, 1500), "USD": (10, 500)}.get(cur, (1, 10**7))
     return lo <= v <= hi
 
 
 def fmt_money(cur: str, lo: float, hi: float | None = None) -> str:
     sym = {"TWD": "NT$", "HKD": "HK$", "MYR": "RM", "SGD": "S$", "JPY": "¥", "KRW": "₩", "THB": "฿", "CAD": "C$",
-           "CNY": "CN¥", "MOP": "MOP$"}.get(cur, cur + " ")
+           "CNY": "CN¥", "MOP": "MOP$", "AUD": "A$", "NZD": "NZ$",
+           "MXN": "MX$", "BRL": "R$", "CLP": "CLP$", "ARS": "ARS$", "COP": "COP$", "PEN": "S/", "USD": "US$"}.get(cur, cur + " ")
     f = lambda v: f"{v:,.0f}" if v == int(v) else f"{v:,.2f}"
     return f"{sym}{f(lo)}" + (f"–{f(hi)}" if hi and hi != lo else "")
 
