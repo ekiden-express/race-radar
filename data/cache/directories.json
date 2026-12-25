@@ -8266,5 +8266,35 @@
 ],
 "url": "https://worldsmarathons.com/marathon/mandalay-international-marathon"
 }
+},
+"https://worldsmarathons.com/marathon/taipei-freeway-marathon": {
+"fetched": "2026-12-25",
+"v": 1,
+"data": {
+"name": "Nan Shan Taipei Freeway Marathon",
+"race_date": "2027-03-07",
+"country": "Taiwan",
+"region": "East Asia",
+"city": "New Taipei",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/taipei-freeway-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/taishin-women-run-taipei": {
+"fetched": "2026-12-25",
+"v": 1,
+"data": {
+"name": "Taishin Women Run Taipei",
+"race_date": "2027-04-11",
+"country": "Taiwan",
+"region": "East Asia",
+"city": "Liuzhangli",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/taishin-women-run-taipei"
+}
 }
 }
