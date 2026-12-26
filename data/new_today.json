@@ -1,11 +1,11 @@
 [
  {
-  "name": "101st Sports Mate Run Shin-Yokohama Tsurumi River Marathon",
-  "name_local": "第101回スポーツメイトラン新横浜鶴見川マラソン",
+  "name": "第50回スポーツメイトラン府中多摩川風の道マラソン～年末特別ver～",
+  "name_local": null,
   "region": "East Asia",
   "country": "Japan",
-  "city": "横浜市港北…, Kanagawa",
-  "race_date": "2026-12-27",
+  "city": "府中市, Tokyo",
+  "race_date": "2026-12-29",
   "date_tbd": false,
   "distances": [],
   "distances_raw": null,
@@ -15,103 +15,62 @@
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": "2026-09-09",
-  "reg_close_date": "2026-12-26",
+  "reg_close_date": "2026-12-28",
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153965&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153966&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153965&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=153966&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "cd1a4cf98cb6",
+  "id": "e2ca53df53fe",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-25",
-  "last_seen_date": "2026-12-25"
+  "first_seen_date": "2026-12-26",
+  "last_seen_date": "2026-12-26"
  },
  {
-  "name": "27th Hitachi Sakura Road Race",
-  "name_local": "第27回日立さくらロードレース",
+  "name": "ノーザンホースパークマラソン2027",
+  "name_local": null,
   "region": "East Asia",
   "country": "Japan",
-  "city": "日立市, Ibaraki",
-  "race_date": "2027-04-04",
-  "date_tbd": false,
-  "distances": [
-   "5K",
-   "10K",
-   "Half Marathon",
-   "Other"
-  ],
-  "distances_raw": "ハーフ, 10km, 5km, 2.2km, 1.8km, 1.8km, 親子・ファミリー（1.8km）, のんびりお花見（1.8km）",
-  "surface": "Road",
-  "cost_original": null,
-  "cost_currency": "JPY",
-  "cost_cad": null,
-  "cost_cad_max": null,
-  "reg_open_date": "2026-12-23",
-  "reg_close_date": "2027-01-31",
-  "reg_state_raw": null,
-  "reg_closed": false,
-  "entry_type": null,
-  "sold_out": false,
-  "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404013&div=1",
-  "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404013&div=1"
-  ],
-  "sources": [
-   "RUNNET"
-  ],
-  "note": null,
-  "id": "f1db5507b52d",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-25",
-  "last_seen_date": "2026-12-25"
- },
- {
-  "name": "29th Honjo Kodama Senbonzakura Marathon",
-  "name_local": "第29回 本庄こだま千本桜マラソン",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "本庄市, Saitama",
-  "race_date": "2027-04-04",
+  "city": "苫小牧市・…, Hokkaido",
+  "race_date": "2027-05-16",
   "date_tbd": false,
   "distances": [
    "Half Marathon"
   ],
-  "distances_raw": "ハーフこだま千本桜コース①, 1.5km大久保山沿道コース②, 1.5km大久保山沿道コース③",
+  "distances_raw": "ハーフ＆7kmトレイル, ハーフマラソン, 7kmトレイル, 2.5kmペアラン※非計測",
   "surface": "Road",
   "cost_original": null,
   "cost_currency": "JPY",
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-12-05",
-  "reg_close_date": "2027-02-07",
+  "reg_open_date": "2026-12-25",
+  "reg_close_date": "2027-03-14",
   "reg_state_raw": null,
   "reg_closed": false,
-  "entry_type": null,
+  "entry_type": "Lottery",
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=403535&div=1",
+  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402417&div=1",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=403535&div=1"
+   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402417&div=1"
   ],
   "sources": [
    "RUNNET"
   ],
   "note": null,
-  "id": "1b92aaf0b330",
-  "popularity_flag": false,
-  "popularity_reason": null,
-  "first_seen_date": "2026-12-25",
-  "last_seen_date": "2026-12-25"
+  "id": "6e3a86bd7c36",
+  "popularity_flag": true,
+  "popularity_reason": "Lottery Entry",
+  "first_seen_date": "2026-12-26",
+  "last_seen_date": "2026-12-26"
  }
 ]
