@@ -1,4 +1,1203 @@
 {
+"Argentina|21kbuenosairesnaranja": {
+"aims_certified": false,
+"country": "Argentina",
+"dates": [
+"2023-08-27"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "21k Buenos Aires Naranja",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/21k-buenos-aires-naranja",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Argentina|42kbuenosaires": {
+"aims_certified": false,
+"country": "Argentina",
+"dates": [
+"2023-09-24"
+],
+"distances": [
+"Marathon"
+],
+"name": "42K Buenos Aires",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-internacional-de-la-ciudad-de-buenos-aires",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Argentina|barilocherunningultratrailbrut": {
+"aims_certified": false,
+"city": "San Carlos de Bariloche",
+"country": "Argentina",
+"dates": [
+"2025-11-30"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Bariloche Running Ultra Trail - BRUT",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/bariloche-running-ultra-trail-brut-7",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Argentina|buenosaireshalfmarathon": {
+"aims_certified": false,
+"city": "Buenos Aires",
+"country": "Argentina",
+"dates": [
+"2027-08-22"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Buenos Aires Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/buenos-aires-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Argentina|buenosairesinternationalmarathon": {
+"aims_certified": true,
+"country": "Argentina",
+"dates": [
+"2027-09-19"
+],
+"distances": [
+"Marathon"
+],
+"name": "Buenos Aires International Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/872.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Argentina|córdobamarathon": {
+"aims_certified": false,
+"city": "Córdoba",
+"country": "Argentina",
+"dates": [
+"2027-07-04"
+],
+"distances": [
+"Marathon"
+],
+"name": "Córdoba Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/cordoba-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Argentina|maratoninternacionaldesanjuan": {
+"aims_certified": false,
+"city": "San Juan",
+"country": "Argentina",
+"dates": [
+"2025-07-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "Maraton Internacional de San Juan",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-internacional-de-san-juan",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Argentina|maratóninternacionaldemendoza": {
+"aims_certified": true,
+"country": "Argentina",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Mendoza International Marathon",
+"name_local": "Maratón Internacional de Mendoza",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/10199.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Argentina|mediomaratóndemardelplata": {
+"aims_certified": false,
+"city": "Mar del Plata",
+"country": "Argentina",
+"dates": [
+"2026-11-08"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Medio Maratón de Mar del Plata",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-internacional-de-mar-del-plata",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Argentina|mendozamarathon": {
+"aims_certified": false,
+"city": "Mendoza",
+"country": "Argentina",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Mendoza Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/mendoza-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Argentina|ushuaiatrailrace": {
+"aims_certified": false,
+"city": "Ushuaia",
+"country": "Argentina",
+"dates": [
+"2025-12-06"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Ushuaia Trail Race",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/ushuaia-trail-race",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|7cairnsmarathonfestival": {
+"aims_certified": true,
+"city": "Cairns",
+"country": "Australia",
+"dates": [
+"2027-07-11"
+],
+"distances": [
+"5K",
+"Marathon",
+"Other"
+],
+"name": "7Cairns Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/cairns-marathon",
+"sources": [
+"World's Marathons",
+"Marathon Index",
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|adelaidemarathon": {
+"aims_certified": true,
+"city": "Adelaide",
+"country": "Australia",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Adelaide Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/adelaide-marathon/",
+"sources": [
+"Marathon Index",
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|airliebeachmarathonfestival": {
+"aims_certified": true,
+"country": "Australia",
+"dates": [
+"2027-07-18"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Airlie Beach Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://www.aims-worldrunning.org/races/10319.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|asicsgoldcoastmarathon": {
+"aims_certified": false,
+"city": "Southport",
+"country": "Australia",
+"dates": [
+"2027-07-04"
+],
+"distances": [
+"Marathon"
+],
+"name": "ASICS Gold Coast Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/gold-coast-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|asicsrunmelbourne": {
+"aims_certified": false,
+"city": "Melbourne Park Oval",
+"country": "Australia",
+"dates": [
+"2027-07-18"
+],
+"name": "Asics Run Melbourne",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/run-melbourne-brooks-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|australianrunningfestival50kmultramarathon": {
+"aims_certified": false,
+"city": "Canberra",
+"country": "Australia",
+"dates": [
+"2019-04-14"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Australian Running Festival  50km Ultra Marathon",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/canberra-50km-ultra-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|australianrunningfestivalcanberramarathon": {
+"aims_certified": false,
+"city": "Canberra",
+"country": "Australia",
+"dates": [
+"2019-04-14"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Ultra"
+],
+"name": "Australian Running Festival Canberra Marathon",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/canberra-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|ballaratmarathon": {
+"aims_certified": false,
+"city": "Ballarat",
+"country": "Australia",
+"dates": [
+"2027-04-18"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Ballarat Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/ballarat-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|brisbanemarathonfestival": {
+"aims_certified": true,
+"city": "Brisbane",
+"country": "Australia",
+"dates": [
+"2027-06-06"
+],
+"distances": [
+"Marathon"
+],
+"name": "Brisbane Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/brisbane-marathon-festival",
+"sources": [
+"World's Marathons",
+"Marathon Index",
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|canberramarathon": {
+"aims_certified": false,
+"city": "Canberra",
+"country": "Australia",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"Marathon"
+],
+"name": "Canberra Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/canberra-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Australia|canberratimesmarathonfestival": {
+"aims_certified": true,
+"country": "Australia",
+"dates": [
+"2027-04-10"
+],
+"distances": [
+"Half Marathon",
+"Marathon",
+"Ultra"
+],
+"name": "Canberra Times Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://www.aims-worldrunning.org/races/10053.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|canberraultramarathon": {
+"aims_certified": false,
+"city": "Canberra",
+"country": "Australia",
+"dates": [
+"2019-04-13"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Canberra Ultra Marathon",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/canberra-ultra-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|chevroncitytosurf": {
+"aims_certified": false,
+"city": "Perth",
+"country": "Australia",
+"dates": [
+"2027-08-29"
+],
+"name": "Chevron City to Surf",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/chevron-city-to-surf-perth-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|darwinhalfmarathon": {
+"aims_certified": false,
+"city": "Darwin",
+"country": "Australia",
+"dates": [
+"2027-07-18"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Darwin Half Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/darwin-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Australia|goldcoast100supermarathon": {
+"aims_certified": false,
+"city": "Burleigh Heads",
+"country": "Australia",
+"dates": [
+"2020-06-07"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Gold Coast 100 Supermarathon",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/gold-coast-100-supermarathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|goldcoasthalfmarathon": {
+"aims_certified": true,
+"city": "Gold Coast",
+"country": "Australia",
+"dates": [
+"2027-07-03"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Gold Coast Half Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/gold-coast-half-marathon/",
+"sources": [
+"Marathon Index",
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|greatoceanroadmarathon": {
+"aims_certified": false,
+"city": "Lorne",
+"country": "Australia",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Great Ocean Road Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/great-ocean-road-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Australia|hamiltonislandhillyhalfmarathon": {
+"aims_certified": false,
+"city": "Hamilton Island",
+"country": "Australia",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Hamilton Island Hilly Half Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/hamilton-island-hilly-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|hobartmarathonfestival": {
+"aims_certified": true,
+"city": "Hobart",
+"country": "Australia",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"Marathon"
+],
+"name": "Hobart Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/hobart-marathon",
+"sources": [
+"World's Marathons",
+"Marathon Index",
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|hobartrunthebridge": {
+"aims_certified": false,
+"city": "Bellerive",
+"country": "Australia",
+"dates": [
+"2027-02-28"
+],
+"name": "Hobart Run The Bridge",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/hobart-run-the-bridge",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|hokarunawaysydneyhalfmarathon": {
+"aims_certified": false,
+"city": "Sydney",
+"country": "Australia",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "HOKA Runaway Sydney Half Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|huntervalleymarathon": {
+"aims_certified": false,
+"city": "Cessnock",
+"country": "Australia",
+"dates": [
+"2027-07-18"
+],
+"distances": [
+"10K",
+"Marathon"
+],
+"name": "Hunter Valley Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/hunter-valley-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Australia|mcdonaldstownsvillerunningfestival": {
+"aims_certified": false,
+"city": "North Ward",
+"country": "Australia",
+"dates": [
+"2027-08-01"
+],
+"name": "McDonald’s Townsville Running Festival",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/townsville-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|mcgrathlauncestonrunningfestival": {
+"aims_certified": false,
+"city": "Launceston",
+"country": "Australia",
+"dates": [
+"2027-05-30"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "McGrath Launceston Running Festival",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/launceston-running-festival",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|melbournehalfmarathon": {
+"aims_certified": false,
+"city": "Melbourne",
+"country": "Australia",
+"dates": [
+"2027-07-18"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Melbourne Half Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/melbourne-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Australia|nikemelbournemarathon": {
+"aims_certified": false,
+"city": "Melbourne",
+"country": "Australia",
+"dates": [
+"2027-10-17"
+],
+"distances": [
+"Marathon"
+],
+"name": "Nike Melbourne Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/melbourne-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|nikemelbournemarathonfestival": {
+"aims_certified": true,
+"country": "Australia",
+"dates": [
+"2027-10-16"
+],
+"distances": [
+"Marathon"
+],
+"name": "Nike Melbourne Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://www.aims-worldrunning.org/races/870.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|rottnestrunningfestival": {
+"aims_certified": true,
+"country": "Australia",
+"dates": [
+"2027-06-13"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Rottnest Running Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://www.aims-worldrunning.org/races/10172.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|srichinmoycanberratrailultra": {
+"aims_certified": false,
+"city": "Canberra",
+"country": "Australia",
+"dates": [
+"2019-05-27"
+],
+"distances": [
+"Ultra"
+],
+"name": "Sri Chinmoy Canberra Trail Ultra",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/sri-chinmoy-canberra-trail-ultra",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Australia|sunshinecoastmarathonfestival": {
+"aims_certified": true,
+"city": "Sunshine Coast",
+"country": "Australia",
+"dates": [
+"2027-08-01"
+],
+"distances": [
+"Marathon"
+],
+"name": "Sunshine Coast Marathon Festival",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/sunshine-coast-marathon",
+"sources": [
+"World's Marathons",
+"AIMS"
+],
+"surface": "Road"
+},
+"Australia|tcssydneymarathon": {
+"aims_certified": false,
+"city": "Milsons Point",
+"country": "Australia",
+"dates": [
+"2027-08-29"
+],
+"distances": [
+"Marathon"
+],
+"name": "TCS Sydney Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/sydney-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Belize|belizebackyardultra": {
+"aims_certified": false,
+"city": "Belmopan",
+"country": "Belize",
+"dates": [
+"2027-05-15"
+],
+"distances": [
+"Ultra",
+"Other"
+],
+"name": "Belize Backyard Ultra",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/belize-backyard-ultra",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Belize|escapefromthejungle": {
+"aims_certified": false,
+"city": "Placencia",
+"country": "Belize",
+"dates": [
+"2021-02-22"
+],
+"distances": [
+"Marathon"
+],
+"name": "Escape From The Jungle",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/belize-jungle-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Bolivia|lapazmarathon": {
+"aims_certified": false,
+"city": "La Paz",
+"country": "Bolivia",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "La Paz Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/la-paz-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Bolivia|maratóndelapazbolivia": {
+"aims_certified": false,
+"city": "La Paz",
+"country": "Bolivia",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"Marathon",
+"Other"
+],
+"name": "La Paz Marathon – Bolivia",
+"name_local": "Maratón de La Paz - Bolivia",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-de-la-paz",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Bolivia|ultraboliviarace": {
+"aims_certified": false,
+"city": "Salinas",
+"country": "Bolivia",
+"dates": [
+"2028-09-18"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Ultra BOLIVIA Race",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/ultra-bolivia-race",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|belohorizontemarathon": {
+"aims_certified": false,
+"city": "Belo Horizonte",
+"country": "Brazil",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Belo Horizonte Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/belo-horizonte-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Brazil|brazil135ultramarathon": {
+"aims_certified": false,
+"city": "São João da Boa Vista",
+"country": "Brazil",
+"dates": [
+"2027-01-07"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Brazil 135 Ultramarathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/brazil-135",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|curitibamarathon": {
+"aims_certified": false,
+"city": "Curitiba",
+"country": "Brazil",
+"dates": [
+"2026-11-15"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Curitiba Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maratona-de-curitiba",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|florianópolismarathon": {
+"aims_certified": false,
+"city": "Florianópolis",
+"country": "Brazil",
+"dates": [
+"2027-08-29"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Florianópolis Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/florianopolis-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Brazil|internationalmarathonofthecityofflorianopolis": {
+"aims_certified": false,
+"city": "Florianópolis",
+"country": "Brazil",
+"dates": [
+"2022-10-23"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "International Marathon of the City of Florianopolis",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/42k-de-florianopolis",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|maratonadacidadedoriodejaneiro": {
+"aims_certified": true,
+"country": "Brazil",
+"dates": [
+"2027-05-27"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Rio de Janeiro Marathon",
+"name_local": "Maratona da Cidade do Rio de Janeiro",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/768.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Brazil|maratonamonumentaldebrasília": {
+"aims_certified": false,
+"city": "Brasília",
+"country": "Brazil",
+"dates": [
+"2027-11-27",
+"2027-11-28"
+],
+"distances": [
+"Marathon"
+],
+"name": "Brasília Monumental Marathon",
+"name_local": "Maratona Monumental de Brasília",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maratona-monumental-de-brasilia",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|meiamaratonainternacionaldeflorianópolis": {
+"aims_certified": false,
+"city": "Florianópolis",
+"country": "Brazil",
+"dates": [
+"2027-05-01"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Florianópolis International Half Marathon",
+"name_local": "Meia Maratona Internacional de Florianópolis",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/meia-maratona-internacional-de-florianopolis",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|portoalegremarathon": {
+"aims_certified": false,
+"city": "Porto Alegre",
+"country": "Brazil",
+"dates": [
+"2027-06-05"
+],
+"distances": [
+"Marathon"
+],
+"name": "Porto Alegre Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maratona-internacional-porto-alegre",
+"sources": [
+"World's Marathons",
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Brazil|riodejaneirohalfmarathon": {
+"aims_certified": false,
+"city": "Rio de Janeiro",
+"country": "Brazil",
+"dates": [
+"2027-08-15"
+],
+"distances": [
+"5K",
+"Half Marathon"
+],
+"name": "Rio de Janeiro Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|riodejaneiromarathon": {
+"aims_certified": false,
+"city": "Rio de Janeiro",
+"country": "Brazil",
+"dates": [
+"2027-05-27"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Rio de Janeiro Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|sãopaulointernationalmarathon": {
+"aims_certified": false,
+"city": "São Paulo",
+"country": "Brazil",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "São Paulo International Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/sao-paulo-international-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|triton3riodejaneiro": {
+"aims_certified": false,
+"city": "Rio de Janeiro",
+"country": "Brazil",
+"dates": [
+"2026-08-23"
+],
+"name": "TRITON 3 Rio de Janeiro",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/triton-3-rio-de-janeiro",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|wtrnovalima": {
+"aims_certified": false,
+"city": "Nova Lima",
+"country": "Brazil",
+"dates": [
+"2026-04-19"
+],
+"name": "WTR Nova Lima",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/wtr-nova-lima",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Brunei|bmwbruneiinternationalhalfmarathon": {
 "aims_certified": true,
 "country": "Brunei",
@@ -1263,6 +2462,160 @@
 "name": "Yukon River Trail Marathon",
 "region": "Canada",
 "registration_url": "https://worldsmarathons.com/marathon/yukon-river-trail-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Chile|easterislandmarathon": {
+"aims_certified": false,
+"city": "Hanga Roa",
+"country": "Chile",
+"dates": [
+"2027-06-27"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Easter Island Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/easter-island-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Chile|maratóndesantiago": {
+"aims_certified": true,
+"city": "Santiago",
+"country": "Chile",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Santiago Marathon",
+"name_local": "Maratón de Santiago",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-de-santiago",
+"sources": [
+"World's Marathons",
+"AIMS"
+],
+"surface": "Road"
+},
+"Chile|patagoniainternationalmarathon": {
+"aims_certified": false,
+"city": "Torres del Paine",
+"country": "Chile",
+"dates": [
+"2027-09-04"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Patagonia International Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/patagonia-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Chile|patagoniarunningfestival": {
+"aims_certified": false,
+"city": "Magallanes y la Antártica Chilena",
+"country": "Chile",
+"dates": [
+"2027-04-24"
+],
+"name": "Patagonia Running Festival",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/patagonia-running-festival",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Chile|patagoniatrailrunningexpedition": {
+"aims_certified": false,
+"country": "Chile",
+"dates": [
+"2027-04-02"
+],
+"name": "Patagonia Trail Running Expedition",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/lake-district-patagonia-running-retreat",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Chile|volcanomarathoneasterislandeditionchile": {
+"aims_certified": true,
+"city": "Valparaíso",
+"country": "Chile",
+"dates": [
+"2027-06-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "Volcano Marathon: Easter Island Edition - Chile",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/volcano-marathon-easter-island-edition-chile",
+"sources": [
+"World's Marathons",
+"AIMS"
+],
+"surface": "Road"
+},
+"Chile|xterrachiletrailrun": {
+"aims_certified": false,
+"city": "Cachagua",
+"country": "Chile",
+"dates": [
+"2024-04-13"
+],
+"distances": [
+"Half Marathon",
+"Other"
+],
+"name": "XTERRA Chile Trail Run",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/xterra-chile-trail-run",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Chile|xterrachiletriathlon": {
+"aims_certified": false,
+"city": "Cachagua",
+"country": "Chile",
+"dates": [
+"2024-04-14"
+],
+"distances": [
+"5K",
+"Other"
+],
+"name": "XTERRA Chile Triathlon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/xterra-chile-triathlon",
 "sources": [
 "World's Marathons"
 ],
@@ -3057,6 +4410,557 @@
 "registration_url": "https://zuicool.com/event/58617",
 "sources": [
 "最酷"
+],
+"surface": "Road"
+},
+"Colombia|bogotahalfmarathon": {
+"aims_certified": false,
+"city": "Bogotá",
+"country": "Colombia",
+"dates": [
+"2027-07-25"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Bogota Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/bogota-international-half-marathon",
+"sources": [
+"World's Marathons",
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Colombia|cartagenahalfmarathon": {
+"aims_certified": false,
+"city": "Cartagena",
+"country": "Colombia",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"10K",
+"Half Marathon"
+],
+"name": "Cartagena Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/cartagena-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Colombia|maratón7colores": {
+"aims_certified": true,
+"country": "Colombia",
+"dates": [
+"2027-11-28"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "7 Colors Marathon",
+"name_local": "Maratón 7 Colores",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/10483.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Colombia|maratóndecali": {
+"aims_certified": true,
+"city": "Cali",
+"country": "Colombia",
+"dates": [
+"2027-04-25"
+],
+"distances": [
+"Marathon"
+],
+"name": "Cali Marathon",
+"name_local": "Maratón de Cali",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-de-cali",
+"sources": [
+"World's Marathons",
+"AIMS"
+],
+"surface": "Road"
+},
+"Colombia|maratónmedellin": {
+"aims_certified": false,
+"city": "Medellín",
+"country": "Colombia",
+"dates": [
+"2025-09-07"
+],
+"distances": [
+"Marathon"
+],
+"name": "Maratón Medellin",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/medellin-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Colombia|maratónmedellín": {
+"aims_certified": true,
+"country": "Colombia",
+"dates": [
+"2027-09-05"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Medellín Marathon",
+"name_local": "Maratón Medellín",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/800.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Colombia|mediamaratóndebogotá": {
+"aims_certified": true,
+"country": "Colombia",
+"dates": [
+"2027-07-25"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Bogotá Half Marathon",
+"name_local": "media maratón de Bogotá",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/774.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Colombia|newbalancemediamaratóncali": {
+"aims_certified": false,
+"city": "Cali",
+"country": "Colombia",
+"dates": [
+"2026-06-28"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "New Balance Media Maratón Cali",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/media-maraton-cali",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Colombia|oceanmanguatapécolombia": {
+"aims_certified": false,
+"city": "Guatapé",
+"country": "Colombia",
+"dates": [
+"2025-04-27"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "Oceanman Guatapé - Colombia",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/oceanman-guatape-colombia",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Colombia|oceanmansanandréscolombia": {
+"aims_certified": false,
+"city": "San Andrés",
+"country": "Colombia",
+"dates": [
+"2026-08-23"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "Oceanman San Andrés - Colombia",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/oceanman-san-andres-colombia",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Colombia|xterrasouthamericanchampionship": {
+"aims_certified": false,
+"city": "Paipa",
+"country": "Colombia",
+"dates": [
+"2026-07-12"
+],
+"name": "XTERRA South American Championship",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/xterra-paipa-colombia",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Costa Rica|costaricarunningretreat": {
+"aims_certified": false,
+"country": "Costa Rica",
+"dates": [
+"2026-10-31"
+],
+"name": "Costa Rica Running Retreat",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/costa-rica-running-retreat-with-tina-muir",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Costa Rica|maratoncartago": {
+"aims_certified": true,
+"country": "Costa Rica",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"Marathon"
+],
+"name": "Carthage Marathon",
+"name_local": "Maraton Cartago",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/10225.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Costa Rica|sanjosécr10khalfmarathon": {
+"aims_certified": true,
+"country": "Costa Rica",
+"dates": [
+"2027-12-05"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "San José CR 10K, Half & Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/913.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Cuba|marabanacuba": {
+"aims_certified": false,
+"city": "La Habana",
+"country": "Cuba",
+"dates": [
+"2026-11-15"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Marabana Cuba",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/marabana-cuba",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Cuba|marabanamarathon": {
+"aims_certified": false,
+"city": "Havana",
+"country": "Cuba",
+"dates": [
+"2022-11-20"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Marabana Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/marabana-havana-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Dominican Republic|maratonmonumentalprimersantiagodeamerica": {
+"aims_certified": false,
+"city": "Santiago De Los Caballeros",
+"country": "Dominican Republic",
+"dates": [
+"2026-11-29"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Maraton Monumental Primer Santiago de America",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/marathon-santiago-dominican-republic",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Dominican Republic|maratóndesantodomingo": {
+"aims_certified": false,
+"city": "Santo Domingo",
+"country": "Dominican Republic",
+"dates": [
+"2026-10-18"
+],
+"distances": [
+"Marathon"
+],
+"name": "Maratón de Santo Domingo",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-de-santo-domingo",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Dominican Republic|puntacanamarathon": {
+"aims_certified": false,
+"city": "Punta Cana",
+"country": "Dominican Republic",
+"dates": [
+"2021-11-20"
+],
+"distances": [
+"Marathon"
+],
+"name": "Punta Cana Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/punta-cana-marathon-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Dominican Republic|santodomingocorre10k": {
+"aims_certified": false,
+"city": "Santo Domingo",
+"country": "Dominican Republic",
+"dates": [
+"2026-07-05"
+],
+"distances": [
+"10K"
+],
+"name": "Santo Domingo Corre 10K",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/santo-domingo-corre-10k",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Ecuador|carreraúltimanoticias15k": {
+"aims_certified": false,
+"city": "Quito",
+"country": "Ecuador",
+"dates": [
+"2020-06-07"
+],
+"distances": [
+"5K",
+"Other"
+],
+"name": "Carrera Última Noticias 15K",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/quito-ultimas-noticias-15k",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Ecuador|garminmediamaratónguayaquil": {
+"aims_certified": false,
+"city": "Guayaquil",
+"country": "Ecuador",
+"dates": [
+"2024-06-23"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Garmin Media Maratón Guayaquil",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/media-maraton-guayaquil",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Ecuador|guayaquilhalfmarathon": {
+"aims_certified": false,
+"city": "Guayaquil",
+"country": "Ecuador",
+"dates": [
+"2027-07-04"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Guayaquil Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/guayaquil-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Ecuador|guayaquilmarathon": {
+"aims_certified": false,
+"city": "Guayaquil",
+"country": "Ecuador",
+"dates": [
+"2026-10-04"
+],
+"distances": [
+"Marathon"
+],
+"name": "Guayaquil Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/guayaquil-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Ecuador|quito15k21krace": {
+"aims_certified": true,
+"country": "Ecuador",
+"dates": [
+"2027-06-13"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Quito 15K/21K Race",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/747.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Ecuador|quitohalfmarathon": {
+"aims_certified": false,
+"city": "Quito",
+"country": "Ecuador",
+"dates": [
+"2027-06-06"
+],
+"distances": [
+"Half Marathon",
+"Other"
+],
+"name": "Quito Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/quito-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Guatemala|21kciudaddeguatemala": {
+"aims_certified": false,
+"city": "Guatemala City",
+"country": "Guatemala",
+"dates": [
+"2019-09-01"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "21k Ciudad de Guatemala",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/21k-ciudad-de-guatemala",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Guatemala|guatemalaimpactmarathon": {
+"aims_certified": false,
+"city": "Antigua Guatemala",
+"country": "Guatemala",
+"dates": [
+"2027-03-06"
+],
+"distances": [
+"Marathon"
+],
+"name": "Guatemala Impact Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/guatemala-impact-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Guatemala|landofvolcanoesguatemalahikinggetaway": {
+"aims_certified": false,
+"city": "Antigua Guatemala",
+"country": "Guatemala",
+"dates": [
+"2024-10-28"
+],
+"name": "Land of Volcanoes, Guatemala Hiking Getaway",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/land-of-volcanoes-guatemala-hiking-getaway",
+"sources": [
+"World's Marathons"
 ],
 "surface": "Road"
 },
@@ -7542,7 +9446,8 @@
 "Half Marathon"
 ],
 "name": "Johor Bahru City Half Marathon 2027",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "Sold Out",
 "region": "Southeast Asia",
 "registration_url": "https://www.jomrun.com/event/Johor-Bahru-City-Half-Marathon-2027-Powered-by-JomRun",
 "sources": [
@@ -8675,6 +10580,383 @@
 ],
 "surface": "Road"
 },
+"Mexico|21kchihuahuacapital": {
+"aims_certified": false,
+"city": "Chihuahua",
+"country": "Mexico",
+"dates": [
+"2025-10-05"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "21K Chihuahua Capital",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/21k-chihuahua-capital",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|21kelectrolitguadalajara": {
+"aims_certified": false,
+"city": "Guadalajara",
+"country": "Mexico",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "21k Electrolit Guadalajara",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/medio-maraton-intl-guadalajara",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|21kguadalajaraelectrolitnutridoporgranvita": {
+"aims_certified": true,
+"country": "Mexico",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "21K Guadalajara Electrolit nutrido por Granvita",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/653.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|bmwtangamangainternationalmarathon": {
+"aims_certified": true,
+"country": "Mexico",
+"dates": [
+"2027-06-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "BMW Tangamanga International Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/761.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|cancunhalfmarathon": {
+"aims_certified": false,
+"city": "Cancún",
+"country": "Mexico",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Cancun Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/cancun-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|espnmediomaratóncidadedoméxico": {
+"aims_certified": false,
+"city": "Mexico City",
+"country": "Mexico",
+"dates": [
+"2020-05-03"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "ESPN Medio Maratón Cidade do México",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/medio-maraton-cidade-do-mexico",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|marathonméridabanorte": {
+"aims_certified": true,
+"country": "Mexico",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Marathon Mérida Banorte",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/10157.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|maratonaguascalientes": {
+"aims_certified": true,
+"city": "Aguascalientes",
+"country": "Mexico",
+"dates": [
+"2027-10-31"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Aguascalientes Marathon",
+"name_local": "Maraton Aguascalientes",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-aguascalientes",
+"sources": [
+"World's Marathons",
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|maratóndelaciudaddeméxicotelcel": {
+"aims_certified": true,
+"country": "Mexico",
+"dates": [
+"2027-08-29"
+],
+"distances": [
+"Marathon"
+],
+"name": "Mexico City Telcel Marathon",
+"name_local": "Maratón de la Ciudad de México Telcel",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/790.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|maratóninternacionalculiacán": {
+"aims_certified": false,
+"city": "Culiacán",
+"country": "Mexico",
+"dates": [
+"2020-01-19"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Maratón Internacional Culiacán",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-internacional-de-culiacan",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|maratóninternacionaldejuárez": {
+"aims_certified": true,
+"country": "Mexico",
+"dates": [
+"2027-10-24"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Juarez International Marathon",
+"name_local": "Maratón Internacional de Juárez",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/10185.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|maratóninternacionallala": {
+"aims_certified": true,
+"country": "Mexico",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"Marathon"
+],
+"name": "Maratón Internacional.",
+"name_local": "Maratón Internacional Lala",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/664.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Mexico|maratónpowerademonterrey": {
+"aims_certified": false,
+"city": "Monterrey",
+"country": "Mexico",
+"dates": [
+"2026-12-13"
+],
+"distances": [
+"Marathon"
+],
+"name": "Maratón Powerade Monterrey",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/powerade-monterrey-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|mexicocityhalfmarathon": {
+"aims_certified": false,
+"city": "Ciudad de México",
+"country": "Mexico",
+"dates": [
+"2022-07-31"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Mexico City Half Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/half-marathon-bbva-mexico-city",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|mexicocitysurroundingsrunninggetaway": {
+"aims_certified": false,
+"city": "Ciudad de México",
+"country": "Mexico",
+"dates": [
+"2025-09-01"
+],
+"name": "Mexico City & Surroundings Running Getaway",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/mexico-city-surroundings",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|oaxacadayofthedeadrunningretreat": {
+"aims_certified": false,
+"city": "Oaxaca de Juárez",
+"country": "Mexico",
+"dates": [
+"2026-11-02"
+],
+"name": "Oaxaca Day of the Dead Running Retreat",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/oaxaca-day-of-the-dead",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|rocknrollmerida12marathon": {
+"aims_certified": false,
+"city": "Merida",
+"country": "Mexico",
+"dates": [
+"2018-11-03"
+],
+"distances": [
+"Marathon"
+],
+"name": "Rock ‘n’ Roll Merida 1/2 Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/rock-n-roll-merida-1-2-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|rutamaratónbajasur": {
+"aims_certified": false,
+"city": "La Paz",
+"country": "Mexico",
+"dates": [
+"2019-10-27"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Ruta Maratón Baja Sur",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/sea-of-cortez-la-paz-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|telcelmexicocitymarathon": {
+"aims_certified": false,
+"city": "Ciudad de México",
+"country": "Mexico",
+"dates": [
+"2022-08-28"
+],
+"distances": [
+"Marathon"
+],
+"name": "TELCEL Mexico City Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/telcel-mexico-city-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Mexico|ultraxmexico": {
+"aims_certified": false,
+"city": "Chihuahua",
+"country": "Mexico",
+"dates": [
+"2022-11-05"
+],
+"distances": [
+"Ultra"
+],
+"name": "Ultra X Mexico",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/ultra-x-mexico",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Myanmar|baganmarathon": {
 "aims_certified": false,
 "city": "Old Bagan",
@@ -8763,6 +11045,421 @@
 "registration_url": "https://worldsmarathons.com/marathon/yoma-yangon-international-marathon",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|barfootthompsonaucklandmarathonpresentedbyasics": {
+"aims_certified": false,
+"city": "Auckland",
+"country": "New Zealand",
+"dates": [
+"2027-10-31"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Barfoot & Thompson Auckland Marathon presented by ASICS",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/auckland-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|christchurchmarathon": {
+"aims_certified": false,
+"city": "Christchurch",
+"country": "New Zealand",
+"dates": [
+"2027-04-18"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Christchurch Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/city-of-christchurch-marathon",
+"sources": [
+"World's Marathons",
+"Marathon Index"
+],
+"surface": "Road"
+},
+"New Zealand|dunedinmarathon": {
+"aims_certified": false,
+"city": "Dunedin",
+"country": "New Zealand",
+"dates": [
+"2027-09-12"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Dunedin Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/cadbury-dunedin-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|gazleyvolkswagenwellingtonmarathonhalfmarathon10k": {
+"aims_certified": false,
+"city": "Wellington",
+"country": "New Zealand",
+"dates": [
+"2027-07-04"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Gazley Volkswagen Wellington Marathon, Half Marathon, 10K",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|newzealandrunninggetaway": {
+"aims_certified": false,
+"country": "New Zealand",
+"dates": [
+"2025-11-14"
+],
+"name": "New Zealand Running Getaway",
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/new-zealand-running-retreat",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|nzsothebysinternationalrealtyqueenstownmarathon": {
+"aims_certified": false,
+"city": "Queenstown, New Zealand",
+"country": "New Zealand",
+"dates": [
+"2027-11-13"
+],
+"distances": [
+"Marathon"
+],
+"name": "NZ Sotheby's International Realty Queenstown Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/queenstown-international-marathon-37",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|regstagrotoruamarathon": {
+"aims_certified": false,
+"city": "Rotorua",
+"country": "New Zealand",
+"dates": [
+"2027-05-01"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Reg Stag Rotorua Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/rotorua-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"New Zealand|taupoultramarathon": {
+"aims_certified": false,
+"city": "whakaipo bay",
+"country": "New Zealand",
+"dates": [
+"2027-10-16"
+],
+"distances": [
+"Marathon",
+"Ultra",
+"Other"
+],
+"name": "Taupo Ultramarathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://worldsmarathons.com/marathon/taupo-ultramarathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Panama|adidaspanamacitymarathon": {
+"aims_certified": true,
+"country": "Panama",
+"dates": [
+"2027-08-01"
+],
+"distances": [
+"Marathon"
+],
+"name": "adidas Panama City Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/10504.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Panama|mediamarathonregionalpanama": {
+"aims_certified": false,
+"city": "Panamá",
+"country": "Panama",
+"dates": [
+"2023-06-18"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Media Marathon Regional Panama",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/panama-international-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Panama|panamacityinternationalmarathon": {
+"aims_certified": false,
+"city": "Panama City",
+"country": "Panama",
+"dates": [
+"2026-11-15"
+],
+"distances": [
+"Marathon"
+],
+"name": "Panama City International Marathon",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/panama-city-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Paraguay|asunciónmarathon": {
+"aims_certified": false,
+"city": "Asunción",
+"country": "Paraguay",
+"dates": [
+"2027-08-29"
+],
+"distances": [
+"Marathon"
+],
+"name": "Asunción Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/asuncion-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Paraguay|maratóninternacionaldeasunción": {
+"aims_certified": true,
+"country": "Paraguay",
+"dates": [
+"2027-08-29"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Asunción International Marathon",
+"name_local": "Maratón Internacional de Asunción",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/786.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Paraguay|mediamaratóninternacionalciudaddeasunción": {
+"aims_certified": false,
+"city": "Asunción",
+"country": "Paraguay",
+"dates": [
+"2027-05-09"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Asunción International Half Marathon",
+"name_local": "Media Maratón Internacional Ciudad de Asunción",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/asuncion-international-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Peru|100ultramachupicchu": {
+"aims_certified": false,
+"city": "Cusco",
+"country": "Peru",
+"dates": [
+"2027-06-27"
+],
+"distances": [
+"Ultra"
+],
+"name": "100 Ultra Machu Picchu",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/ultra-machu-picchu-qhapac-nan-the-inca-trail-race",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Peru|116kialimahalfmarathonbypuma": {
+"aims_certified": false,
+"city": "Lima",
+"country": "Peru",
+"dates": [
+"2025-08-24"
+],
+"distances": [
+"10K",
+"Half Marathon"
+],
+"name": "116 KIA Lima Half Marathon by Puma",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/lima-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Peru|adidasmarathonlima42k": {
+"aims_certified": false,
+"city": "Lima",
+"country": "Peru",
+"dates": [
+"2027-05-23"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Ultra"
+],
+"name": "adidas Marathon Lima 42K",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/marathon-lima42k",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Peru|incamarathonsalkantaymachupicchu": {
+"aims_certified": false,
+"city": "Vilcabamba District",
+"country": "Peru",
+"dates": [
+"2027-05-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "Inca Marathon Salkantay-Machu Picchu",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/inca-marathon-vilcabamba-machu-picchu",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Peru|incatrailhalfmarathon": {
+"aims_certified": false,
+"city": "Cusco",
+"country": "Peru",
+"dates": [
+"2027-11-08"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Inca Trail Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/inca-trail-half/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Peru|jimbeevolcanoultramarathonperu": {
+"aims_certified": false,
+"city": "Perú",
+"country": "Peru",
+"dates": [
+"2023-02-03"
+],
+"distances": [
+"Marathon",
+"Ultra"
+],
+"name": "Jimbee Volcano UltraMarathon Peru",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/jimbee-volcano-ultramarathon-peru",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Peru|lima42kmarathon": {
+"aims_certified": true,
+"country": "Peru",
+"dates": [
+"2027-05-23"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "﻿﻿Lima 42k Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/734.html",
+"sources": [
+"AIMS"
 ],
 "surface": "Road"
 },
@@ -15176,7 +17873,8 @@
 ],
 "name": "2027 Jianshi Smangus King's Road Ultramarathon",
 "name_local": "2027新竹縣尖石鄉鎮西堡王者之路~光明(火)超級馬拉松",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13059",
 "sources": [
@@ -17976,6 +20674,97 @@
 "registration_url": "https://worldsmarathons.com/marathon/x-waters-thailand",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"Uruguay|corrémontevideo": {
+"aims_certified": false,
+"city": "Montevideo",
+"country": "Uruguay",
+"dates": [
+"2024-04-14"
+],
+"name": "Corré Montevideo",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/corr-montevideo",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Uruguay|maratónmontevideo": {
+"aims_certified": false,
+"city": "Montevideo",
+"country": "Uruguay",
+"dates": [
+"2026-05-10"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Maratón Montevideo",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-montevideo",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Venezuela|caracasmarathon": {
+"aims_certified": false,
+"city": "Caracas",
+"country": "Venezuela",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Caracas Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/caracas-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Venezuela|gatoradeccsrock": {
+"aims_certified": true,
+"country": "Venezuela",
+"dates": [
+"2027-03-10"
+],
+"name": "Gatorade CCS Rock",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/1011.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"Venezuela|maratóncafcaracas": {
+"aims_certified": true,
+"country": "Venezuela",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"Marathon"
+],
+"name": "CAF Caracas Marathon",
+"name_local": "Maratón CAF Caracas",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "Latin America",
+"registration_url": "https://www.aims-worldrunning.org/races/655.html",
+"sources": [
+"AIMS"
 ],
 "surface": "Road"
 },

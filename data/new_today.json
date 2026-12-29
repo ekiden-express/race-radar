@@ -1,53 +1,283 @@
 [
  {
-  "name": "Ota Ward Tamagawa New Green Marathon = 13th Ota Ward Tamagawa Marathon =",
-  "name_local": "大田区多摩川新緑マラソン＝第13回大田区多摩川マラソン＝",
-  "region": "East Asia",
-  "country": "Japan",
-  "city": "大田区, Tokyo",
-  "race_date": "2027-04-18",
+  "name": "Brazil 135 Ultramarathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "São João da Boa Vista",
+  "race_date": "2027-01-07",
   "date_tbd": false,
   "distances": [
-   "5K",
-   "10K",
-   "Half Marathon",
    "Marathon",
-   "Other"
+   "Ultra"
   ],
-  "distances_raw": "フルきずな駅伝, フル, 30km, ハーフきずな駅伝, ハーフ, 10km, 5km, 3km, 1.5km",
+  "distances_raw": null,
   "surface": "Road",
   "cost_original": null,
-  "cost_currency": "JPY",
+  "cost_currency": null,
   "cost_cad": null,
   "cost_cad_max": null,
-  "reg_open_date": "2026-11-27",
-  "reg_close_date": "2027-03-31",
+  "reg_open_date": null,
+  "reg_close_date": null,
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404476&div=1",
+  "registration_url": "https://worldsmarathons.com/marathon/brazil-135",
   "source_urls": [
-   "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404476&div=1"
+   "https://worldsmarathons.com/marathon/brazil-135"
   ],
   "sources": [
-   "RUNNET"
+   "World's Marathons"
   ],
   "note": null,
-  "id": "035d50dc8386",
+  "id": "80e60b12e728",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-28",
-  "last_seen_date": "2026-12-28"
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
  },
  {
-  "name": "Run for Love 7.0 2027",
+  "name": "Marathon Mérida Banorte",
   "name_local": null,
-  "region": "Southeast Asia",
-  "country": "Malaysia",
-  "city": "Sarawak",
-  "race_date": "2027-04-18",
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": null,
+  "race_date": "2027-01-10",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10157.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10157.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "309ea70f2a1a",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "21K Guadalajara Electrolit nutrido por Granvita",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": null,
+  "race_date": "2027-02-21",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/653.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/653.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "4628c4eb7fe1",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "21k Electrolit Guadalajara",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": "Guadalajara",
+  "race_date": "2027-02-21",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/medio-maraton-intl-guadalajara",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/medio-maraton-intl-guadalajara"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "73b7f713cde5",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "CAF Caracas Marathon",
+  "name_local": "Maratón CAF Caracas",
+  "region": "Latin America",
+  "country": "Venezuela",
+  "city": null,
+  "race_date": "2027-02-21",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/655.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/655.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "f16bd5f3f18d",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Caracas Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Venezuela",
+  "city": "Caracas",
+  "race_date": "2027-02-21",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/caracas-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/caracas-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "e92221af27ad",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Cartagena Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Colombia",
+  "city": "Cartagena",
+  "race_date": "2027-02-21",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/cartagena-half-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/cartagena-half-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "b05e0d95e216",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Hobart Run The Bridge",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Bellerive",
+  "race_date": "2027-02-28",
   "date_tbd": false,
   "distances": [],
   "distances_raw": null,
@@ -57,24 +287,3325 @@
   "cost_cad": null,
   "cost_cad_max": null,
   "reg_open_date": null,
-  "reg_close_date": "2027-03-18",
+  "reg_close_date": null,
   "reg_state_raw": null,
   "reg_closed": false,
   "entry_type": null,
   "sold_out": false,
   "aims_certified": false,
-  "registration_url": "https://www.jomrun.com/event/Run-for-Love-7.0-2027",
+  "registration_url": "https://worldsmarathons.com/marathon/hobart-run-the-bridge",
   "source_urls": [
-   "https://www.jomrun.com/event/Run-for-Love-7.0-2027"
+   "https://worldsmarathons.com/marathon/hobart-run-the-bridge"
   ],
   "sources": [
-   "JomRun"
+   "World's Marathons"
   ],
-  "note": "JomRun shows fees only after you log in – check site.",
-  "id": "5863adf31d1d",
+  "note": null,
+  "id": "2aacfcff9b84",
   "popularity_flag": false,
   "popularity_reason": null,
-  "first_seen_date": "2026-12-28",
-  "last_seen_date": "2026-12-28"
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Guatemala Impact Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Guatemala",
+  "city": "Antigua Guatemala",
+  "race_date": "2027-03-06",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/guatemala-impact-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/guatemala-impact-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "78d52ff3c251",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Cancun Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": "Cancún",
+  "race_date": "2027-03-07",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/cancun-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/cancun-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "b375c402fdca",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Maratón Internacional.",
+  "name_local": "Maratón Internacional Lala",
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": null,
+  "race_date": "2027-03-07",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/664.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/664.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "d1baa4677ffb",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Gatorade CCS Rock",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Venezuela",
+  "city": null,
+  "race_date": "2027-03-10",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/1011.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/1011.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "fd9601bef34f",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "La Paz Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Bolivia",
+  "city": "La Paz",
+  "race_date": "2027-03-14",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/la-paz-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/la-paz-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "1357150e1ac5",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "La Paz Marathon – Bolivia",
+  "name_local": "Maratón de La Paz - Bolivia",
+  "region": "Latin America",
+  "country": "Bolivia",
+  "city": "La Paz",
+  "race_date": "2027-03-14",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/maraton-de-la-paz",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/maraton-de-la-paz"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "caf85038c8ae",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Patagonia Trail Running Expedition",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Chile",
+  "city": null,
+  "race_date": "2027-04-02",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/lake-district-patagonia-running-retreat",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/lake-district-patagonia-running-retreat"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "cf535eb61544",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Carthage Marathon",
+  "name_local": "Maraton Cartago",
+  "region": "Latin America",
+  "country": "Costa Rica",
+  "city": null,
+  "race_date": "2027-04-04",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10225.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10225.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "7eee93cb10ec",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Hobart Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Hobart",
+  "race_date": "2027-04-04",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/hobart-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/hobart-marathon",
+   "https://marathon-index.com/races/hobart-marathon/",
+   "https://www.aims-worldrunning.org/races/10488.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "Marathon Index",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "d35c730c6f4d",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "São Paulo International Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "São Paulo",
+  "race_date": "2027-04-04",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/sao-paulo-international-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/sao-paulo-international-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "536d72f20e16",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Canberra Times Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": null,
+  "race_date": "2027-04-10",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10053.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10053.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "a23705c96cd7",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Canberra Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Canberra",
+  "race_date": "2027-04-11",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/canberra-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/canberra-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "41f34fc1eca3",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Ballarat Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Ballarat",
+  "race_date": "2027-04-18",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/ballarat-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/ballarat-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "0aa7baddbeed",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Christchurch Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "Christchurch",
+  "race_date": "2027-04-18",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/city-of-christchurch-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/city-of-christchurch-marathon",
+   "https://marathon-index.com/races/christchurch-marathon/"
+  ],
+  "sources": [
+   "World's Marathons",
+   "Marathon Index"
+  ],
+  "note": null,
+  "id": "a4a9258cee24",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Patagonia Running Festival",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Chile",
+  "city": "Magallanes y la Antártica Chilena",
+  "race_date": "2027-04-24",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/patagonia-running-festival",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/patagonia-running-festival"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "18a8a9175e2a",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Cali Marathon",
+  "name_local": "Maratón de Cali",
+  "region": "Latin America",
+  "country": "Colombia",
+  "city": "Cali",
+  "race_date": "2027-04-25",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/maraton-de-cali",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/maraton-de-cali",
+   "https://www.aims-worldrunning.org/races/10431.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "ff8a24cac4c0",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Florianópolis International Half Marathon",
+  "name_local": "Meia Maratona Internacional de Florianópolis",
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Florianópolis",
+  "race_date": "2027-05-01",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/meia-maratona-internacional-de-florianopolis",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/meia-maratona-internacional-de-florianopolis"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "2b120722b022",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Reg Stag Rotorua Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "Rotorua",
+  "race_date": "2027-05-01",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/rotorua-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/rotorua-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "4aa730767aa2",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Adelaide Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Adelaide",
+  "race_date": "2027-05-02",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://marathon-index.com/races/adelaide-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/adelaide-marathon/",
+   "https://www.aims-worldrunning.org/races/1163.html"
+  ],
+  "sources": [
+   "Marathon Index",
+   "AIMS"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "1cd08440db3c",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "HOKA Runaway Sydney Half Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Sydney",
+  "race_date": "2027-05-02",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "ceb8f8ef2550",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Hamilton Island Hilly Half Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Hamilton Island",
+  "race_date": "2027-05-02",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/hamilton-island-hilly-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/hamilton-island-hilly-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "027da1c428d7",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Mendoza International Marathon",
+  "name_local": "Maratón Internacional de Mendoza",
+  "region": "Latin America",
+  "country": "Argentina",
+  "city": null,
+  "race_date": "2027-05-02",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10199.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10199.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "940fc010ff26",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Mendoza Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Argentina",
+  "city": "Mendoza",
+  "race_date": "2027-05-02",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/mendoza-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/mendoza-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "2d9c492f8a78",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Asunción International Half Marathon",
+  "name_local": "Media Maratón Internacional Ciudad de Asunción",
+  "region": "Latin America",
+  "country": "Paraguay",
+  "city": "Asunción",
+  "race_date": "2027-05-09",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/asuncion-international-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/asuncion-international-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "58dab59aa289",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Belize Backyard Ultra",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Belize",
+  "city": "Belmopan",
+  "race_date": "2027-05-15",
+  "date_tbd": false,
+  "distances": [
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/belize-backyard-ultra",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/belize-backyard-ultra"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "f8f0463b08d6",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Belo Horizonte Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Belo Horizonte",
+  "race_date": "2027-05-16",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/belo-horizonte-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/belo-horizonte-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "89db4f762671",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Great Ocean Road Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Lorne",
+  "race_date": "2027-05-16",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/great-ocean-road-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/great-ocean-road-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "b8002c399635",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Santiago Marathon",
+  "name_local": "Maratón de Santiago",
+  "region": "Latin America",
+  "country": "Chile",
+  "city": "Santiago",
+  "race_date": "2027-05-16",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/maraton-de-santiago",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/maraton-de-santiago",
+   "https://www.aims-worldrunning.org/races/690.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "5e380d787bfe",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "adidas Marathon Lima 42K",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Peru",
+  "city": "Lima",
+  "race_date": "2027-05-23",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Half Marathon",
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/marathon-lima42k",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/marathon-lima42k"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "ad9ff7968a16",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "﻿﻿Lima 42k Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Peru",
+  "city": null,
+  "race_date": "2027-05-23",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/734.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/734.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "2b9243ed4319",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Inca Marathon Salkantay-Machu Picchu",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Peru",
+  "city": "Vilcabamba District",
+  "race_date": "2027-05-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/inca-marathon-vilcabamba-machu-picchu",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/inca-marathon-vilcabamba-machu-picchu"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "fef7111db253",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Rio de Janeiro Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Rio de Janeiro",
+  "race_date": "2027-05-27",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "abeca6da3cc9",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Rio de Janeiro Marathon",
+  "name_local": "Maratona da Cidade do Rio de Janeiro",
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": null,
+  "race_date": "2027-05-27",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/768.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/768.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "0c96bdefb51e",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "McGrath Launceston Running Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Launceston",
+  "race_date": "2027-05-30",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/launceston-running-festival",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/launceston-running-festival"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "8d060b8adb35",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Porto Alegre Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Porto Alegre",
+  "race_date": "2027-06-05",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/maratona-internacional-porto-alegre",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/maratona-internacional-porto-alegre",
+   "https://marathon-index.com/races/porto-alegre-marathon/"
+  ],
+  "sources": [
+   "World's Marathons",
+   "Marathon Index"
+  ],
+  "note": null,
+  "id": "32513d56a846",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Brisbane Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Brisbane",
+  "race_date": "2027-06-06",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/brisbane-marathon-festival",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/brisbane-marathon-festival",
+   "https://marathon-index.com/races/brisbane-marathon/",
+   "https://www.aims-worldrunning.org/races/1162.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "Marathon Index",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "64268973d99f",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Quito Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Ecuador",
+  "city": "Quito",
+  "race_date": "2027-06-06",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Other"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/quito-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/quito-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "09ab5101117f",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Quito 15K/21K Race",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Ecuador",
+  "city": null,
+  "race_date": "2027-06-13",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/747.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/747.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "3888735a5b75",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Rottnest Running Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": null,
+  "race_date": "2027-06-13",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10172.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10172.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "047f5aab871a",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "100 Ultra Machu Picchu",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Peru",
+  "city": "Cusco",
+  "race_date": "2027-06-27",
+  "date_tbd": false,
+  "distances": [
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/ultra-machu-picchu-qhapac-nan-the-inca-trail-race",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/ultra-machu-picchu-qhapac-nan-the-inca-trail-race"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "56d63dff6ae8",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "BMW Tangamanga International Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": null,
+  "race_date": "2027-06-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/761.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/761.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "26c924308898",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Easter Island Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Chile",
+  "city": "Hanga Roa",
+  "race_date": "2027-06-27",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/easter-island-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/easter-island-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "c4ca5b1e6838",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Volcano Marathon: Easter Island Edition - Chile",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Chile",
+  "city": "Valparaíso",
+  "race_date": "2027-06-27",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/volcano-marathon-easter-island-edition-chile",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/volcano-marathon-easter-island-edition-chile",
+   "https://www.aims-worldrunning.org/races/10063.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "4edfba6e86e3",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Gold Coast Half Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Gold Coast",
+  "race_date": "2027-07-03",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://marathon-index.com/races/gold-coast-half-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/gold-coast-half-marathon/",
+   "https://marathon-index.com/races/gold-coast-marathon/",
+   "https://www.aims-worldrunning.org/races/765.html"
+  ],
+  "sources": [
+   "Marathon Index",
+   "AIMS"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "d75bbfe3106d",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "ASICS Gold Coast Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Southport",
+  "race_date": "2027-07-04",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/gold-coast-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/gold-coast-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "5e8af30e0fae",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Córdoba Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Argentina",
+  "city": "Córdoba",
+  "race_date": "2027-07-04",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/cordoba-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/cordoba-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "e68cb52accf3",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Gazley Volkswagen Wellington Marathon, Half Marathon, 10K",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "Wellington",
+  "race_date": "2027-07-04",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "5944b350c235",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Guayaquil Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Ecuador",
+  "city": "Guayaquil",
+  "race_date": "2027-07-04",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/guayaquil-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/guayaquil-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "4d5f05595143",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "7Cairns Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Cairns",
+  "race_date": "2027-07-11",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Marathon",
+   "Other"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/cairns-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/cairns-marathon",
+   "https://marathon-index.com/races/cairns-marathon/",
+   "https://www.aims-worldrunning.org/races/10420.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "Marathon Index",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "e5e35c54917c",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Airlie Beach Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": null,
+  "race_date": "2027-07-18",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10319.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10319.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "f98375b665e9",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Asics Run Melbourne",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Melbourne Park Oval",
+  "race_date": "2027-07-18",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/run-melbourne-brooks-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/run-melbourne-brooks-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "e1a89b8d71c5",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Darwin Half Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Darwin",
+  "race_date": "2027-07-18",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/darwin-half-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/darwin-half-marathon/",
+   "https://marathon-index.com/races/perth-half-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "e84e0badb184",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Hunter Valley Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Cessnock",
+  "race_date": "2027-07-18",
+  "date_tbd": false,
+  "distances": [
+   "10K",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/hunter-valley-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/hunter-valley-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "cac50308696c",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Melbourne Half Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Melbourne",
+  "race_date": "2027-07-18",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/melbourne-half-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/melbourne-half-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "27b2e18b0c5c",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Bogota Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Colombia",
+  "city": "Bogotá",
+  "race_date": "2027-07-25",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/bogota-international-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/bogota-international-half-marathon",
+   "https://marathon-index.com/races/bogota-half-marathon/"
+  ],
+  "sources": [
+   "World's Marathons",
+   "Marathon Index"
+  ],
+  "note": null,
+  "id": "d2041922dcc8",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Bogotá Half Marathon",
+  "name_local": "media maratón de Bogotá",
+  "region": "Latin America",
+  "country": "Colombia",
+  "city": null,
+  "race_date": "2027-07-25",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/774.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/774.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "5537584c4cdc",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "McDonald’s Townsville Running Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "North Ward",
+  "race_date": "2027-08-01",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/townsville-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/townsville-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "de237b436f2a",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Sunshine Coast Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Sunshine Coast",
+  "race_date": "2027-08-01",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/sunshine-coast-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/sunshine-coast-marathon",
+   "https://www.aims-worldrunning.org/races/10019.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "72b6a4a2a775",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "adidas Panama City Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Panama",
+  "city": null,
+  "race_date": "2027-08-01",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10504.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10504.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "b0b6384e4f42",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Rio de Janeiro Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Rio de Janeiro",
+  "race_date": "2027-08-15",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "cf3aed6c1613",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Buenos Aires Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Argentina",
+  "city": "Buenos Aires",
+  "race_date": "2027-08-22",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/buenos-aires-half-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/buenos-aires-half-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "89a5d8905380",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Asunción International Marathon",
+  "name_local": "Maratón Internacional de Asunción",
+  "region": "Latin America",
+  "country": "Paraguay",
+  "city": null,
+  "race_date": "2027-08-29",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/786.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/786.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "437da89763aa",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Asunción Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Paraguay",
+  "city": "Asunción",
+  "race_date": "2027-08-29",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/asuncion-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/asuncion-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "fe07157b9653",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Chevron City to Surf",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Perth",
+  "race_date": "2027-08-29",
+  "date_tbd": false,
+  "distances": [],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/chevron-city-to-surf-perth-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/chevron-city-to-surf-perth-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "63565185c309",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Florianópolis Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Florianópolis",
+  "race_date": "2027-08-29",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/florianopolis-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/florianopolis-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "bd372bd4276f",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Mexico City Telcel Marathon",
+  "name_local": "Maratón de la Ciudad de México Telcel",
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": null,
+  "race_date": "2027-08-29",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/790.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/790.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "76f6387bc7c8",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "TCS Sydney Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Milsons Point",
+  "race_date": "2027-08-29",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/sydney-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/sydney-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "bbd3e4bdcedc",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Patagonia International Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Chile",
+  "city": "Torres del Paine",
+  "race_date": "2027-09-04",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/patagonia-marathon/",
+  "source_urls": [
+   "https://marathon-index.com/races/patagonia-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "e9662e8f8555",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Medellín Marathon",
+  "name_local": "Maratón Medellín",
+  "region": "Latin America",
+  "country": "Colombia",
+  "city": null,
+  "race_date": "2027-09-05",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/800.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/800.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "ed5723fcf3b6",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Dunedin Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "Dunedin",
+  "race_date": "2027-09-12",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/cadbury-dunedin-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/cadbury-dunedin-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "e63dc669dd71",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Buenos Aires International Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Argentina",
+  "city": null,
+  "race_date": "2027-09-19",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/872.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/872.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "0cd23500fb1f",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Nike Melbourne Marathon Festival",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": null,
+  "race_date": "2027-10-16",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/870.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/870.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "bb9ba721d25a",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Taupo Ultramarathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "whakaipo bay",
+  "race_date": "2027-10-16",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Ultra",
+   "Other"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/taupo-ultramarathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/taupo-ultramarathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "7180dcdcc3bb",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Nike Melbourne Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "Australia",
+  "city": "Melbourne",
+  "race_date": "2027-10-17",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/melbourne-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/melbourne-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "6316859ecc3a",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Juarez International Marathon",
+  "name_local": "Maratón Internacional de Juárez",
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": null,
+  "race_date": "2027-10-24",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10185.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10185.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "2d65ee8218e0",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Aguascalientes Marathon",
+  "name_local": "Maraton Aguascalientes",
+  "region": "Latin America",
+  "country": "Mexico",
+  "city": "Aguascalientes",
+  "race_date": "2027-10-31",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "10K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://worldsmarathons.com/marathon/maraton-aguascalientes",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/maraton-aguascalientes",
+   "https://www.aims-worldrunning.org/races/10005.html"
+  ],
+  "sources": [
+   "World's Marathons",
+   "AIMS"
+  ],
+  "note": null,
+  "id": "058b1036f971",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Barfoot & Thompson Auckland Marathon presented by ASICS",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "race_date": "2027-10-31",
+  "date_tbd": false,
+  "distances": [
+   "5K",
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/auckland-marathon",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/auckland-marathon"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "71344fc77896",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Inca Trail Half Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Peru",
+  "city": "Cusco",
+  "race_date": "2027-11-08",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://marathon-index.com/races/inca-trail-half/",
+  "source_urls": [
+   "https://marathon-index.com/races/inca-trail-half/",
+   "https://marathon-index.com/races/inca-trail-marathon/"
+  ],
+  "sources": [
+   "Marathon Index"
+  ],
+  "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+  "date_unconfirmed": true,
+  "id": "d106b1e3f79a",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "NZ Sotheby's International Realty Queenstown Marathon",
+  "name_local": null,
+  "region": "Oceania",
+  "country": "New Zealand",
+  "city": "Queenstown, New Zealand",
+  "race_date": "2027-11-13",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/queenstown-international-marathon-37",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/queenstown-international-marathon-37"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "2263a5b12457",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Brasília Monumental Marathon",
+  "name_local": "Maratona Monumental de Brasília",
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": null,
+  "race_date": "2027-11-27",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10423.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10423.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "1320ea4e94ed",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "7 Colors Marathon",
+  "name_local": "Maratón 7 Colores",
+  "region": "Latin America",
+  "country": "Colombia",
+  "city": null,
+  "race_date": "2027-11-28",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/10483.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/10483.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "d147c06bb2c8",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Brasília Monumental Marathon",
+  "name_local": "Maratona Monumental de Brasília",
+  "region": "Latin America",
+  "country": "Brazil",
+  "city": "Brasília",
+  "race_date": "2027-11-28",
+  "date_tbd": false,
+  "distances": [
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/maratona-monumental-de-brasilia",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/maratona-monumental-de-brasilia"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "1d8397d17b34",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "San José CR 10K, Half & Marathon",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Costa Rica",
+  "city": null,
+  "race_date": "2027-12-05",
+  "date_tbd": false,
+  "distances": [
+   "Half Marathon",
+   "Marathon"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": true,
+  "registration_url": "https://www.aims-worldrunning.org/races/913.html",
+  "source_urls": [
+   "https://www.aims-worldrunning.org/races/913.html"
+  ],
+  "sources": [
+   "AIMS"
+  ],
+  "note": null,
+  "id": "05304e5760c5",
+  "popularity_flag": true,
+  "popularity_reason": "AIMS Certified",
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ },
+ {
+  "name": "Ultra BOLIVIA Race",
+  "name_local": null,
+  "region": "Latin America",
+  "country": "Bolivia",
+  "city": "Salinas",
+  "race_date": "2028-09-18",
+  "date_tbd": false,
+  "distances": [
+   "Marathon",
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/ultra-bolivia-race",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/ultra-bolivia-race"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "faf343ef0ad6",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
  }
 ]

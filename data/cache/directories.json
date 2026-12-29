@@ -1526,11 +1526,18 @@
 }
 },
 "https://worldsmarathons.com/marathon/hamilton-island-hilly-half-marathon": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Hamilton Island Hilly Half Marathon",
+"race_date": "2027-05-02",
+"country": "Australia",
+"region": "Oceania",
+"city": "Hamilton Island",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/hamilton-island-hilly-half-marathon"
 }
 },
 "https://worldsmarathons.com/marathon/hamilton-marathon": {
@@ -4991,11 +4998,21 @@
 "data": null
 },
 "https://marathon-index.com/races/adelaide-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Adelaide Marathon",
+"race_date": "2027-05-02",
+"country": "Australia",
+"region": "Oceania",
+"city": "Adelaide",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/adelaide-marathon/"
 }
 },
 "https://marathon-index.com/races/almaty-marathon/": {
@@ -5048,11 +5065,18 @@
 }
 },
 "https://marathon-index.com/races/asuncion-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "PY"
+"name": "Asunción Marathon",
+"race_date": "2027-08-29",
+"country": "Paraguay",
+"region": "Latin America",
+"city": "Asunción",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/asuncion-marathon/"
 }
 },
 "https://marathon-index.com/races/athens-marathon/": {
@@ -5201,11 +5225,20 @@
 }
 },
 "https://marathon-index.com/races/belo-horizonte-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "Belo Horizonte Marathon",
+"race_date": "2027-05-16",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Belo Horizonte",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/belo-horizonte-marathon/"
 }
 },
 "https://marathon-index.com/races/bergen-marathon/": {
@@ -5273,11 +5306,19 @@
 }
 },
 "https://marathon-index.com/races/bogota-half-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "CO"
+"name": "Bogotá Half Marathon",
+"race_date": "2027-07-25",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Bogotá",
+"distances": [
+"10K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/bogota-half-marathon/"
 }
 },
 "https://marathon-index.com/races/bonn-marathon/": {
@@ -5347,11 +5388,22 @@
 }
 },
 "https://marathon-index.com/races/brisbane-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Brisbane Marathon",
+"race_date": "2027-06-06",
+"country": "Australia",
+"region": "Oceania",
+"city": "Brisbane",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/brisbane-marathon/"
 }
 },
 "https://marathon-index.com/races/brooklyn-half-marathon/": {
@@ -5397,11 +5449,18 @@
 }
 },
 "https://marathon-index.com/races/buenos-aires-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AR"
+"name": "Buenos Aires Half Marathon",
+"race_date": "2027-08-22",
+"country": "Argentina",
+"region": "Latin America",
+"city": "Buenos Aires",
+"distances": [
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/buenos-aires-half-marathon/"
 }
 },
 "https://marathon-index.com/races/buenos-aires-marathon/": {
@@ -5423,11 +5482,22 @@
 "data": null
 },
 "https://marathon-index.com/races/cairns-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Cairns Marathon",
+"race_date": "2027-07-11",
+"country": "Australia",
+"region": "Oceania",
+"city": "Cairns",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/cairns-marathon/"
 }
 },
 "https://marathon-index.com/races/cairo-marathon/": {
@@ -5475,11 +5545,18 @@
 }
 },
 "https://marathon-index.com/races/canberra-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Canberra Marathon",
+"race_date": "2027-04-11",
+"country": "Australia",
+"region": "Oceania",
+"city": "Canberra",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/canberra-marathon/"
 }
 },
 "https://marathon-index.com/races/cancun-marathon/": {
@@ -5496,11 +5573,19 @@
 }
 },
 "https://marathon-index.com/races/caracas-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "VE"
+"name": "Caracas Marathon",
+"race_date": "2027-02-21",
+"country": "Venezuela",
+"region": "Latin America",
+"city": "Caracas",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/caracas-marathon/"
 }
 },
 "https://marathon-index.com/races/cardiff-half-marathon/": {
@@ -5512,11 +5597,19 @@
 }
 },
 "https://marathon-index.com/races/cartagena-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "CO"
+"name": "Cartagena Half Marathon",
+"race_date": "2027-02-21",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Cartagena",
+"distances": [
+"10K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/cartagena-half-marathon/"
 }
 },
 "https://marathon-index.com/races/casablanca-marathon/": {
@@ -5606,11 +5699,21 @@
 }
 },
 "https://marathon-index.com/races/christchurch-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "NZ"
+"name": "Christchurch Marathon",
+"race_date": "2027-04-18",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Christchurch",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/christchurch-marathon/"
 }
 },
 "https://marathon-index.com/races/cologne-marathon/": {
@@ -5664,11 +5767,18 @@
 }
 },
 "https://marathon-index.com/races/cordoba-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AR"
+"name": "Córdoba Marathon",
+"race_date": "2027-07-04",
+"country": "Argentina",
+"region": "Latin America",
+"city": "Córdoba",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/cordoba-marathon/"
 }
 },
 "https://marathon-index.com/races/cork-marathon/": {
@@ -5720,11 +5830,18 @@
 "data": null
 },
 "https://marathon-index.com/races/darwin-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Darwin Half Marathon",
+"race_date": "2027-07-18",
+"country": "Australia",
+"region": "Oceania",
+"city": "Darwin",
+"distances": [
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/darwin-half-marathon/"
 }
 },
 "https://marathon-index.com/races/dc-half-marathon/": {
@@ -5850,11 +5967,19 @@
 }
 },
 "https://marathon-index.com/races/easter-island-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "CL"
+"name": "Easter Island Marathon",
+"race_date": "2027-06-27",
+"country": "Chile",
+"region": "Latin America",
+"city": "Hanga Roa",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/easter-island-marathon/"
 }
 },
 "https://marathon-index.com/races/edinburgh-half-marathon/": {
@@ -5916,11 +6041,20 @@
 "data": null
 },
 "https://marathon-index.com/races/florianopolis-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "Florianópolis Marathon",
+"race_date": "2027-08-29",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Florianópolis",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/florianopolis-marathon/"
 }
 },
 "https://marathon-index.com/races/flying-pig-marathon/": {
@@ -5990,19 +6124,37 @@
 }
 },
 "https://marathon-index.com/races/gold-coast-half-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Gold Coast Half Marathon",
+"race_date": "2027-07-03",
+"country": "Australia",
+"region": "Oceania",
+"city": "Gold Coast",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/gold-coast-half-marathon/"
 }
 },
 "https://marathon-index.com/races/gold-coast-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Gold Coast Marathon",
+"race_date": "2027-07-04",
+"country": "Australia",
+"region": "Oceania",
+"city": "Gold Coast",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/gold-coast-marathon/"
 }
 },
 "https://marathon-index.com/races/goteborgsvarvet/": {
@@ -6056,11 +6208,19 @@
 }
 },
 "https://marathon-index.com/races/great-ocean-road-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Great Ocean Road Marathon",
+"race_date": "2027-05-16",
+"country": "Australia",
+"region": "Oceania",
+"city": "Lorne",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://marathon-index.com/races/great-ocean-road-marathon/"
 }
 },
 "https://marathon-index.com/races/great-scottish-run/": {
@@ -6225,11 +6385,22 @@
 }
 },
 "https://marathon-index.com/races/hobart-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Hobart Marathon",
+"race_date": "2027-04-04",
+"country": "Australia",
+"region": "Oceania",
+"city": "Hobart",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/hobart-marathon/"
 }
 },
 "https://marathon-index.com/races/hong-kong-half-marathon/": {
@@ -6276,11 +6447,19 @@
 }
 },
 "https://marathon-index.com/races/hunter-valley-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Hunter Valley Marathon",
+"race_date": "2027-07-18",
+"country": "Australia",
+"region": "Oceania",
+"city": "Cessnock",
+"distances": [
+"10K",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/hunter-valley-marathon/"
 }
 },
 "https://marathon-index.com/races/hyderabad-marathon/": {
@@ -6297,19 +6476,34 @@
 }
 },
 "https://marathon-index.com/races/inca-trail-half/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "PE"
+"name": "Inca Trail Half Marathon",
+"race_date": "2027-11-08",
+"country": "Peru",
+"region": "Latin America",
+"city": "Cusco",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/inca-trail-half/"
 }
 },
 "https://marathon-index.com/races/inca-trail-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "PE"
+"name": "Inca Trail Marathon",
+"race_date": "2027-11-08",
+"country": "Peru",
+"region": "Latin America",
+"city": "Cusco",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/inca-trail-marathon/"
 }
 },
 "https://marathon-index.com/races/indianapolis-marathon/": {
@@ -6474,11 +6668,21 @@
 }
 },
 "https://marathon-index.com/races/la-paz-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BO"
+"name": "La Paz Marathon",
+"race_date": "2027-03-14",
+"country": "Bolivia",
+"region": "Latin America",
+"city": "La Paz",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/la-paz-marathon/"
 }
 },
 "https://marathon-index.com/races/ladakh-marathon/": {
@@ -6774,11 +6978,18 @@
 "data": null
 },
 "https://marathon-index.com/races/melbourne-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Melbourne Half Marathon",
+"race_date": "2027-07-18",
+"country": "Australia",
+"region": "Oceania",
+"city": "Melbourne",
+"distances": [
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/melbourne-half-marathon/"
 }
 },
 "https://marathon-index.com/races/melbourne-marathon/": {
@@ -6787,11 +6998,21 @@
 "data": null
 },
 "https://marathon-index.com/races/mendoza-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AR"
+"name": "Mendoza Marathon",
+"race_date": "2027-05-02",
+"country": "Argentina",
+"region": "Latin America",
+"city": "Mendoza",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/mendoza-marathon/"
 }
 },
 "https://marathon-index.com/races/mesa-marathon/": {
@@ -7205,11 +7426,19 @@
 }
 },
 "https://marathon-index.com/races/patagonia-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "CL"
+"name": "Patagonia International Marathon",
+"race_date": "2027-09-04",
+"country": "Chile",
+"region": "Latin America",
+"city": "Torres del Paine",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://marathon-index.com/races/patagonia-marathon/"
 }
 },
 "https://marathon-index.com/races/pattaya-marathon/": {
@@ -7223,11 +7452,20 @@
 "data": null
 },
 "https://marathon-index.com/races/perth-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Perth Half Marathon",
+"race_date": "2027-08-01",
+"country": "Australia",
+"region": "Oceania",
+"city": "Perth",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/perth-half-marathon/"
 }
 },
 "https://marathon-index.com/races/perth-marathon/": {
@@ -7341,11 +7579,21 @@
 }
 },
 "https://marathon-index.com/races/porto-alegre-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "Porto Alegre Marathon",
+"race_date": "2027-06-06",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Porto Alegre",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/porto-alegre-marathon/"
 }
 },
 "https://marathon-index.com/races/porto-half-marathon/": {
@@ -7401,11 +7649,19 @@
 "data": null
 },
 "https://marathon-index.com/races/quito-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "EC"
+"name": "Quito Half Marathon",
+"race_date": "2027-06-06",
+"country": "Ecuador",
+"region": "Latin America",
+"city": "Quito",
+"distances": [
+"Half Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/quito-marathon/"
 }
 },
 "https://marathon-index.com/races/reading-half-marathon/": {
@@ -8295,6 +8551,1602 @@
 "city": "Liuzhangli",
 "distances": [],
 "url": "https://worldsmarathons.com/marathon/taishin-women-run-taipei"
+}
+},
+"https://worldsmarathons.com/marathon/21k-buenos-aires-naranja": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "21k Buenos Aires Naranja",
+"race_date": "2023-08-27",
+"country": "Argentina",
+"region": "Latin America",
+"city": "",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/21k-buenos-aires-naranja"
+}
+},
+"https://worldsmarathons.com/marathon/21k-chihuahua-capital": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "21K Chihuahua Capital",
+"race_date": "2025-10-05",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Chihuahua",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/21k-chihuahua-capital"
+}
+},
+"https://worldsmarathons.com/marathon/21k-ciudad-de-guatemala": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "21k Ciudad de Guatemala",
+"race_date": "2019-09-01",
+"country": "Guatemala",
+"region": "Latin America",
+"city": "Guatemala City",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/21k-ciudad-de-guatemala"
+}
+},
+"https://worldsmarathons.com/marathon/42k-de-florianopolis": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "International Marathon of the City of Florianopolis",
+"race_date": "2022-10-23",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Florianópolis",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/42k-de-florianopolis"
+}
+},
+"https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Gazley Volkswagen Wellington Marathon, Half Marathon, 10K",
+"race_date": "2027-07-04",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Wellington",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/asuncion-international-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Media Maratón Internacional Ciudad de Asunción",
+"race_date": "2027-05-09",
+"country": "Paraguay",
+"region": "Latin America",
+"city": "Asunción",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/asuncion-international-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/auckland-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Barfoot & Thompson Auckland Marathon presented by ASICS",
+"race_date": "2027-10-31",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Auckland",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/auckland-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/ballarat-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Ballarat Marathon",
+"race_date": "2027-04-18",
+"country": "Australia",
+"region": "Oceania",
+"city": "Ballarat",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/ballarat-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/bariloche-running-ultra-trail-brut-7": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Bariloche Running Ultra Trail - BRUT",
+"race_date": "2025-11-30",
+"country": "Argentina",
+"region": "Latin America",
+"city": "San Carlos de Bariloche",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/bariloche-running-ultra-trail-brut-7"
+}
+},
+"https://worldsmarathons.com/marathon/belize-backyard-ultra": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Belize Backyard Ultra",
+"race_date": "2027-05-15",
+"country": "Belize",
+"region": "Latin America",
+"city": "Belmopan",
+"distances": [
+"Ultra",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/belize-backyard-ultra"
+}
+},
+"https://worldsmarathons.com/marathon/belize-jungle-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Escape From The Jungle",
+"race_date": "2021-02-22",
+"country": "Belize",
+"region": "Latin America",
+"city": "Placencia",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/belize-jungle-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/bogota-international-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Bogota Half Marathon",
+"race_date": "2027-07-25",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Bogotá",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/bogota-international-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/brazil-135": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Brazil 135 Ultramarathon",
+"race_date": "2027-01-07",
+"country": "Brazil",
+"region": "Latin America",
+"city": "São João da Boa Vista",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/brazil-135"
+}
+},
+"https://worldsmarathons.com/marathon/brisbane-marathon-festival": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Brisbane Marathon Festival",
+"race_date": "2027-06-06",
+"country": "Australia",
+"region": "Oceania",
+"city": "Brisbane",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/brisbane-marathon-festival"
+}
+},
+"https://worldsmarathons.com/marathon/buenos-aires-portenos-run-and-virtual-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": ""
+}
+},
+"https://worldsmarathons.com/marathon/cadbury-dunedin-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Dunedin Marathon",
+"race_date": "2027-09-12",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Dunedin",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/cadbury-dunedin-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/cairns-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "7Cairns Marathon Festival",
+"race_date": "2027-07-11",
+"country": "Australia",
+"region": "Oceania",
+"city": "Cairns",
+"distances": [
+"5K",
+"Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/cairns-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/canberra-50km-ultra-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Australian Running Festival  50km Ultra Marathon",
+"race_date": "2019-04-14",
+"country": "Australia",
+"region": "Oceania",
+"city": "Canberra",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/canberra-50km-ultra-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/canberra-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Australian Running Festival Canberra Marathon",
+"race_date": "2019-04-14",
+"country": "Australia",
+"region": "Oceania",
+"city": "Canberra",
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/canberra-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/canberra-ultra-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Canberra Ultra Marathon",
+"race_date": "2019-04-13",
+"country": "Australia",
+"region": "Oceania",
+"city": "Canberra",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/canberra-ultra-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/cancun-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Cancun Half Marathon",
+"race_date": "2027-03-07",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Cancún",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/cancun-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/chevron-city-to-surf-perth-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Chevron City to Surf",
+"race_date": "2027-08-29",
+"country": "Australia",
+"region": "Oceania",
+"city": "Perth",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/chevron-city-to-surf-perth-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/city-of-christchurch-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Christchurch Marathon",
+"race_date": "2027-04-18",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Christchurch",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/city-of-christchurch-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/ciudad-de-mexico-virtualrun": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": ""
+}
+},
+"https://worldsmarathons.com/marathon/corr-montevideo": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Corré Montevideo",
+"race_date": "2024-04-14",
+"country": "Uruguay",
+"region": "Latin America",
+"city": "Montevideo",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/corr-montevideo"
+}
+},
+"https://worldsmarathons.com/marathon/costa-rica-running-retreat-with-tina-muir": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Costa Rica Running Retreat",
+"race_date": "2026-10-31",
+"country": "Costa Rica",
+"region": "Latin America",
+"city": null,
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/costa-rica-running-retreat-with-tina-muir"
+}
+},
+"https://worldsmarathons.com/marathon/gold-coast-100-supermarathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Gold Coast 100 Supermarathon",
+"race_date": "2020-06-07",
+"country": "Australia",
+"region": "Oceania",
+"city": "Burleigh Heads",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/gold-coast-100-supermarathon"
+}
+},
+"https://worldsmarathons.com/marathon/gold-coast-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "ASICS Gold Coast Marathon",
+"race_date": "2027-07-04",
+"country": "Australia",
+"region": "Oceania",
+"city": "Southport",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/gold-coast-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/guatemala-impact-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Guatemala Impact Marathon",
+"race_date": "2027-03-06",
+"country": "Guatemala",
+"region": "Latin America",
+"city": "Antigua Guatemala",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/guatemala-impact-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/guayaquil-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Guayaquil Half Marathon",
+"race_date": "2027-07-04",
+"country": "Ecuador",
+"region": "Latin America",
+"city": "Guayaquil",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/guayaquil-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/guayaquil-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Guayaquil Marathon",
+"race_date": "2026-10-04",
+"country": "Ecuador",
+"region": "Latin America",
+"city": "Guayaquil",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/guayaquil-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/half-marathon-bbva-mexico-city": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Mexico City Half Marathon",
+"race_date": "2022-07-31",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Ciudad de México",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/half-marathon-bbva-mexico-city"
+}
+},
+"https://worldsmarathons.com/marathon/hobart-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Hobart Marathon Festival",
+"race_date": "2027-04-04",
+"country": "Australia",
+"region": "Oceania",
+"city": "Hobart",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/hobart-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/hobart-run-the-bridge": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Hobart Run The Bridge",
+"race_date": "2027-02-28",
+"country": "Australia",
+"region": "Oceania",
+"city": "Bellerive",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/hobart-run-the-bridge"
+}
+},
+"https://worldsmarathons.com/marathon/inca-marathon-vilcabamba-machu-picchu": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Inca Marathon Salkantay-Machu Picchu",
+"race_date": "2027-05-27",
+"country": "Peru",
+"region": "Latin America",
+"city": "Vilcabamba District",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/inca-marathon-vilcabamba-machu-picchu"
+}
+},
+"https://worldsmarathons.com/marathon/jimbee-volcano-ultramarathon-peru": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Jimbee Volcano UltraMarathon Peru",
+"race_date": "2023-02-03",
+"country": "Peru",
+"region": "Latin America",
+"city": "Perú",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/jimbee-volcano-ultramarathon-peru"
+}
+},
+"https://worldsmarathons.com/marathon/lake-district-patagonia-running-retreat": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Patagonia Trail Running Expedition",
+"race_date": "2027-04-02",
+"country": "Chile",
+"region": "Latin America",
+"city": null,
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/lake-district-patagonia-running-retreat"
+}
+},
+"https://worldsmarathons.com/marathon/land-of-volcanoes-guatemala-hiking-getaway": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Land of Volcanoes, Guatemala Hiking Getaway",
+"race_date": "2024-10-28",
+"country": "Guatemala",
+"region": "Latin America",
+"city": "Antigua Guatemala",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/land-of-volcanoes-guatemala-hiking-getaway"
+}
+},
+"https://worldsmarathons.com/marathon/launceston-running-festival": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "McGrath Launceston Running Festival",
+"race_date": "2027-05-30",
+"country": "Australia",
+"region": "Oceania",
+"city": "Launceston",
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/launceston-running-festival"
+}
+},
+"https://worldsmarathons.com/marathon/lima-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "116 KIA Lima Half Marathon by Puma",
+"race_date": "2025-08-24",
+"country": "Peru",
+"region": "Latin America",
+"city": "Lima",
+"distances": [
+"10K",
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/lima-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/marabana-cuba": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Marabana Cuba",
+"race_date": "2026-11-15",
+"country": "Cuba",
+"region": "Latin America",
+"city": "La Habana",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/marabana-cuba"
+}
+},
+"https://worldsmarathons.com/marathon/marabana-havana-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Marabana Marathon",
+"race_date": "2022-11-20",
+"country": "Cuba",
+"region": "Latin America",
+"city": "Havana",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/marabana-havana-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/marathon-de-cordoba": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "ES"
+}
+},
+"https://worldsmarathons.com/marathon/marathon-lima42k": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "adidas Marathon Lima 42K",
+"race_date": "2027-05-23",
+"country": "Peru",
+"region": "Latin America",
+"city": "Lima",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/marathon-lima42k"
+}
+},
+"https://worldsmarathons.com/marathon/marathon-santiago-dominican-republic": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maraton Monumental Primer Santiago de America",
+"race_date": "2026-11-29",
+"country": "Dominican Republic",
+"region": "Latin America",
+"city": "Santiago De Los Caballeros",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/marathon-santiago-dominican-republic"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-aguascalientes": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maraton Aguascalientes",
+"race_date": "2027-10-31",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Aguascalientes",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-aguascalientes"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-de-cali": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón de Cali",
+"race_date": "2027-04-25",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Cali",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-de-cali"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-de-la-paz": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón de La Paz - Bolivia",
+"race_date": "2027-03-14",
+"country": "Bolivia",
+"region": "Latin America",
+"city": "La Paz",
+"distances": [
+"Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-de-la-paz"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-de-la-paz-virtual": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": ""
+}
+},
+"https://worldsmarathons.com/marathon/maraton-de-santiago": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón de Santiago",
+"race_date": "2027-05-16",
+"country": "Chile",
+"region": "Latin America",
+"city": "Santiago",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-de-santiago"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-de-santo-domingo": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón de Santo Domingo",
+"race_date": "2026-10-18",
+"country": "Dominican Republic",
+"region": "Latin America",
+"city": "Santo Domingo",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-de-santo-domingo"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-internacional-de-culiacan": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón Internacional Culiacán",
+"race_date": "2020-01-19",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Culiacán",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-internacional-de-culiacan"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-internacional-de-la-ciudad-de-buenos-aires": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "42K Buenos Aires",
+"race_date": "2023-09-24",
+"country": "Argentina",
+"region": "Latin America",
+"city": "",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-internacional-de-la-ciudad-de-buenos-aires"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-internacional-de-mar-del-plata": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Medio Maratón de Mar del Plata",
+"race_date": "2026-11-08",
+"country": "Argentina",
+"region": "Latin America",
+"city": "Mar del Plata",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-internacional-de-mar-del-plata"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-internacional-de-san-juan": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maraton Internacional de San Juan",
+"race_date": "2025-07-27",
+"country": "Argentina",
+"region": "Latin America",
+"city": "San Juan",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-internacional-de-san-juan"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-montevideo": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón Montevideo",
+"race_date": "2026-05-10",
+"country": "Uruguay",
+"region": "Latin America",
+"city": "Montevideo",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-montevideo"
+}
+},
+"https://worldsmarathons.com/marathon/maratona-de-curitiba": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Curitiba Marathon",
+"race_date": "2026-11-15",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Curitiba",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maratona-de-curitiba"
+}
+},
+"https://worldsmarathons.com/marathon/maratona-internacional-porto-alegre": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Porto Alegre Marathon",
+"race_date": "2027-06-05",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Porto Alegre",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maratona-internacional-porto-alegre"
+}
+},
+"https://worldsmarathons.com/marathon/maratona-monumental-de-brasilia": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratona Monumental de Brasília",
+"race_date": "2027-11-28",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Brasília",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maratona-monumental-de-brasilia"
+}
+},
+"https://worldsmarathons.com/marathon/medellin-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón Medellin",
+"race_date": "2025-09-07",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Medellín",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/medellin-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/media-maraton-cali": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "New Balance Media Maratón Cali",
+"race_date": "2026-06-28",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Cali",
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/media-maraton-cali"
+}
+},
+"https://worldsmarathons.com/marathon/media-maraton-guayaquil": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Garmin Media Maratón Guayaquil",
+"race_date": "2024-06-23",
+"country": "Ecuador",
+"region": "Latin America",
+"city": "Guayaquil",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/media-maraton-guayaquil"
+}
+},
+"https://worldsmarathons.com/marathon/medio-maraton-cidade-do-mexico": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "ESPN Medio Maratón Cidade do México",
+"race_date": "2020-05-03",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Mexico City",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/medio-maraton-cidade-do-mexico"
+}
+},
+"https://worldsmarathons.com/marathon/medio-maraton-intl-guadalajara": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "21k Electrolit Guadalajara",
+"race_date": "2027-02-21",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Guadalajara",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/medio-maraton-intl-guadalajara"
+}
+},
+"https://worldsmarathons.com/marathon/meia-maratona-internacional-de-florianopolis": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Meia Maratona Internacional de Florianópolis",
+"race_date": "2027-05-01",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Florianópolis",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/meia-maratona-internacional-de-florianopolis"
+}
+},
+"https://worldsmarathons.com/marathon/melbourne-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Nike Melbourne Marathon",
+"race_date": "2027-10-17",
+"country": "Australia",
+"region": "Oceania",
+"city": "Melbourne",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/melbourne-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/mexico-city-surroundings": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Mexico City & Surroundings Running Getaway",
+"race_date": "2025-09-01",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Ciudad de México",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/mexico-city-surroundings"
+}
+},
+"https://worldsmarathons.com/marathon/new-zealand-running-retreat": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "New Zealand Running Getaway",
+"race_date": "2025-11-14",
+"country": "New Zealand",
+"region": "Oceania",
+"city": null,
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/new-zealand-running-retreat"
+}
+},
+"https://worldsmarathons.com/marathon/night-running-cidade-santiago-do-cacem": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "PT"
+}
+},
+"https://worldsmarathons.com/marathon/oaxaca-day-of-the-dead": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Oaxaca Day of the Dead Running Retreat",
+"race_date": "2026-11-02",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Oaxaca de Juárez",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/oaxaca-day-of-the-dead"
+}
+},
+"https://worldsmarathons.com/marathon/oceanman-guatape-colombia": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Oceanman Guatapé - Colombia",
+"race_date": "2025-04-27",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Guatapé",
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/oceanman-guatape-colombia"
+}
+},
+"https://worldsmarathons.com/marathon/oceanman-san-andres-colombia": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Oceanman San Andrés - Colombia",
+"race_date": "2026-08-23",
+"country": "Colombia",
+"region": "Latin America",
+"city": "San Andrés",
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/oceanman-san-andres-colombia"
+}
+},
+"https://worldsmarathons.com/marathon/panama-city-beach-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "US"
+}
+},
+"https://worldsmarathons.com/marathon/panama-city-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Panama City International Marathon",
+"race_date": "2026-11-15",
+"country": "Panama",
+"region": "Latin America",
+"city": "Panama City",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/panama-city-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/panama-international-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Media Marathon Regional Panama",
+"race_date": "2023-06-18",
+"country": "Panama",
+"region": "Latin America",
+"city": "Panamá",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/panama-international-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/patagonia-running-festival": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Patagonia Running Festival",
+"race_date": "2027-04-24",
+"country": "Chile",
+"region": "Latin America",
+"city": "Magallanes y la Antártica Chilena",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/patagonia-running-festival"
+}
+},
+"https://worldsmarathons.com/marathon/perth-half-marathon-running-festival": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "GB"
+}
+},
+"https://worldsmarathons.com/marathon/powerade-monterrey-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón Powerade Monterrey",
+"race_date": "2026-12-13",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Monterrey",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/powerade-monterrey-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/punta-cana-marathon-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Punta Cana Marathon",
+"race_date": "2021-11-20",
+"country": "Dominican Republic",
+"region": "Latin America",
+"city": "Punta Cana",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/punta-cana-marathon-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/queenstown-international-marathon-37": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "NZ Sotheby's International Realty Queenstown Marathon",
+"race_date": "2027-11-13",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Queenstown, New Zealand",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/queenstown-international-marathon-37"
+}
+},
+"https://worldsmarathons.com/marathon/quito-ultimas-noticias-15k": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Carrera Última Noticias 15K",
+"race_date": "2020-06-07",
+"country": "Ecuador",
+"region": "Latin America",
+"city": "Quito",
+"distances": [
+"5K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/quito-ultimas-noticias-15k"
+}
+},
+"https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Rio de Janeiro Half Marathon",
+"race_date": "2027-08-15",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Rio de Janeiro",
+"distances": [
+"5K",
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Rio de Janeiro Marathon",
+"race_date": "2027-05-27",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Rio de Janeiro",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/rock-n-roll-merida-1-2-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Rock ‘n’ Roll Merida 1/2 Marathon",
+"race_date": "2018-11-03",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Merida",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rock-n-roll-merida-1-2-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/rotorua-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Reg Stag Rotorua Marathon",
+"race_date": "2027-05-01",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Rotorua",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rotorua-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/run-melbourne-brooks-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Asics Run Melbourne",
+"race_date": "2027-07-18",
+"country": "Australia",
+"region": "Oceania",
+"city": "Melbourne Park Oval",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/run-melbourne-brooks-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/san-juan-solstice-50-mile-run": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"skip": true,
+"country_code": "US"
+}
+},
+"https://worldsmarathons.com/marathon/santo-domingo-corre-10k": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Santo Domingo Corre 10K",
+"race_date": "2026-07-05",
+"country": "Dominican Republic",
+"region": "Latin America",
+"city": "Santo Domingo",
+"distances": [
+"10K"
+],
+"url": "https://worldsmarathons.com/marathon/santo-domingo-corre-10k"
+}
+},
+"https://worldsmarathons.com/marathon/sao-paulo-international-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "São Paulo International Marathon",
+"race_date": "2027-04-04",
+"country": "Brazil",
+"region": "Latin America",
+"city": "São Paulo",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/sao-paulo-international-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/sea-of-cortez-la-paz-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Ruta Maratón Baja Sur",
+"race_date": "2019-10-27",
+"country": "Mexico",
+"region": "Latin America",
+"city": "La Paz",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/sea-of-cortez-la-paz-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/sri-chinmoy-canberra-trail-ultra": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Sri Chinmoy Canberra Trail Ultra",
+"race_date": "2019-05-27",
+"country": "Australia",
+"region": "Oceania",
+"city": "Canberra",
+"distances": [
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/sri-chinmoy-canberra-trail-ultra"
+}
+},
+"https://worldsmarathons.com/marathon/sunshine-coast-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Sunshine Coast Marathon Festival",
+"race_date": "2027-08-01",
+"country": "Australia",
+"region": "Oceania",
+"city": "Sunshine Coast",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/sunshine-coast-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/sydney-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "TCS Sydney Marathon",
+"race_date": "2027-08-29",
+"country": "Australia",
+"region": "Oceania",
+"city": "Milsons Point",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/sydney-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "HOKA Runaway Sydney Half Marathon",
+"race_date": "2027-05-02",
+"country": "Australia",
+"region": "Oceania",
+"city": "Sydney",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/taupo-ultramarathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Taupo Ultramarathon",
+"race_date": "2027-10-16",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "whakaipo bay",
+"distances": [
+"Marathon",
+"Ultra",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/taupo-ultramarathon"
+}
+},
+"https://worldsmarathons.com/marathon/telcel-mexico-city-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "TELCEL Mexico City Marathon",
+"race_date": "2022-08-28",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Ciudad de México",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/telcel-mexico-city-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/townsville-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "McDonald’s Townsville Running Festival",
+"race_date": "2027-08-01",
+"country": "Australia",
+"region": "Oceania",
+"city": "North Ward",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/townsville-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/triton-3-rio-de-janeiro": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "TRITON 3 Rio de Janeiro",
+"race_date": "2026-08-23",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Rio de Janeiro",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/triton-3-rio-de-janeiro"
+}
+},
+"https://worldsmarathons.com/marathon/ultra-bolivia-race": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Ultra BOLIVIA Race",
+"race_date": "2028-09-18",
+"country": "Bolivia",
+"region": "Latin America",
+"city": "Salinas",
+"distances": [
+"Marathon",
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/ultra-bolivia-race"
+}
+},
+"https://worldsmarathons.com/marathon/ultra-machu-picchu-qhapac-nan-the-inca-trail-race": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "100 Ultra Machu Picchu",
+"race_date": "2027-06-27",
+"country": "Peru",
+"region": "Latin America",
+"city": "Cusco",
+"distances": [
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/ultra-machu-picchu-qhapac-nan-the-inca-trail-race"
+}
+},
+"https://worldsmarathons.com/marathon/ultra-x-mexico": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Ultra X Mexico",
+"race_date": "2022-11-05",
+"country": "Mexico",
+"region": "Latin America",
+"city": "Chihuahua",
+"distances": [
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/ultra-x-mexico"
+}
+},
+"https://worldsmarathons.com/marathon/ushuaia-trail-race": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Ushuaia Trail Race",
+"race_date": "2025-12-06",
+"country": "Argentina",
+"region": "Latin America",
+"city": "Ushuaia",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/ushuaia-trail-race"
+}
+},
+"https://worldsmarathons.com/marathon/volcano-marathon-easter-island-edition-chile": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Volcano Marathon: Easter Island Edition - Chile",
+"race_date": "2027-06-27",
+"country": "Chile",
+"region": "Latin America",
+"city": "Valparaíso",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/volcano-marathon-easter-island-edition-chile"
+}
+},
+"https://worldsmarathons.com/marathon/wtr-nova-lima": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "WTR Nova Lima",
+"race_date": "2026-04-19",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Nova Lima",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/wtr-nova-lima"
+}
+},
+"https://worldsmarathons.com/marathon/xterra-chile-trail-run": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "XTERRA Chile Trail Run",
+"race_date": "2024-04-13",
+"country": "Chile",
+"region": "Latin America",
+"city": "Cachagua",
+"distances": [
+"Half Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/xterra-chile-trail-run"
+}
+},
+"https://worldsmarathons.com/marathon/xterra-chile-triathlon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "XTERRA Chile Triathlon",
+"race_date": "2024-04-14",
+"country": "Chile",
+"region": "Latin America",
+"city": "Cachagua",
+"distances": [
+"5K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/xterra-chile-triathlon"
+}
+},
+"https://worldsmarathons.com/marathon/xterra-paipa-colombia": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "XTERRA South American Championship",
+"race_date": "2026-07-12",
+"country": "Colombia",
+"region": "Latin America",
+"city": "Paipa",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/xterra-paipa-colombia"
 }
 }
 }
