@@ -190,6 +190,26 @@
 ],
 "surface": "Road"
 },
+"Argentina|rosariomarathon": {
+"aims_certified": false,
+"city": "Rosario",
+"country": "Argentina",
+"dates": [
+"2027-06-27"
+],
+"distances": [
+"10K",
+"Marathon"
+],
+"name": "Rosario Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/rosario-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
 "Argentina|ushuaiatrailrace": {
 "aims_certified": false,
 "city": "Ushuaia",
@@ -625,7 +645,8 @@
 "region": "Oceania",
 "registration_url": "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -644,6 +665,29 @@
 "popularity_flag": false,
 "region": "Oceania",
 "registration_url": "https://marathon-index.com/races/hunter-valley-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"Australia|hutchieshalfmarathon": {
+"aims_certified": false,
+"city": "Hobart",
+"country": "Australia",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Hutchies Half Marathon",
+"popularity_flag": false,
+"region": "Oceania",
+"registration_url": "https://marathon-index.com/races/tasmania-half-marathon/",
 "sources": [
 "Marathon Index"
 ],
@@ -798,6 +842,7 @@
 "registration_url": "https://worldsmarathons.com/marathon/sunshine-coast-marathon",
 "sources": [
 "World's Marathons",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -817,7 +862,8 @@
 "region": "Oceania",
 "registration_url": "https://worldsmarathons.com/marathon/sydney-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -1107,6 +1153,27 @@
 ],
 "surface": "Road"
 },
+"Brazil|recifehalfmarathon": {
+"aims_certified": false,
+"city": "Recife",
+"country": "Brazil",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "Recife Half Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/recife-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
 "Brazil|riodejaneirohalfmarathon": {
 "aims_certified": false,
 "city": "Rio de Janeiro",
@@ -1123,7 +1190,8 @@
 "region": "Latin America",
 "registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -1143,7 +1211,8 @@
 "region": "Latin America",
 "registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -1165,6 +1234,27 @@
 "registration_url": "https://worldsmarathons.com/marathon/sao-paulo-international-half-marathon",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"Brazil|sãopaulomarathon": {
+"aims_certified": false,
+"city": "São Paulo",
+"country": "Brazil",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "São Paulo Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/sao-paulo-marathon/",
+"sources": [
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -1783,6 +1873,28 @@
 "popularity_flag": false,
 "region": "Canada",
 "registration_url": "https://worldsmarathons.com/marathon/bougebouge-ottawa-la-cite",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"Canada|bougebougeparcnatureducapsaintjacques": {
+"aims_certified": false,
+"city": "Montréal",
+"country": "Canada",
+"dates": [
+"2027-10-17"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "BougeBouge Parc-nature du Cap-Saint-Jacques",
+"popularity_flag": false,
+"region": "Canada",
+"registration_url": "https://worldsmarathons.com/marathon/bougebouge-kirkland",
 "sources": [
 "World's Marathons"
 ],
@@ -2559,6 +2671,27 @@
 "registration_url": "https://worldsmarathons.com/marathon/lake-district-patagonia-running-retreat",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"Chile|santiagomarathon": {
+"aims_certified": false,
+"city": "Santiago",
+"country": "Chile",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Santiago Marathon",
+"popularity_flag": false,
+"region": "Latin America",
+"registration_url": "https://marathon-index.com/races/santiago-marathon/",
+"sources": [
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -4644,6 +4777,25 @@
 ],
 "surface": "Road"
 },
+"Costa Rica|marathonsanjosecostarica": {
+"aims_certified": false,
+"city": "San José",
+"country": "Costa Rica",
+"dates": [
+"2026-12-06"
+],
+"distances": [
+"5K",
+"Marathon"
+],
+"name": "Marathon San Jose Costa Rica",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/san-jose-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "Costa Rica|maratoncartago": {
 "aims_certified": true,
 "country": "Costa Rica",
@@ -4661,6 +4813,24 @@
 "registration_url": "https://www.aims-worldrunning.org/races/10225.html",
 "sources": [
 "AIMS"
+],
+"surface": "Road"
+},
+"Costa Rica|maratóndesanjosé": {
+"aims_certified": false,
+"city": "San José",
+"country": "Costa Rica",
+"dates": [
+"2026-06-07"
+],
+"distances": [
+"Marathon"
+],
+"name": "Maratón de San José",
+"region": "Latin America",
+"registration_url": "https://worldsmarathons.com/marathon/maraton-de-san-jose",
+"sources": [
+"World's Marathons"
 ],
 "surface": "Road"
 },
@@ -11129,7 +11299,8 @@
 "region": "Oceania",
 "registration_url": "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -11184,7 +11355,8 @@
 "region": "Oceania",
 "registration_url": "https://worldsmarathons.com/marathon/rotorua-marathon",
 "sources": [
-"World's Marathons"
+"World's Marathons",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -13186,6 +13358,28 @@
 ],
 "surface": "Trail"
 },
+"South Korea|대전디트레일레이스스프링인대덕": {
+"aims_certified": false,
+"city": "대덕구 장동 계족산 황토길입구",
+"country": "South Korea",
+"dates": [
+"2027-05-08"
+],
+"distances": [
+"10K",
+"Ultra",
+"Other"
+],
+"name": "Daejeon Dirt Trail Race Spring in Daejeon",
+"name_local": "대전 디트레일레이스 스프링 인 대덕",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://dtrail.co.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Trail"
+},
 "South Korea|대전보문산트레일": {
 "aims_certified": false,
 "city": "오월드 주차장",
@@ -13571,6 +13765,27 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://www.burningrun.co.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|봄바람유러닝페스타": {
+"aims_certified": false,
+"city": "경기도 남양주시 도농체육공원",
+"country": "South Korea",
+"dates": [
+"2027-03-27"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Spring Breeze U-Learning Festa",
+"name_local": "2027 봄바람 유러닝페스타",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://urfesta.com/2027/",
 "sources": [
 "마라톤온라인"
 ],
@@ -14202,6 +14417,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|아산신정호트레일": {
+"aims_certified": false,
+"city": "아산신정호 국민관광지",
+"country": "South Korea",
+"dates": [
+"2027-04-17"
+],
+"distances": [
+"Ultra",
+"Other"
+],
+"name": "4th Asan Shinjeongho Trail",
+"name_local": "제4회 아산신정호 트레일",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://astrail.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Trail"
+},
 "South Korea|아산이봉주희망나눔마라톤": {
 "aims_certified": false,
 "city": "선문대학교",
@@ -14260,6 +14496,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://gofree.seoul.co.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|안동낙동강마라톤": {
+"aims_certified": false,
+"city": "안동 탈춤공원",
+"country": "South Korea",
+"dates": [
+"2027-04-25"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 1st Andong Nakdong River Marathon",
+"name_local": "2027 제1회 안동낙동강마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://andong.dnk.kr",
 "sources": [
 "마라톤온라인"
 ],
@@ -14488,6 +14746,28 @@
 ],
 "surface": "Road"
 },
+"South Korea|영남일보국제하프마라톤": {
+"aims_certified": false,
+"city": "대구스타디움",
+"country": "South Korea",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "20th Yeongnam Ilbo International Half Marathon",
+"name_local": "제20회 영남일보 국제 하프마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://ynmarathon.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|영덕해변전국마라톤": {
 "aims_certified": false,
 "city": "고래불해수욕장일원 해안도로",
@@ -14701,6 +14981,49 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://ryugwansun.co.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|이봉주보스턴제패기념홍성마라톤": {
+"aims_certified": false,
+"city": "홍주 종합경기장",
+"country": "South Korea",
+"dates": [
+"2027-10-09"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "27th Hongseong Marathon Commemorating Lee Bong-ju's Boston Marathon Victory",
+"name_local": "이봉주 보스턴제패기념 제27회 홍성마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://amarunhs.com",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|이순신기부런페스타": {
+"aims_certified": false,
+"city": "충남 현충사",
+"country": "South Korea",
+"dates": [
+"2027-02-28"
+],
+"distances": [
+"5K",
+"10K"
+],
+"name": "2027 Yi Sun-sin Charity Run Festa",
+"name_local": "2027 이순신 기부런 페스타",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://asanrun.imweb.me",
 "sources": [
 "마라톤온라인"
 ],
@@ -20674,6 +20997,1240 @@
 "registration_url": "https://worldsmarathons.com/marathon/x-waters-thailand",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"United States|aimsoneglobalmileseries": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-07-17"
+],
+"name": "AIMS One Global Mile – Series",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/20164.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|atlantamarathon": {
+"aims_certified": false,
+"city": "Atlanta",
+"country": "United States",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Atlanta Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/atlanta-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|bankofamericachicagomarathon": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-10-10"
+],
+"distances": [
+"Marathon"
+],
+"name": "Bank of America Chicago Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/1143.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|baystatemarathon": {
+"aims_certified": false,
+"city": "Lowell",
+"country": "United States",
+"dates": [
+"2027-10-17"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Bay State Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/bay-state-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|bigislandmarathon": {
+"aims_certified": false,
+"city": "Hilo",
+"country": "United States",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"Marathon"
+],
+"name": "Big Island Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/hawaii-big-island-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|bigsurinternationalmarathon": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-04-25"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Big Sur International Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/715.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|bostonmarathon": {
+"aims_certified": true,
+"city": "Boston",
+"country": "United States",
+"dates": [
+"2027-04-19"
+],
+"distances": [
+"Marathon"
+],
+"name": "Boston Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/boston-marathon/",
+"sources": [
+"Marathon Index",
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|brooklynhalfmarathon": {
+"aims_certified": false,
+"city": "Brooklyn",
+"country": "United States",
+"dates": [
+"2027-05-22"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Brooklyn Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/brooklyn-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|chevronhoustonmarathonaramcohoustonhalfmarathonandwearehouston5k": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-01-15"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Chevron Houston Marathon, Aramco Houston Half Marathon and We Are Houston 5K",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/10078.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|clarkgardensimonlyhalfcrazyhalfmarathon5k": {
+"aims_certified": false,
+"city": "Weatherford",
+"country": "United States",
+"dates": [
+"2018-10-13"
+],
+"distances": [
+"5K",
+"Half Marathon"
+],
+"name": "Clark Gardens I'm Only Half Crazy Half Marathon/5K",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/clark-gardens-i-m-only-half-crazy-half-marathon-5k",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|columbusmarathon": {
+"aims_certified": false,
+"city": "Columbus",
+"country": "United States",
+"dates": [
+"2027-10-17"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Columbus Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/columbus-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|dchalfmarathon": {
+"aims_certified": false,
+"city": "Washington",
+"country": "United States",
+"dates": [
+"2027-09-19"
+],
+"distances": [
+"5K",
+"Half Marathon"
+],
+"name": "DC Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/dc-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|denverhalfmarathon": {
+"aims_certified": false,
+"city": "Denver",
+"country": "United States",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Denver Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/denver-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|desmoinesmarathon": {
+"aims_certified": false,
+"city": "Des Moines",
+"country": "United States",
+"dates": [
+"2027-10-17"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Des Moines Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/des-moines-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|flyingpigmarathon": {
+"aims_certified": false,
+"city": "Cincinnati",
+"country": "United States",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Flying Pig Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/flying-pig-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|grandmasmarathon": {
+"aims_certified": false,
+"city": "Duluth",
+"country": "United States",
+"dates": [
+"2027-06-19"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Grandma's Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/grandmas-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|hatfieldmccoymarathon": {
+"aims_certified": false,
+"city": "Williamson",
+"country": "United States",
+"dates": [
+"2027-06-12"
+],
+"distances": [
+"Marathon"
+],
+"name": "Hatfield-McCoy Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/hatfield-mccoy-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|honoluluhalfmarathon": {
+"aims_certified": false,
+"city": "Honolulu",
+"country": "United States",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Honolulu Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/honolulu-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|houstonmarathon": {
+"aims_certified": false,
+"city": "Houston",
+"country": "United States",
+"dates": [
+"2027-01-17"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Houston Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/houston-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|kansascitymarathon": {
+"aims_certified": false,
+"city": "Kansas City",
+"country": "United States",
+"dates": [
+"2027-10-30"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Kansas City Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/kansas-city-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|lasvegashalfmarathon": {
+"aims_certified": false,
+"city": "Las Vegas",
+"country": "United States",
+"dates": [
+"2027-02-21"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "Las Vegas Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/las-vegas-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|littlerockmarathon": {
+"aims_certified": false,
+"city": "Little Rock",
+"country": "United States",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Little Rock Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/little-rock-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|losangelesmarathon": {
+"aims_certified": false,
+"city": "Los Angeles",
+"country": "United States",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"Marathon"
+],
+"name": "Los Angeles Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/los-angeles-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|marinadouble15kmarina10kujena5k": {
+"aims_certified": false,
+"city": "Brisbane",
+"country": "United States",
+"dates": [
+"2027-04-03"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "Marina Double 15K, Marina 10K, UjENA 5K",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/sf-bay-double",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|marinecorpshistorichalf": {
+"aims_certified": false,
+"city": "Fredericksburg",
+"country": "United States",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"5K",
+"Marathon"
+],
+"name": "Marine Corps Historic Half",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/mcm-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|mauioceanfrontmarathonmauioceanfronthalfmarathon6miler5k": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-01-17",
+"2028-01-16"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/638.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|miamihalfmarathon": {
+"aims_certified": false,
+"city": "Miami",
+"country": "United States",
+"dates": [
+"2027-01-31"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Miami Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/miami-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|milwaukeemarathon": {
+"aims_certified": false,
+"city": "Milwaukee",
+"country": "United States",
+"dates": [
+"2027-04-10"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Milwaukee Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/milwaukee-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|missoulamarathon": {
+"aims_certified": false,
+"city": "Missoula",
+"country": "United States",
+"dates": [
+"2027-06-27"
+],
+"distances": [
+"Marathon"
+],
+"name": "Missoula Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/missoula-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|mobilemarathon": {
+"aims_certified": false,
+"city": "Mobile",
+"country": "United States",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"Marathon"
+],
+"name": "Mobile Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/mobile-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|montereybayhalfmarathon": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-11-13"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Monterey Bay Half Marathon",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/886.html",
+"sources": [
+"AIMS"
+],
+"surface": "Road"
+},
+"United States|mudskipperussammamishopenwaterswimseattle": {
+"aims_certified": false,
+"city": "Sammamish",
+"country": "United States",
+"dates": [
+"2027-06-26"
+],
+"distances": [
+"5K",
+"Other"
+],
+"name": "Mudskipper US Sammamish Open Water Swim - Seattle",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/mudskipper-us-sammamish-open-water-swim-seattle",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|napavalleymarathon": {
+"aims_certified": false,
+"city": "Calistoga",
+"country": "United States",
+"dates": [
+"2027-03-07"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Napa Valley Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/napa-valley-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|nashvillemarathon": {
+"aims_certified": false,
+"city": "Nashville",
+"country": "United States",
+"dates": [
+"2027-04-24"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Nashville Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/nashville-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|oaklandmarathon": {
+"aims_certified": false,
+"city": "Oakland",
+"country": "United States",
+"dates": [
+"2026-03-22"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Oakland Marathon",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/oakland-marathon-california",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|paloalto10k5krunwalkanddouble15k": {
+"aims_certified": false,
+"city": "Palo Alto",
+"country": "United States",
+"dates": [
+"2026-12-12"
+],
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"name": "Palo Alto 10K, 5K Run/Walk and Double 15K",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/palo-alto-double-8k-5kbreak3k-palo-alto-10k-and-ujena-5k",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|pikespeakmarathon": {
+"aims_certified": false,
+"city": "Manitou Springs",
+"country": "United States",
+"dates": [
+"2027-09-19"
+],
+"distances": [
+"Marathon"
+],
+"name": "Pikes Peak Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/pikes-peak-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|pittsburghmarathon": {
+"aims_certified": false,
+"city": "Pittsburgh",
+"country": "United States",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Pittsburgh Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/pittsburgh-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|portlandmarathon": {
+"aims_certified": false,
+"city": "Portland",
+"country": "United States",
+"dates": [
+"2027-10-03"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Portland Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/portland-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|poweradepanamacitybeachmarathon": {
+"aims_certified": false,
+"city": "Panama City Beach",
+"country": "United States",
+"dates": [
+"2026-12-05"
+],
+"distances": [
+"Marathon"
+],
+"name": "Powerade Panama City Beach Marathon",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/panama-city-beach-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|providencemarathon": {
+"aims_certified": false,
+"city": "Providence",
+"country": "United States",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "Providence Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/providence-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|rocknrollhalfmarathonsanfrancisco": {
+"aims_certified": false,
+"city": "San Francisco",
+"country": "United States",
+"dates": [
+"2021-04-04"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "Rock 'n' Roll Half Marathon San Francisco",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/rockn-roll-san-francisco-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|rocknrollsanjose": {
+"aims_certified": false,
+"city": "San Jose",
+"country": "United States",
+"dates": [
+"2027-10-03"
+],
+"name": "Rock 'n' Roll San Jose",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/rock-n-roll-san-jose-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|rocknrollseattlemarathon12marathon": {
+"aims_certified": false,
+"city": "Tukwila",
+"country": "United States",
+"dates": [
+"2019-06-08"
+],
+"distances": [
+"Marathon"
+],
+"name": "Rock 'n' Roll Seattle Marathon & 1/2 Marathon",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/rock-n-roll-seattle-marathon-1-2-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|saltlakecitymarathon": {
+"aims_certified": false,
+"city": "Salt Lake City",
+"country": "United States",
+"dates": [
+"2027-04-24"
+],
+"distances": [
+"Marathon"
+],
+"name": "Salt Lake City Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/salt-lake-city-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|sandiegomarathon": {
+"aims_certified": false,
+"city": "San Diego",
+"country": "United States",
+"dates": [
+"2027-06-06"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "San Diego Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/san-diego-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|sanfranciscohalfmarathon": {
+"aims_certified": false,
+"city": "San Francisco",
+"country": "United States",
+"dates": [
+"2027-02-07"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "San Francisco Half Marathon®",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/kaiser-permanente-san-francisco-half-marathon",
+"sources": [
+"World's Marathons",
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|sanfranciscomarathon": {
+"aims_certified": false,
+"city": "San Francisco",
+"country": "United States",
+"dates": [
+"2027-07-25"
+],
+"distances": [
+"Marathon"
+],
+"name": "San Francisco Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/san-francisco-marathon",
+"sources": [
+"World's Marathons",
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|sanjosehalfmarathonand8k": {
+"aims_certified": false,
+"city": "San Jose",
+"country": "United States",
+"dates": [
+"2027-06-06"
+],
+"distances": [
+"Half Marathon",
+"Other"
+],
+"name": "San Jose Half Marathon and 8K",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/san-jose-half-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|sanjuansolstice50milerun": {
+"aims_certified": false,
+"city": "Lake City",
+"country": "United States",
+"dates": [
+"2027-06-19"
+],
+"distances": [
+"Ultra"
+],
+"name": "San Juan Solstice 50 Mile Run",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/san-juan-solstice-50-mile-run",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|seattlelocksmarathonhalfmarathon": {
+"aims_certified": false,
+"city": "Seattle",
+"country": "United States",
+"dates": [
+"2020-01-26"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "Seattle Locks Marathon/Half Marathon",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/the-seattle-locks-fat-ass-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|seejanerunsanfrancisco": {
+"aims_certified": false,
+"city": "Alameda",
+"country": "United States",
+"dates": [
+"2017-06-04"
+],
+"distances": [
+"Other"
+],
+"name": "See Jane Run San Francisco",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/see-jane-run-women-s-half-marathon-san-francisco-",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|stjuderocknrollseattlemarathon12marathon": {
+"aims_certified": false,
+"city": "Tukwila",
+"country": "United States",
+"dates": [
+"2022-06-11"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "St. Jude Rock 'n' Roll Seattle Marathon & 1/2 Marathon",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/rock-n-roll-seattle-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|sugarloafmarathon": {
+"aims_certified": false,
+"city": "Kingfield",
+"country": "United States",
+"dates": [
+"2027-05-16"
+],
+"distances": [
+"Marathon",
+"Other"
+],
+"name": "Sugarloaf Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/sugarloaf-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|tacomacitymarathonhalfghost10k5k1k": {
+"aims_certified": false,
+"city": "Tacoma",
+"country": "United States",
+"dates": [
+"2027-05-01"
+],
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Other"
+],
+"name": "Tacoma City Marathon / Half / Ghost / 10K / 5K / 1K",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/tacoma-city-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|ultrarailseattle": {
+"aims_certified": false,
+"city": "Everett",
+"country": "United States",
+"dates": [
+"2020-12-31"
+],
+"distances": [
+"Ultra"
+],
+"name": "Ultra Rail Seattle",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/ultra-rail-seattle",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|unitedairlinesnychalfmarathon": {
+"aims_certified": false,
+"city": "New York City",
+"country": "United States",
+"dates": [
+"2027-03-21"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "United Airlines NYC Half Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/nyc-half-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|uwmedicineseattlemarathonandhalfmarathon": {
+"aims_certified": false,
+"city": "Seattle",
+"country": "United States",
+"dates": [
+"2026-11-29"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "UW Medicine Seattle Marathon and Half Marathon",
+"region": "North America",
+"registration_url": "https://worldsmarathons.com/marathon/amica-insurance-seattle-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"United States|vermontcitymarathon": {
+"aims_certified": false,
+"city": "Burlington",
+"country": "United States",
+"dates": [
+"2027-05-30"
+],
+"distances": [
+"Marathon"
+],
+"name": "Vermont City Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/vermont-city-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|waltdisneyworldmarathon": {
+"aims_certified": false,
+"city": "Orlando",
+"country": "United States",
+"dates": [
+"2027-01-10"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "Walt Disney World Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/walt-disney-world-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|wineglassmarathon": {
+"aims_certified": false,
+"city": "Corning",
+"country": "United States",
+"dates": [
+"2027-10-03"
+],
+"distances": [
+"Marathon"
+],
+"name": "Wineglass Marathon",
+"popularity_flag": false,
+"region": "North America",
+"registration_url": "https://marathon-index.com/races/wineglass-marathon/",
+"sources": [
+"Marathon Index"
+],
+"surface": "Road"
+},
+"United States|worldmarathonchallenge": {
+"aims_certified": true,
+"country": "United States",
+"dates": [
+"2027-01-30"
+],
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"name": "World Marathon Challenge",
+"popularity_flag": true,
+"popularity_reason": "AIMS Certified",
+"region": "North America",
+"registration_url": "https://www.aims-worldrunning.org/races/10201.html",
+"sources": [
+"AIMS"
 ],
 "surface": "Road"
 },

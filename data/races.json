@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:14:24+00:00",
+ "generated_at": "2026-12-29T11:24:06+00:00",
  "fx": {
   "date": "2026-12-29",
   "provider": "ExchangeRate-API (open.er-api.com)",
@@ -50,7 +50,7 @@
    "count": 119,
    "error": null,
    "last_success": "2026-12-29",
-   "seconds": 162
+   "seconds": 3
   },
   "RUNNET": {
    "ok": true,
@@ -61,7 +61,7 @@
   },
   "마라톤온라인": {
    "ok": true,
-   "count": 112,
+   "count": 119,
    "error": null,
    "last_success": "2026-12-29",
    "seconds": 2
@@ -71,7 +71,7 @@
    "count": 35,
    "error": null,
    "last_success": "2026-12-29",
-   "seconds": 338
+   "seconds": 316
   },
   "最酷": {
    "ok": false,
@@ -81,14 +81,14 @@
   },
   "Race directories": {
    "ok": true,
-   "count": 194,
+   "count": 272,
    "error": null,
    "last_success": "2026-12-29",
-   "seconds": 587
+   "seconds": 500
   },
   "AIMS": {
    "ok": true,
-   "count": 130,
+   "count": 139,
    "error": null,
    "last_success": "2026-12-29"
   },
@@ -99,18 +99,18 @@
    "last_success": "2026-12-29"
   }
  },
- "requests_made": 422,
+ "requests_made": 309,
  "english_names": {
   "manual": 157,
-  "cached": 129,
-  "machine": 18,
+  "cached": 147,
+  "machine": 7,
   "untranslated": 0
  },
  "directories": {
-  "opened": 137,
-  "cached": 741,
-  "in_regions": 485,
-  "candidates": 934
+  "opened": 94,
+  "cached": 815,
+  "in_regions": 579,
+  "candidates": 954
  },
  "races": [
   {
@@ -5324,7 +5324,7 @@
   {
    "name": "BougeBouge Quebec",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Québec",
    "race_date": "2027-01-24",
@@ -6363,7 +6363,7 @@
   {
    "name": "First Half Half Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Vancouver, BC",
    "race_date": "2027-02-07",
@@ -6515,6 +6515,46 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "San Francisco Half Marathon®",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "San Francisco",
+   "race_date": "2027-02-07",
+   "date_tbd": false,
+   "distances": [
+    "Half Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/kaiser-permanente-san-francisco-half-marathon",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/kaiser-permanente-san-francisco-half-marathon",
+    "https://marathon-index.com/races/san-francisco-half-marathon/"
+   ],
+   "sources": [
+    "World's Marathons",
+    "Marathon Index"
+   ],
+   "note": null,
+   "id": "fe9db8c6b1fe",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Sanur Bali International Half Marathon",
    "name_local": null,
    "region": "Southeast Asia",
@@ -6555,7 +6595,7 @@
   {
    "name": "Yukon Arctic Ultra",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Whitehorse",
    "race_date": "2027-02-07",
@@ -6945,7 +6985,7 @@
   {
    "name": "5KM BougeBouge TORONTO underground",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Toronto",
    "distances": [
@@ -7018,7 +7058,7 @@
   {
    "name": "BougeBouge Montreal Underground",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Montréal",
    "race_date": "2027-02-14",
@@ -7129,7 +7169,7 @@
   {
    "name": "Hypothermic Half Marathon - Halifax",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Halifax",
    "race_date": "2027-02-14",
@@ -8070,7 +8110,7 @@
   {
    "name": "BougeBouge Ottawa La Cité",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Ottawa",
    "race_date": "2027-02-21",
@@ -8984,6 +9024,45 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "2027 Yi Sun-sin Charity Run Festa",
+   "name_local": "2027 이순신 기부런 페스타",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "충남 현충사",
+   "race_date": "2027-02-28",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "distances_raw": "10km,5km,걷기",
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://asanrun.imweb.me",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42077"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "7c5e737295b2",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "27th Goto Tsubaki Marathon",
    "name_local": "第27回五島つばきマラソン",
    "region": "East Asia",
@@ -9065,7 +9144,7 @@
   {
    "name": "BougeBouge West Edmonton Mall",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Edmonton",
    "race_date": "2027-02-28",
@@ -10140,7 +10219,7 @@
   {
    "name": "BougeBouge Calgary +15 Skywalk",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Calgary",
    "race_date": "2027-03-07",
@@ -10370,6 +10449,47 @@
    "popularity_flag": true,
    "popularity_reason": "AIMS Certified",
    "first_seen_date": "2026-11-23",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "Recife Half Marathon",
+   "name_local": null,
+   "region": "Latin America",
+   "country": "Brazil",
+   "city": "Recife",
+   "race_date": "2027-03-07",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/recife-half-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/recife-half-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "b5e77b942977",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -12833,6 +12953,46 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Oakland Marathon",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "Oakland",
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon",
+    "Marathon"
+   ],
+   "surface": "Road",
+   "registration_url": "https://worldsmarathons.com/marathon/oakland-marathon-california",
+   "aims_certified": false,
+   "popularity_flag": null,
+   "popularity_reason": null,
+   "race_date": "2027-03-21",
+   "date_tbd": true,
+   "expected": true,
+   "last_held": "2026-03-22",
+   "sources": [
+    "World's Marathons"
+   ],
+   "source_urls": [],
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "note": "Last held 22 Mar 2026. Next date not announced yet – if it runs again, expect it around March 2027.",
+   "id": "8e5bd5ee47ff",
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Seoul Marathon",
    "name_local": "2027 首爾馬拉松",
    "region": "East Asia",
@@ -13108,6 +13268,45 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "2027 Spring Breeze U-Learning Festa",
+   "name_local": "2027 봄바람 유러닝페스타",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "경기도 남양주시 도농체육공원",
+   "race_date": "2027-03-27",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "distances_raw": "10km,5km,4인1조단체전,커플런",
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://urfesta.com/2027/",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42073"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "6a533424d2c8",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -14525,7 +14724,7 @@
   {
    "name": "Around the Bay",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Hamilton, ON",
    "race_date": "2027-04-04",
@@ -14677,6 +14876,49 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Hutchies Half Marathon",
+   "name_local": null,
+   "region": "Oceania",
+   "country": "Australia",
+   "city": "Hobart",
+   "race_date": "2027-04-04",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon",
+    "Marathon",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/tasmania-half-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/tasmania-half-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "9febd5012d2f",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Merchandise Cybercity Half Marathon 2027",
    "name_local": null,
    "region": "Southeast Asia",
@@ -14824,6 +15066,47 @@
    ],
    "note": null,
    "id": "536d72f20e16",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "São Paulo Marathon",
+   "name_local": null,
+   "region": "Latin America",
+   "country": "Brazil",
+   "city": "São Paulo",
+   "race_date": "2027-04-04",
+   "date_tbd": false,
+   "distances": [
+    "Half Marathon",
+    "Marathon",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/sao-paulo-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/sao-paulo-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "1deefe56b77b",
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-12-29",
@@ -15547,6 +15830,46 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "20th Yeongnam Ilbo International Half Marathon",
+   "name_local": "제20회 영남일보 국제 하프마라톤",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "대구스타디움",
+   "race_date": "2027-04-11",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon"
+   ],
+   "distances_raw": "하프,10km,5km",
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://ynmarathon.kr",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42070"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "a79467d25b4b",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "2nd Anyangcheon Cherry Blossom Marathon",
    "name_local": "제2회 안양천 벚꽃 마라톤",
    "region": "East Asia",
@@ -15822,6 +16145,45 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-23",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "4th Asan Shinjeongho Trail",
+   "name_local": "제4회 아산신정호 트레일",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "아산신정호 국민관광지",
+   "race_date": "2027-04-17",
+   "date_tbd": false,
+   "distances": [
+    "Ultra",
+    "Other"
+   ],
+   "distances_raw": "100km,45km,25km",
+   "surface": "Trail",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://astrail.kr",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42068"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "ca5e91e7cf42",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -16890,7 +17252,7 @@
   {
    "name": "Vancouver Sun Run",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Vancouver, BC",
    "race_date": "2027-04-18",
@@ -17118,7 +17480,7 @@
   {
    "name": "Jasper Canadian Rockies Half Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Jasper",
    "race_date": "2027-04-24",
@@ -17345,6 +17707,46 @@
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-11-30",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "2027 1st Andong Nakdong River Marathon",
+   "name_local": "2027 제1회 안동낙동강마라톤",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "안동 탈춤공원",
+   "race_date": "2027-04-25",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon"
+   ],
+   "distances_raw": "하프,10km,5km",
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://andong.dnk.kr",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42071"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "ca415c30d6e6",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -17819,7 +18221,7 @@
   {
    "name": "Mississauga Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Mississauga",
    "race_date": "2027-04-25",
@@ -17971,7 +18373,7 @@
   {
    "name": "TC10K",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Victoria, BC",
    "race_date": "2027-04-25",
@@ -18152,13 +18554,56 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/rotorua-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/rotorua-marathon"
+    "https://worldsmarathons.com/marathon/rotorua-marathon",
+    "https://marathon-index.com/races/rotorua-marathon/"
+   ],
+   "sources": [
+    "World's Marathons",
+    "Marathon Index"
+   ],
+   "note": null,
+   "id": "4aa730767aa2",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "Tacoma City Marathon / Half / Ghost / 10K / 5K / 1K",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "Tacoma",
+   "race_date": "2027-05-01",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Marathon",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/tacoma-city-marathon",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/tacoma-city-marathon"
    ],
    "sources": [
     "World's Marathons"
    ],
    "note": null,
-   "id": "4aa730767aa2",
+   "id": "5185810eb49e",
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-12-29",
@@ -18251,7 +18696,7 @@
   {
    "name": "BMO Vancouver Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Vancouver, BC",
    "race_date": "2027-05-02",
@@ -18391,10 +18836,12 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon"
+    "https://worldsmarathons.com/marathon/sydney-morning-herald-half-marathon",
+    "https://marathon-index.com/races/sydney-half-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "ceb8f8ef2550",
@@ -18600,7 +19047,7 @@
   {
    "name": "Toronto Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Toronto, ON",
    "race_date": "2027-05-02",
@@ -18645,7 +19092,7 @@
   {
    "name": "Winnipeg Police Service Half Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Winnipeg",
    "race_date": "2027-05-02",
@@ -18754,6 +19201,46 @@
    "note": "Last held 9 May 2026. Next date not announced yet – if it runs again, expect it around May 2027.",
    "id": "826e0f837ec4",
    "first_seen_date": "2026-11-23",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "Daejeon Dirt Trail Race Spring in Daejeon",
+   "name_local": "대전 디트레일레이스 스프링 인 대덕",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "대덕구 장동 계족산 황토길입구",
+   "race_date": "2027-05-08",
+   "date_tbd": false,
+   "distances": [
+    "10K",
+    "Ultra",
+    "Other"
+   ],
+   "distances_raw": "10km,50K,28K",
+   "surface": "Trail",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://dtrail.co.kr",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42069"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "0b6a17586bb0",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -18918,7 +19405,7 @@
   {
    "name": "Fredericton Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Fredericton",
    "race_date": "2027-05-09",
@@ -19037,7 +19524,7 @@
   {
    "name": "Sporting Life 10K",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Toronto, ON",
    "race_date": "2027-05-09",
@@ -19706,6 +20193,47 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Santiago Marathon",
+   "name_local": null,
+   "region": "Latin America",
+   "country": "Chile",
+   "city": "Santiago",
+   "race_date": "2027-05-16",
+   "date_tbd": false,
+   "distances": [
+    "10K",
+    "Half Marathon",
+    "Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/santiago-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/santiago-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "8e677f781cdf",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Ulsan Run Festa (U-RUN)",
    "name_local": "울산 런 페스타 (U-RUN)",
    "region": "East Asia",
@@ -19902,7 +20430,7 @@
   {
    "name": "Puma Toronto Women’s Spring Half Marathon/10k/5k",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Toronto",
    "race_date": "2027-05-22",
@@ -20180,7 +20708,7 @@
   {
    "name": "Blue Nose International Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Halifax",
    "race_date": "2027-05-23",
@@ -20476,10 +21004,12 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon"
+    "https://worldsmarathons.com/marathon/rio-de-janeiro-marathon-and-half-marathon",
+    "https://marathon-index.com/races/rio-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "abeca6da3cc9",
@@ -20567,7 +21097,7 @@
   {
    "name": "Tamarack Ottawa Race Weekend",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": null,
    "race_date": "2027-05-29",
@@ -20684,7 +21214,7 @@
   {
    "name": "Beneva Calgary Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Calgary",
    "race_date": "2027-05-30",
@@ -20837,7 +21367,7 @@
   {
    "name": "Ottawa Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Ottawa",
    "race_date": "2027-05-30",
@@ -20877,7 +21407,7 @@
   {
    "name": "Tamarack Ottawa Race Weekend",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Ottawa, Ontario",
    "race_date": "2027-05-30",
@@ -20954,7 +21484,7 @@
   {
    "name": "BlueShore Financial Whistler Half Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Whistler Olympic Plaza",
    "race_date": "2027-06-05",
@@ -21227,6 +21757,43 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Maratón de San José",
+   "name_local": null,
+   "region": "Latin America",
+   "country": "Costa Rica",
+   "city": "San José",
+   "distances": [
+    "Marathon"
+   ],
+   "surface": "Road",
+   "registration_url": "https://worldsmarathons.com/marathon/maraton-de-san-jose",
+   "aims_certified": false,
+   "popularity_flag": null,
+   "popularity_reason": null,
+   "race_date": "2027-06-06",
+   "date_tbd": true,
+   "expected": true,
+   "last_held": "2026-06-07",
+   "sources": [
+    "World's Marathons"
+   ],
+   "source_urls": [],
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "note": "Last held 7 Jun 2026. Next date not announced yet – if it runs again, expect it around June 2027.",
+   "id": "37d1d1db6312",
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Quito Half Marathon",
    "name_local": null,
    "region": "Latin America",
@@ -21261,6 +21828,45 @@
    "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
    "date_unconfirmed": true,
    "id": "09ab5101117f",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "San Jose Half Marathon and 8K",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "San Jose",
+   "race_date": "2027-06-06",
+   "date_tbd": false,
+   "distances": [
+    "Half Marathon",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/san-jose-half-marathon",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/san-jose-half-marathon"
+   ],
+   "sources": [
+    "World's Marathons"
+   ],
+   "note": null,
+   "id": "8b9cde7aad12",
    "popularity_flag": false,
    "popularity_reason": null,
    "first_seen_date": "2026-12-29",
@@ -21698,7 +22304,7 @@
   {
    "name": "Banff Half Marathon & 10K",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Banff",
    "race_date": "2027-06-20",
@@ -21925,6 +22531,45 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Mudskipper US Sammamish Open Water Swim - Seattle",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "Sammamish",
+   "race_date": "2027-06-26",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/mudskipper-us-sammamish-open-water-swim-seattle",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/mudskipper-us-sammamish-open-water-swim-seattle"
+   ],
+   "sources": [
+    "World's Marathons"
+   ],
+   "note": null,
+   "id": "a9b64c3d5fa7",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "100 Ultra Machu Picchu",
    "name_local": null,
    "region": "Latin America",
@@ -22003,7 +22648,7 @@
   {
    "name": "Beneva Vancouver Half Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Vancouver, BC",
    "race_date": "2027-06-27",
@@ -22197,6 +22842,47 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Rosario Marathon",
+   "name_local": null,
+   "region": "Latin America",
+   "country": "Argentina",
+   "city": "Rosario",
+   "race_date": "2027-06-27",
+   "date_tbd": false,
+   "distances": [
+    "10K",
+    "Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://marathon-index.com/races/rosario-marathon/",
+   "source_urls": [
+    "https://marathon-index.com/races/rosario-marathon/",
+    "https://marathon-index.com/races/cordoba-marathon/"
+   ],
+   "sources": [
+    "Marathon Index"
+   ],
+   "note": "Date from Marathon Index; it may be an estimate – confirm on the official site.",
+   "date_unconfirmed": true,
+   "id": "f46a52f6475a",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Volcano Marathon: Easter Island Edition - Chile",
    "name_local": null,
    "region": "Latin America",
@@ -22239,7 +22925,7 @@
   {
    "name": "Québec Méga Trail",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Beaupré",
    "race_date": "2027-07-02",
@@ -22461,10 +23147,12 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon"
+    "https://worldsmarathons.com/marathon/armstrong-motor-group-wellington-marathon",
+    "https://marathon-index.com/races/wellington-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "5944b350c235",
@@ -23350,9 +24038,49 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "San Francisco Marathon",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "San Francisco",
+   "race_date": "2027-07-25",
+   "date_tbd": false,
+   "distances": [
+    "Marathon"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/san-francisco-marathon",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/san-francisco-marathon",
+    "https://marathon-index.com/races/san-francisco-marathon/"
+   ],
+   "sources": [
+    "World's Marathons",
+    "Marathon Index"
+   ],
+   "note": null,
+   "id": "d33723748a3c",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "St. Donat Mudskipper Quebec SwimRun Championships and Open Water Swim",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Saint-Donat-de-Montcalm",
    "distances": [
@@ -23524,10 +24252,12 @@
    "registration_url": "https://worldsmarathons.com/marathon/sunshine-coast-marathon",
    "source_urls": [
     "https://worldsmarathons.com/marathon/sunshine-coast-marathon",
+    "https://marathon-index.com/races/sunshine-coast-marathon/",
     "https://www.aims-worldrunning.org/races/10019.html"
    ],
    "sources": [
     "World's Marathons",
+    "Marathon Index",
     "AIMS"
    ],
    "note": null,
@@ -23540,7 +24270,7 @@
   {
    "name": "Yukon River Trail Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Whitehorse",
    "distances": [
@@ -23773,7 +24503,7 @@
   {
    "name": "Squamish 50",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Squamish",
    "race_date": "2027-08-14",
@@ -23991,10 +24721,12 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon"
+    "https://worldsmarathons.com/marathon/rio-de-janeiro-international-half-marathon",
+    "https://marathon-index.com/races/rio-half-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "cf3aed6c1613",
@@ -24006,7 +24738,7 @@
   {
    "name": "Servus Edmonton Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Edmonton",
    "race_date": "2027-08-15",
@@ -24746,10 +25478,12 @@
    "aims_certified": false,
    "registration_url": "https://worldsmarathons.com/marathon/sydney-marathon",
    "source_urls": [
-    "https://worldsmarathons.com/marathon/sydney-marathon"
+    "https://worldsmarathons.com/marathon/sydney-marathon",
+    "https://marathon-index.com/races/sydney-marathon/"
    ],
    "sources": [
-    "World's Marathons"
+    "World's Marathons",
+    "Marathon Index"
    ],
    "note": null,
    "id": "bbd3e4bdcedc",
@@ -25102,7 +25836,7 @@
   {
    "name": "RBC GranFondo Whistler",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Vancouver",
    "distances": [],
@@ -25137,7 +25871,7 @@
   {
    "name": "Canmore Rocky Mountain Half Marathon, 10km & 5km",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Canmore",
    "race_date": "2027-09-12",
@@ -25323,7 +26057,7 @@
   {
    "name": "Beneva Montreal Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Montreal",
    "race_date": "2027-09-17",
@@ -25475,7 +26209,7 @@
   {
    "name": "Canada Army Run",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Ottawa",
    "distances": [],
@@ -25888,7 +26622,7 @@
   {
    "name": "Beneva Quebec City Marathon presented by Brunet",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Quebec City",
    "race_date": "2027-10-01",
@@ -25963,7 +26697,7 @@
   {
    "name": "Beneva Quebec Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Quebec City",
    "distances": [
@@ -26149,7 +26883,7 @@
   {
    "name": "Legs for Literacy Fun Run",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Moncton",
    "distances": [
@@ -26187,6 +26921,42 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Rock 'n' Roll San Jose",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "San Jose",
+   "race_date": "2027-10-03",
+   "date_tbd": false,
+   "distances": [],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/rock-n-roll-san-jose-half-marathon",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/rock-n-roll-san-jose-half-marathon"
+   ],
+   "sources": [
+    "World's Marathons"
+   ],
+   "note": null,
+   "id": "cd51fb786084",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Techcombank Hanoi International Marathon",
    "name_local": null,
    "region": "Southeast Asia",
@@ -26221,6 +26991,46 @@
    "note": "Last held 4 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "f10e203c8924",
    "first_seen_date": "2026-11-23",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "27th Hongseong Marathon Commemorating Lee Bong-ju's Boston Marathon Victory",
+   "name_local": "이봉주 보스턴제패기념 제27회 홍성마라톤",
+   "region": "East Asia",
+   "country": "South Korea",
+   "city": "홍주 종합경기장",
+   "race_date": "2027-10-09",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon"
+   ],
+   "distances_raw": "하프,10km,5km,10km커플런",
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": "KRW",
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "http://amarunhs.com",
+   "source_urls": [
+    "http://www.roadrun.co.kr/schedule/view.php?no=42076"
+   ],
+   "sources": [
+    "마라톤온라인"
+   ],
+   "note": null,
+   "id": "643b5a5fa6fe",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -26526,7 +27336,7 @@
   {
    "name": "Royal Victoria Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Victoria",
    "race_date": "2027-10-10",
@@ -26825,7 +27635,7 @@
   {
    "name": "TCS Toronto Waterfront Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": null,
    "race_date": "2027-10-16",
@@ -26974,6 +27784,47 @@
    "note": "Last held 18 Oct 2026. Next date not announced yet – if it runs again, expect it around October 2027.",
    "id": "a45871e13d74",
    "first_seen_date": "2026-11-23",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "BougeBouge Parc-nature du Cap-Saint-Jacques",
+   "name_local": null,
+   "region": "North America",
+   "country": "Canada",
+   "city": "Montréal",
+   "race_date": "2027-10-17",
+   "date_tbd": false,
+   "distances": [
+    "5K",
+    "10K",
+    "Half Marathon",
+    "Other"
+   ],
+   "distances_raw": null,
+   "surface": "Road",
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "aims_certified": false,
+   "registration_url": "https://worldsmarathons.com/marathon/bougebouge-kirkland",
+   "source_urls": [
+    "https://worldsmarathons.com/marathon/bougebouge-kirkland"
+   ],
+   "sources": [
+    "World's Marathons"
+   ],
+   "note": null,
+   "id": "cb40bcd5617e",
+   "popularity_flag": false,
+   "popularity_reason": null,
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {
@@ -27171,7 +28022,7 @@
   {
    "name": "TCS Toronto Waterfront Marathon",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Toronto",
    "race_date": "2027-10-17",
@@ -28325,7 +29176,7 @@
   {
    "name": "Hamilton Marathon Road2Hope",
    "name_local": null,
-   "region": "Canada",
+   "region": "North America",
    "country": "Canada",
    "city": "Hamilton",
    "race_date": "2027-11-07",
@@ -31735,6 +32586,44 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "UW Medicine Seattle Marathon and Half Marathon",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "Seattle",
+   "distances": [
+    "Half Marathon",
+    "Marathon"
+   ],
+   "surface": "Road",
+   "registration_url": "https://worldsmarathons.com/marathon/amica-insurance-seattle-marathon",
+   "aims_certified": false,
+   "popularity_flag": null,
+   "popularity_reason": null,
+   "race_date": "2027-11-28",
+   "date_tbd": true,
+   "expected": true,
+   "last_held": "2026-11-29",
+   "sources": [
+    "World's Marathons"
+   ],
+   "source_urls": [],
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "note": "Last held 29 Nov 2026. Next date not announced yet – if it runs again, expect it around November 2027.",
+   "id": "dc24aaa43e1f",
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Wonju Chiak Marathon",
    "name_local": "원주 치악마라톤",
    "region": "East Asia",
@@ -33031,6 +33920,44 @@
    "last_seen_date": "2026-12-29"
   },
   {
+   "name": "Marathon San Jose Costa Rica",
+   "name_local": null,
+   "region": "Latin America",
+   "country": "Costa Rica",
+   "city": "San José",
+   "distances": [
+    "5K",
+    "Marathon"
+   ],
+   "surface": "Road",
+   "registration_url": "https://worldsmarathons.com/marathon/san-jose-marathon",
+   "aims_certified": false,
+   "popularity_flag": null,
+   "popularity_reason": null,
+   "race_date": "2027-12-05",
+   "date_tbd": true,
+   "expected": true,
+   "last_held": "2026-12-06",
+   "sources": [
+    "World's Marathons"
+   ],
+   "source_urls": [],
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "note": "Last held 6 Dec 2026. Next date not announced yet – if it runs again, expect it around December 2027.",
+   "id": "0fc489c01d38",
+   "first_seen_date": "2026-12-29",
+   "last_seen_date": "2026-12-29"
+  },
+  {
    "name": "Naha Marathon",
    "name_local": null,
    "region": "East Asia",
@@ -34061,6 +34988,45 @@
    "note": "Last held 12 Dec 2026. Next date not announced yet – if it runs again, expect it around December 2027.",
    "id": "5322c2127397",
    "first_seen_date": "2026-12-13",
+   "last_seen_date": "2026-12-29"
+  },
+  {
+   "name": "Palo Alto 10K, 5K Run/Walk and Double 15K",
+   "name_local": null,
+   "region": "North America",
+   "country": "United States",
+   "city": "Palo Alto",
+   "distances": [
+    "5K",
+    "10K",
+    "Other"
+   ],
+   "surface": "Road",
+   "registration_url": "https://worldsmarathons.com/marathon/palo-alto-double-8k-5kbreak3k-palo-alto-10k-and-ujena-5k",
+   "aims_certified": false,
+   "popularity_flag": null,
+   "popularity_reason": null,
+   "race_date": "2027-12-11",
+   "date_tbd": true,
+   "expected": true,
+   "last_held": "2026-12-12",
+   "sources": [
+    "World's Marathons"
+   ],
+   "source_urls": [],
+   "cost_original": null,
+   "cost_currency": null,
+   "cost_cad": null,
+   "cost_cad_max": null,
+   "reg_open_date": null,
+   "reg_close_date": null,
+   "reg_state_raw": null,
+   "reg_closed": false,
+   "entry_type": null,
+   "sold_out": false,
+   "note": "Last held 12 Dec 2026. Next date not announced yet – if it runs again, expect it around December 2027.",
+   "id": "1b12130ca6b7",
+   "first_seen_date": "2026-12-29",
    "last_seen_date": "2026-12-29"
   },
   {

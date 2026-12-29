@@ -980,11 +980,19 @@
 }
 },
 "https://worldsmarathons.com/marathon/clark-gardens-i-m-only-half-crazy-half-marathon-5k": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Clark Gardens I'm Only Half Crazy Half Marathon/5K",
+"race_date": "2018-10-13",
+"country": "United States",
+"region": "North America",
+"city": "Weatherford",
+"distances": [
+"5K",
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/clark-gardens-i-m-only-half-crazy-half-marathon-5k"
 }
 },
 "https://worldsmarathons.com/marathon/columbia-trail-masters-pattaya": {
@@ -4560,27 +4568,42 @@
 }
 },
 "https://worldsmarathons.com/marathon/virtual-tokyo-run": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Virtual Tokyo Run",
+"race_date": "2021-07-31",
+"country": "United States",
+"region": "North America",
+"city": "Havertown",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/virtual-tokyo-run"
 }
 },
 "https://worldsmarathons.com/marathon/virtual-tokyo-run-49": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Virtual Tokyo Run",
+"race_date": "2021-07-31",
+"country": "United States",
+"region": "North America",
+"city": "Havertown",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/virtual-tokyo-run-49"
 }
 },
 "https://worldsmarathons.com/marathon/virtual-tokyo-run-54": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Virtual Tokyo Run",
+"race_date": "2021-07-31",
+"country": "United States",
+"region": "North America",
+"city": "Havertown",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/virtual-tokyo-run-54"
 }
 },
 "https://worldsmarathons.com/marathon/waterloo-marathon": {
@@ -5085,11 +5108,19 @@
 "data": null
 },
 "https://marathon-index.com/races/atlanta-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Atlanta Marathon",
+"race_date": "2027-03-07",
+"country": "United States",
+"region": "North America",
+"city": "Atlanta",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/atlanta-marathon/"
 }
 },
 "https://marathon-index.com/races/auckland-marathon/": {
@@ -5098,19 +5129,37 @@
 "data": null
 },
 "https://marathon-index.com/races/austin-half-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Austin Half Marathon",
+"race_date": "2027-02-14",
+"country": "United States",
+"region": "North America",
+"city": "Austin",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/austin-half-marathon/"
 }
 },
 "https://marathon-index.com/races/austin-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Austin Marathon",
+"race_date": "2027-02-14",
+"country": "United States",
+"region": "North America",
+"city": "Austin",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/austin-marathon/"
 }
 },
 "https://marathon-index.com/races/bahrain-marathon/": {
@@ -5178,11 +5227,19 @@
 }
 },
 "https://marathon-index.com/races/bay-state-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Bay State Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "Lowell",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/bay-state-marathon/"
 }
 },
 "https://marathon-index.com/races/beachy-head-marathon/": {
@@ -5290,11 +5347,18 @@
 }
 },
 "https://marathon-index.com/races/big-sur-marathon/": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Big Sur Marathon",
+"race_date": "2027-04-25",
+"country": "United States",
+"region": "North America",
+"city": "Big Sur",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/big-sur-marathon/"
 }
 },
 "https://marathon-index.com/races/bilbao-half-marathon/": {
@@ -5348,11 +5412,18 @@
 }
 },
 "https://marathon-index.com/races/boston-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Boston Marathon",
+"race_date": "2027-04-19",
+"country": "United States",
+"region": "North America",
+"city": "Boston",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/boston-marathon/"
 }
 },
 "https://marathon-index.com/races/bournemouth-marathon/": {
@@ -5407,11 +5478,18 @@
 }
 },
 "https://marathon-index.com/races/brooklyn-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Brooklyn Half Marathon",
+"race_date": "2027-05-22",
+"country": "United States",
+"region": "North America",
+"city": "Brooklyn",
+"distances": [
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/brooklyn-half-marathon/"
 }
 },
 "https://marathon-index.com/races/brussels-marathon/": {
@@ -5469,11 +5547,19 @@
 "data": null
 },
 "https://marathon-index.com/races/buffalo-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Buffalo Marathon",
+"race_date": "2027-05-30",
+"country": "United States",
+"region": "North America",
+"city": "Buffalo",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/buffalo-marathon/"
 }
 },
 "https://marathon-index.com/races/busan-marathon/": {
@@ -5675,19 +5761,34 @@
 }
 },
 "https://marathon-index.com/races/chicago-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Chicago Half Marathon",
+"race_date": "2027-09-26",
+"country": "United States",
+"region": "North America",
+"city": "Chicago",
+"distances": [
+"5K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/chicago-half-marathon/"
 }
 },
 "https://marathon-index.com/races/chicago-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Chicago Marathon",
+"race_date": "2027-10-10",
+"country": "United States",
+"region": "North America",
+"city": "Chicago",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/chicago-marathon/"
 }
 },
 "https://marathon-index.com/races/chisinau-marathon/": {
@@ -5735,11 +5836,21 @@
 "data": null
 },
 "https://marathon-index.com/races/columbus-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Columbus Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "Columbus",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/columbus-marathon/"
 }
 },
 "https://marathon-index.com/races/connemara-marathon/": {
@@ -5845,11 +5956,19 @@
 }
 },
 "https://marathon-index.com/races/dc-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "DC Half Marathon",
+"race_date": "2027-09-19",
+"country": "United States",
+"region": "North America",
+"city": "Washington",
+"distances": [
+"5K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/dc-half-marathon/"
 }
 },
 "https://marathon-index.com/races/dead-sea-marathon/": {
@@ -5866,35 +5985,70 @@
 "data": null
 },
 "https://marathon-index.com/races/denver-half-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Denver Half Marathon",
+"race_date": "2027-05-16",
+"country": "United States",
+"region": "North America",
+"city": "Denver",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/denver-half-marathon/"
 }
 },
 "https://marathon-index.com/races/denver-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Denver Marathon",
+"race_date": "2027-05-16",
+"country": "United States",
+"region": "North America",
+"city": "Denver",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/denver-marathon/"
 }
 },
 "https://marathon-index.com/races/des-moines-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Des Moines Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "Des Moines",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/des-moines-marathon/"
 }
 },
 "https://marathon-index.com/races/detroit-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Detroit Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "Detroit",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/detroit-marathon/"
 }
 },
 "https://marathon-index.com/races/dhaka-marathon/": {
@@ -6020,11 +6174,21 @@
 }
 },
 "https://marathon-index.com/races/fargo-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Fargo Marathon",
+"race_date": "2027-05-22",
+"country": "United States",
+"region": "North America",
+"city": "Fargo",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/fargo-marathon/"
 }
 },
 "https://marathon-index.com/races/florence-half-marathon/": {
@@ -6058,11 +6222,21 @@
 }
 },
 "https://marathon-index.com/races/flying-pig-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Flying Pig Marathon",
+"race_date": "2027-05-02",
+"country": "United States",
+"region": "North America",
+"city": "Cincinnati",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/flying-pig-marathon/"
 }
 },
 "https://marathon-index.com/races/frankfurt-marathon/": {
@@ -6108,11 +6282,18 @@
 "data": null
 },
 "https://marathon-index.com/races/glass-city-marathon/": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Glass City Marathon",
+"race_date": "2027-04-25",
+"country": "United States",
+"region": "North America",
+"city": "Toledo",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/glass-city-marathon/"
 }
 },
 "https://marathon-index.com/races/goa-marathon/": {
@@ -6176,11 +6357,19 @@
 "data": null
 },
 "https://marathon-index.com/races/grandmas-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Grandma's Marathon",
+"race_date": "2027-06-19",
+"country": "United States",
+"region": "North America",
+"city": "Duluth",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/grandmas-marathon/"
 }
 },
 "https://marathon-index.com/races/graz-marathon/": {
@@ -6333,11 +6522,18 @@
 "data": null
 },
 "https://marathon-index.com/races/hatfield-mccoy-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Hatfield-McCoy Marathon",
+"race_date": "2027-06-12",
+"country": "United States",
+"region": "North America",
+"city": "Williamson",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/hatfield-mccoy-marathon/"
 }
 },
 "https://marathon-index.com/races/havana-marathon/": {
@@ -6346,11 +6542,18 @@
 "data": null
 },
 "https://marathon-index.com/races/hawaii-big-island-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Big Island Marathon",
+"race_date": "2027-03-14",
+"country": "United States",
+"region": "North America",
+"city": "Hilo",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/hawaii-big-island-marathon/"
 }
 },
 "https://marathon-index.com/races/helsinki-half-marathon/": {
@@ -6421,11 +6624,19 @@
 }
 },
 "https://marathon-index.com/races/honolulu-half-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Honolulu Half Marathon",
+"race_date": "2027-04-11",
+"country": "United States",
+"region": "North America",
+"city": "Honolulu",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/honolulu-half-marathon/"
 }
 },
 "https://marathon-index.com/races/honolulu-marathon/": {
@@ -6439,11 +6650,20 @@
 "data": null
 },
 "https://marathon-index.com/races/houston-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Houston Marathon",
+"race_date": "2027-01-17",
+"country": "United States",
+"region": "North America",
+"city": "Houston",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/houston-marathon/"
 }
 },
 "https://marathon-index.com/races/hunter-valley-marathon/": {
@@ -6548,11 +6768,21 @@
 }
 },
 "https://marathon-index.com/races/kansas-city-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Kansas City Marathon",
+"race_date": "2027-10-30",
+"country": "United States",
+"region": "North America",
+"city": "Kansas City",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/kansas-city-marathon/"
 }
 },
 "https://marathon-index.com/races/kaohsiung-marathon/": {
@@ -6696,11 +6926,21 @@
 "data": null
 },
 "https://marathon-index.com/races/lake-tahoe-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Lake Tahoe Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "South Lake Tahoe",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Ultra"
+],
+"url": "https://marathon-index.com/races/lake-tahoe-marathon/"
 }
 },
 "https://marathon-index.com/races/langkawi-marathon/": {
@@ -6714,11 +6954,20 @@
 "data": null
 },
 "https://marathon-index.com/races/las-vegas-half-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Las Vegas Half Marathon",
+"race_date": "2027-02-21",
+"country": "United States",
+"region": "North America",
+"city": "Las Vegas",
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/las-vegas-half-marathon/"
 }
 },
 "https://marathon-index.com/races/lausanne-marathon/": {
@@ -6782,11 +7031,21 @@
 "data": null
 },
 "https://marathon-index.com/races/little-rock-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Little Rock Marathon",
+"race_date": "2027-03-07",
+"country": "United States",
+"region": "North America",
+"city": "Little Rock",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/little-rock-marathon/"
 }
 },
 "https://marathon-index.com/races/ljubljana-marathon/": {
@@ -6814,11 +7073,18 @@
 }
 },
 "https://marathon-index.com/races/los-angeles-marathon/": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Los Angeles Marathon",
+"race_date": "2027-03-07",
+"country": "United States",
+"region": "North America",
+"city": "Los Angeles",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/los-angeles-marathon/"
 }
 },
 "https://marathon-index.com/races/luanda-half-marathon/": {
@@ -6949,11 +7215,21 @@
 }
 },
 "https://marathon-index.com/races/maui-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Maui Marathon",
+"race_date": "2027-04-25",
+"country": "United States",
+"region": "North America",
+"city": "Lahaina",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/maui-marathon/"
 }
 },
 "https://marathon-index.com/races/mauritius-marathon/": {
@@ -6965,11 +7241,19 @@
 }
 },
 "https://marathon-index.com/races/mcm-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Marine Corps Historic Half",
+"race_date": "2027-05-16",
+"country": "United States",
+"region": "North America",
+"city": "Fredericksburg",
+"distances": [
+"5K",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/mcm-half-marathon/"
 }
 },
 "https://marathon-index.com/races/medellin-marathon/": {
@@ -7016,11 +7300,18 @@
 }
 },
 "https://marathon-index.com/races/mesa-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Mesa Marathon",
+"race_date": "2027-02-13",
+"country": "United States",
+"region": "North America",
+"city": "Mesa",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/mesa-marathon/"
 }
 },
 "https://marathon-index.com/races/mexico-city-marathon/": {
@@ -7029,19 +7320,36 @@
 "data": null
 },
 "https://marathon-index.com/races/miami-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Miami Half Marathon",
+"race_date": "2027-01-31",
+"country": "United States",
+"region": "North America",
+"city": "Miami",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/miami-half-marathon/"
 }
 },
 "https://marathon-index.com/races/miami-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Miami Marathon",
+"race_date": "2027-01-31",
+"country": "United States",
+"region": "North America",
+"city": "Miami",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/miami-marathon/"
 }
 },
 "https://marathon-index.com/races/midnight-sun-marathon/": {
@@ -7069,11 +7377,20 @@
 }
 },
 "https://marathon-index.com/races/milwaukee-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Milwaukee Marathon",
+"race_date": "2027-04-10",
+"country": "United States",
+"region": "North America",
+"city": "Milwaukee",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/milwaukee-marathon/"
 }
 },
 "https://marathon-index.com/races/minsk-half-marathon/": {
@@ -7082,19 +7399,33 @@
 "data": null
 },
 "https://marathon-index.com/races/missoula-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Missoula Marathon",
+"race_date": "2027-06-27",
+"country": "United States",
+"region": "North America",
+"city": "Missoula",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/missoula-marathon/"
 }
 },
 "https://marathon-index.com/races/mobile-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Mobile Marathon",
+"race_date": "2027-01-10",
+"country": "United States",
+"region": "North America",
+"city": "Mobile",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/mobile-marathon/"
 }
 },
 "https://marathon-index.com/races/mont-blanc-marathon/": {
@@ -7134,11 +7465,19 @@
 }
 },
 "https://marathon-index.com/races/mount-desert-island-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Mount Desert Island Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "Bar Harbor",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/mount-desert-island-marathon/"
 }
 },
 "https://marathon-index.com/races/mount-fuji-marathon/": {
@@ -7224,11 +7563,20 @@
 }
 },
 "https://marathon-index.com/races/napa-valley-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Napa Valley Marathon",
+"race_date": "2027-03-07",
+"country": "United States",
+"region": "North America",
+"city": "Calistoga",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/napa-valley-marathon/"
 }
 },
 "https://marathon-index.com/races/naples-half-marathon/": {
@@ -7248,19 +7596,38 @@
 }
 },
 "https://marathon-index.com/races/nashville-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Nashville Half Marathon",
+"race_date": "2027-04-24",
+"country": "United States",
+"region": "North America",
+"city": "Nashville",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/nashville-half-marathon/"
 }
 },
 "https://marathon-index.com/races/nashville-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Nashville Marathon",
+"race_date": "2027-04-24",
+"country": "United States",
+"region": "North America",
+"city": "Nashville",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/nashville-marathon/"
 }
 },
 "https://marathon-index.com/races/new-orleans-marathon/": {
@@ -7302,11 +7669,18 @@
 "data": null
 },
 "https://marathon-index.com/races/nyc-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "United Airlines NYC Half Marathon",
+"race_date": "2027-03-21",
+"country": "United States",
+"region": "North America",
+"city": "New York City",
+"distances": [
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/nyc-half-marathon/"
 }
 },
 "https://marathon-index.com/races/odense-half-marathon/": {
@@ -7534,19 +7908,35 @@
 }
 },
 "https://marathon-index.com/races/pikes-peak-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Pikes Peak Marathon",
+"race_date": "2027-09-19",
+"country": "United States",
+"region": "North America",
+"city": "Manitou Springs",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/pikes-peak-marathon/"
 }
 },
 "https://marathon-index.com/races/pittsburgh-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Pittsburgh Marathon",
+"race_date": "2027-05-02",
+"country": "United States",
+"region": "North America",
+"city": "Pittsburgh",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/pittsburgh-marathon/"
 }
 },
 "https://marathon-index.com/races/podgorica-marathon/": {
@@ -7563,19 +7953,37 @@
 }
 },
 "https://marathon-index.com/races/portland-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Portland Half Marathon",
+"race_date": "2027-10-03",
+"country": "United States",
+"region": "North America",
+"city": "Portland",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/portland-half-marathon/"
 }
 },
 "https://marathon-index.com/races/portland-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Portland Marathon",
+"race_date": "2027-10-03",
+"country": "United States",
+"region": "North America",
+"city": "Portland",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/portland-marathon/"
 }
 },
 "https://marathon-index.com/races/porto-alegre-marathon/": {
@@ -7631,11 +8039,21 @@
 }
 },
 "https://marathon-index.com/races/providence-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Providence Marathon",
+"race_date": "2027-05-02",
+"country": "United States",
+"region": "North America",
+"city": "Providence",
+"distances": [
+"5K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/providence-marathon/"
 }
 },
 "https://marathon-index.com/races/pyongyang-marathon/": {
@@ -7673,11 +8091,20 @@
 }
 },
 "https://marathon-index.com/races/recife-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "Recife Half Marathon",
+"race_date": "2027-03-07",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Recife",
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/recife-half-marathon/"
 }
 },
 "https://marathon-index.com/races/rennes-marathon/": {
@@ -7712,19 +8139,36 @@
 }
 },
 "https://marathon-index.com/races/rio-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "Rio Half Marathon",
+"race_date": "2027-08-15",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Rio de Janeiro",
+"distances": [
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/rio-half-marathon/"
 }
 },
 "https://marathon-index.com/races/rio-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "Rio de Janeiro Marathon",
+"race_date": "2027-05-30",
+"country": "Brazil",
+"region": "Latin America",
+"city": "Rio de Janeiro",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/rio-marathon/"
 }
 },
 "https://marathon-index.com/races/riyadh-marathon/": {
@@ -7749,19 +8193,34 @@
 }
 },
 "https://marathon-index.com/races/rosario-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AR"
+"name": "Rosario Marathon",
+"race_date": "2027-06-27",
+"country": "Argentina",
+"region": "Latin America",
+"city": "Rosario",
+"distances": [
+"10K",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/rosario-marathon/"
 }
 },
 "https://marathon-index.com/races/rotorua-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "NZ"
+"name": "Rotorua Marathon",
+"race_date": "2027-05-01",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Rotorua",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/rotorua-marathon/"
 }
 },
 "https://marathon-index.com/races/rotterdam-half-marathon/": {
@@ -7804,11 +8263,18 @@
 "data": null
 },
 "https://marathon-index.com/races/salt-lake-city-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Salt Lake City Marathon",
+"race_date": "2027-04-24",
+"country": "United States",
+"region": "North America",
+"city": "Salt Lake City",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/salt-lake-city-marathon/"
 }
 },
 "https://marathon-index.com/races/salzburg-half-marathon/": {
@@ -7828,27 +8294,50 @@
 }
 },
 "https://marathon-index.com/races/san-diego-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "San Diego Marathon",
+"race_date": "2027-06-06",
+"country": "United States",
+"region": "North America",
+"city": "San Diego",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/san-diego-marathon/"
 }
 },
 "https://marathon-index.com/races/san-francisco-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "San Francisco Half Marathon",
+"race_date": "2027-02-07",
+"country": "United States",
+"region": "North America",
+"city": "San Francisco",
+"distances": [
+"5K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/san-francisco-half-marathon/"
 }
 },
 "https://marathon-index.com/races/san-francisco-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "San Francisco Marathon",
+"race_date": "2027-07-25",
+"country": "United States",
+"region": "North America",
+"city": "San Francisco",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/san-francisco-marathon/"
 }
 },
 "https://marathon-index.com/races/san-sebastian-marathon/": {
@@ -7857,19 +8346,37 @@
 "data": null
 },
 "https://marathon-index.com/races/santiago-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "CL"
+"name": "Santiago Marathon",
+"race_date": "2027-05-16",
+"country": "Chile",
+"region": "Latin America",
+"city": "Santiago",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/santiago-marathon/"
 }
 },
 "https://marathon-index.com/races/sao-paulo-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "BR"
+"name": "São Paulo Marathon",
+"race_date": "2027-04-04",
+"country": "Brazil",
+"region": "Latin America",
+"city": "São Paulo",
+"distances": [
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/sao-paulo-marathon/"
 }
 },
 "https://marathon-index.com/races/sarajevo-half-marathon/": {
@@ -8009,19 +8516,38 @@
 }
 },
 "https://marathon-index.com/races/sugarloaf-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Sugarloaf Marathon",
+"race_date": "2027-05-16",
+"country": "United States",
+"region": "North America",
+"city": "Kingfield",
+"distances": [
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/sugarloaf-marathon/"
 }
 },
 "https://marathon-index.com/races/sunshine-coast-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Sunshine Coast Marathon",
+"race_date": "2027-08-01",
+"country": "Australia",
+"region": "Oceania",
+"city": "Sunshine Coast",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/sunshine-coast-marathon/"
 }
 },
 "https://marathon-index.com/races/suzhou-marathon/": {
@@ -8038,19 +8564,35 @@
 }
 },
 "https://marathon-index.com/races/sydney-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Sydney Half Marathon",
+"race_date": "2027-05-02",
+"country": "Australia",
+"region": "Oceania",
+"city": "Sydney",
+"distances": [
+"10K",
+"Half Marathon"
+],
+"url": "https://marathon-index.com/races/sydney-half-marathon/"
 }
 },
 "https://marathon-index.com/races/sydney-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Sydney Marathon",
+"race_date": "2027-08-29",
+"country": "Australia",
+"region": "Oceania",
+"city": "Sydney",
+"distances": [
+"5K",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/sydney-marathon/"
 }
 },
 "https://marathon-index.com/races/taipei-marathon/": {
@@ -8095,11 +8637,22 @@
 "data": null
 },
 "https://marathon-index.com/races/tasmania-half-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "AU"
+"name": "Hutchies Half Marathon",
+"race_date": "2027-04-04",
+"country": "Australia",
+"region": "Oceania",
+"city": "Hobart",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"url": "https://marathon-index.com/races/tasmania-half-marathon/"
 }
 },
 "https://marathon-index.com/races/tauranga-marathon/": {
@@ -8184,11 +8737,21 @@
 "data": null
 },
 "https://marathon-index.com/races/tulsa-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Tulsa Marathon",
+"race_date": "2027-04-17",
+"country": "United States",
+"region": "North America",
+"city": "Tulsa",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/tulsa-marathon/"
 }
 },
 "https://marathon-index.com/races/tunis-marathon/": {
@@ -8210,11 +8773,18 @@
 }
 },
 "https://marathon-index.com/races/twin-cities-marathon/": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Twin Cities Marathon",
+"race_date": "2027-10-17",
+"country": "United States",
+"region": "North America",
+"city": "Minneapolis",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/twin-cities-marathon/"
 }
 },
 "https://marathon-index.com/races/two-oceans-half/": {
@@ -8296,11 +8866,18 @@
 }
 },
 "https://marathon-index.com/races/vermont-city-marathon/": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Vermont City Marathon",
+"race_date": "2027-05-30",
+"country": "United States",
+"region": "North America",
+"city": "Burlington",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/vermont-city-marathon/"
 }
 },
 "https://marathon-index.com/races/verona-marathon/": {
@@ -8362,11 +8939,21 @@
 "data": null
 },
 "https://marathon-index.com/races/walt-disney-world-marathon/": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Walt Disney World Marathon",
+"race_date": "2027-01-10",
+"country": "United States",
+"region": "North America",
+"city": "Orlando",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/walt-disney-world-marathon/"
 }
 },
 "https://marathon-index.com/races/warsaw-half-marathon/": {
@@ -8383,11 +8970,20 @@
 "data": null
 },
 "https://marathon-index.com/races/wellington-marathon/": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "NZ"
+"name": "Wellington Marathon",
+"race_date": "2027-07-04",
+"country": "New Zealand",
+"region": "Oceania",
+"city": "Wellington",
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://marathon-index.com/races/wellington-marathon/"
 }
 },
 "https://marathon-index.com/races/white-nights-marathon/": {
@@ -8409,11 +9005,18 @@
 }
 },
 "https://marathon-index.com/races/wineglass-marathon/": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Wineglass Marathon",
+"race_date": "2027-10-03",
+"country": "United States",
+"region": "North America",
+"city": "Corning",
+"distances": [
+"Marathon"
+],
+"url": "https://marathon-index.com/races/wineglass-marathon/"
 }
 },
 "https://marathon-index.com/races/wroclaw-marathon/": {
@@ -9643,8 +10246,15 @@
 "fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "Powerade Panama City Beach Marathon",
+"race_date": "2026-12-05",
+"country": "United States",
+"region": "North America",
+"city": "Panama City Beach",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/panama-city-beach-marathon"
 }
 },
 "https://worldsmarathons.com/marathon/panama-city-marathon": {
@@ -9842,8 +10452,15 @@
 "fetched": "2026-12-29",
 "v": 1,
 "data": {
-"skip": true,
-"country_code": "US"
+"name": "San Juan Solstice 50 Mile Run",
+"race_date": "2027-06-19",
+"country": "United States",
+"region": "North America",
+"city": "Lake City",
+"distances": [
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/san-juan-solstice-50-mile-run"
 }
 },
 "https://worldsmarathons.com/marathon/santo-domingo-corre-10k": {
@@ -10147,6 +10764,308 @@
 "city": "Paipa",
 "distances": [],
 "url": "https://worldsmarathons.com/marathon/xterra-paipa-colombia"
+}
+},
+"https://worldsmarathons.com/marathon/amica-insurance-seattle-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "UW Medicine Seattle Marathon and Half Marathon",
+"race_date": "2026-11-29",
+"country": "United States",
+"region": "North America",
+"city": "Seattle",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/amica-insurance-seattle-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/bougebouge-kirkland": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "BougeBouge Parc-nature du Cap-Saint-Jacques",
+"race_date": "2027-10-17",
+"country": "Canada",
+"region": "Canada",
+"city": "Montréal",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/bougebouge-kirkland"
+}
+},
+"https://worldsmarathons.com/marathon/kaiser-permanente-san-francisco-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "San Francisco Half Marathon®",
+"race_date": "2027-02-07",
+"country": "United States",
+"region": "North America",
+"city": "San Francisco",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/kaiser-permanente-san-francisco-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/maraton-de-san-jose": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Maratón de San José",
+"race_date": "2026-06-07",
+"country": "Costa Rica",
+"region": "Latin America",
+"city": "San José",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/maraton-de-san-jose"
+}
+},
+"https://worldsmarathons.com/marathon/mudskipper-us-sammamish-open-water-swim-seattle": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Mudskipper US Sammamish Open Water Swim - Seattle",
+"race_date": "2027-06-26",
+"country": "United States",
+"region": "North America",
+"city": "Sammamish",
+"distances": [
+"5K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/mudskipper-us-sammamish-open-water-swim-seattle"
+}
+},
+"https://worldsmarathons.com/marathon/oakland-marathon-california": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Oakland Marathon",
+"race_date": "2026-03-22",
+"country": "United States",
+"region": "North America",
+"city": "Oakland",
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/oakland-marathon-california"
+}
+},
+"https://worldsmarathons.com/marathon/palo-alto-double-8k-5kbreak3k-palo-alto-10k-and-ujena-5k": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Palo Alto 10K, 5K Run/Walk and Double 15K",
+"race_date": "2026-12-12",
+"country": "United States",
+"region": "North America",
+"city": "Palo Alto",
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/palo-alto-double-8k-5kbreak3k-palo-alto-10k-and-ujena-5k"
+}
+},
+"https://worldsmarathons.com/marathon/rock-n-roll-san-jose-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Rock 'n' Roll San Jose",
+"race_date": "2027-10-03",
+"country": "United States",
+"region": "North America",
+"city": "San Jose",
+"distances": [],
+"url": "https://worldsmarathons.com/marathon/rock-n-roll-san-jose-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/rock-n-roll-seattle-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "St. Jude Rock 'n' Roll Seattle Marathon & 1/2 Marathon",
+"race_date": "2022-06-11",
+"country": "United States",
+"region": "North America",
+"city": "Tukwila",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rock-n-roll-seattle-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/rock-n-roll-seattle-marathon-1-2-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Rock 'n' Roll Seattle Marathon & 1/2 Marathon",
+"race_date": "2019-06-08",
+"country": "United States",
+"region": "North America",
+"city": "Tukwila",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rock-n-roll-seattle-marathon-1-2-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/rockn-roll-san-francisco-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Rock 'n' Roll Half Marathon San Francisco",
+"race_date": "2021-04-04",
+"country": "United States",
+"region": "North America",
+"city": "San Francisco",
+"distances": [
+"Half Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/rockn-roll-san-francisco-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/san-francisco-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "San Francisco Marathon",
+"race_date": "2027-07-25",
+"country": "United States",
+"region": "North America",
+"city": "San Francisco",
+"distances": [
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/san-francisco-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/san-jose-half-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "San Jose Half Marathon and 8K",
+"race_date": "2027-06-06",
+"country": "United States",
+"region": "North America",
+"city": "San Jose",
+"distances": [
+"Half Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/san-jose-half-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/san-jose-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Marathon San Jose Costa Rica",
+"race_date": "2026-12-06",
+"country": "Costa Rica",
+"region": "Latin America",
+"city": "San José",
+"distances": [
+"5K",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/san-jose-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/see-jane-run-women-s-half-marathon-san-francisco-": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "See Jane Run San Francisco",
+"race_date": "2017-06-04",
+"country": "United States",
+"region": "North America",
+"city": "Alameda",
+"distances": [
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/see-jane-run-women-s-half-marathon-san-francisco-"
+}
+},
+"https://worldsmarathons.com/marathon/sf-bay-double": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Marina Double 15K, Marina 10K, UjENA 5K",
+"race_date": "2027-04-03",
+"country": "United States",
+"region": "North America",
+"city": "Brisbane",
+"distances": [
+"5K",
+"10K",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/sf-bay-double"
+}
+},
+"https://worldsmarathons.com/marathon/tacoma-city-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Tacoma City Marathon / Half / Ghost / 10K / 5K / 1K",
+"race_date": "2027-05-01",
+"country": "United States",
+"region": "North America",
+"city": "Tacoma",
+"distances": [
+"5K",
+"10K",
+"Marathon",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/tacoma-city-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/the-seattle-locks-fat-ass-marathon": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Seattle Locks Marathon/Half Marathon",
+"race_date": "2020-01-26",
+"country": "United States",
+"region": "North America",
+"city": "Seattle",
+"distances": [
+"Half Marathon",
+"Marathon"
+],
+"url": "https://worldsmarathons.com/marathon/the-seattle-locks-fat-ass-marathon"
+}
+},
+"https://worldsmarathons.com/marathon/ultra-rail-seattle": {
+"fetched": "2026-12-29",
+"v": 1,
+"data": {
+"name": "Ultra Rail Seattle",
+"race_date": "2020-12-31",
+"country": "United States",
+"region": "North America",
+"city": "Everett",
+"distances": [
+"Ultra"
+],
+"url": "https://worldsmarathons.com/marathon/ultra-rail-seattle"
 }
 }
 }
