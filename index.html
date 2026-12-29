@@ -138,7 +138,7 @@ footer{margin-top:28px;font-size:12px;color:var(--muted)}
 
   <section class="panel" aria-label="Filters">
     <div class="row">
-      <input class="search" id="q" type="search" placeholder="Search race, city or country (English, 中文, 日本語, 한국어)" aria-label="Search">
+      <input class="search" id="q" type="search" placeholder="Search race, city or country (English, 中文, 日本語, 한국어, español)" aria-label="Search">
       <select id="month" aria-label="Month"><option value="">Any month</option></select>
       <select id="sort" aria-label="Sort">
         <option value="date">Race date (soonest)</option>
@@ -169,7 +169,7 @@ footer{margin-top:28px;font-size:12px;color:var(--muted)}
 (() => {
 "use strict";
 const DISTS = ["5K","10K","Half Marathon","Marathon","Ultra","Other"];
-const REGIONS = ["All","East Asia","Southeast Asia","Canada"];
+const REGIONS = ["All","East Asia","Southeast Asia","Oceania","Canada","Latin America"];
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const WD = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 const $ = id => document.getElementById(id);

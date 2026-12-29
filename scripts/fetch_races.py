@@ -40,7 +40,9 @@ MT_URL = "https://api.mymemory.translated.net/get"
 MT_PER_RUN = 80
 NON_LATIN = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\uff01-\uff5e]")
 FX_URL = "https://open.er-api.com/v6/latest/CAD"
-CURRENCIES = ["TWD", "JPY", "KRW", "HKD", "MYR", "SGD", "THB", "IDR", "PHP", "VND", "CNY", "MOP", "BND", "KHR", "USD", "CAD"]
+CURRENCIES = ["TWD", "JPY", "KRW", "HKD", "MYR", "SGD", "THB", "IDR", "PHP", "VND", "CNY", "MOP", "BND", "KHR", "USD", "CAD",
+              "AUD", "NZD", "FJD", "MXN", "GTQ", "BZD", "HNL", "NIO", "CRC", "PAB", "CUP", "DOP", "COP", "VES", "PEN", "BOB",
+              "CLP", "ARS", "UYU", "PYG", "BRL"]
 MAJORS = re.compile(r"^(?:\d{4}\s*)?(?:tokyo marathon|東京マラソン|東京馬拉松)(?:\s*\d{4})?$", re.I)  # World Marathon Majors in our regions
 START = time.time()
 
@@ -344,10 +346,24 @@ def _lang(text: str) -> str:
     return "zh-TW"
 
 
-def machine_translate(f: Fetcher, text: str) -> str | None:
+SPANISH = re.compile(r"\b(marat[oó]n|medi[oa]|carrera|nocturna|internacional|ciudad|atl[eé]tica|del|de la)\b", re.I)
+PORTUGUESE = re.compile(r"\b(maratona|meia|corrida|cidade|internacional|da|do)\b", re.I)
+
+
+def latin_lang(r: dict) -> str | None:
+    """Spanish or Portuguese race names in Latin America get an English name too."""
+    if r.get("region") != "Latin America":
+        return None
+    name = r.get("name") or ""
+    if r.get("country") == "Brazil" and PORTUGUESE.search(name):
+        return "pt"
+    return "es" if SPANISH.search(name) else None
+
+
+def machine_translate(f: Fetcher, text: str, lang: str | None = None) -> str | None:
     """Free MyMemory API (no key; ~5,000 characters a day). Returns None on any problem."""
     try:
-        r = f.s.get(MT_URL, params={"q": text[:450], "langpair": f"{_lang(text)}|en"}, timeout=20)
+        r = f.s.get(MT_URL, params={"q": text[:450], "langpair": f"{lang or _lang(text)}|en"}, timeout=20)
         j = r.json()
         out = (j.get("responseData") or {}).get("translatedText") or ""
         if j.get("responseStatus") != 200 or not out or "MYMEMORY WARNING" in out.upper() or NON_LATIN.search(out):
@@ -371,7 +387,8 @@ def add_english_names(races: list[dict], f: Fetcher) -> dict:
     budget = MT_PER_RUN
     for r in races:
         name = r.get("name") or ""
-        if not NON_LATIN.search(name):
+        lang = None if NON_LATIN.search(name) else latin_lang(r)
+        if not NON_LATIN.search(name) and not lang:
             continue
         if name in manual:
             en, stats["manual"] = manual[name], stats["manual"] + 1
@@ -379,7 +396,9 @@ def add_english_names(races: list[dict], f: Fetcher) -> dict:
             en, stats["cached"] = cache[name], stats["cached"] + 1
         elif budget > 0:
             budget -= 1
-            en = machine_translate(f, name)
+            en = machine_translate(f, name, lang)
+            if en and en.lower() == name.lower():
+                en = None
             if en:
                 cache[name] = en
                 stats["machine"] += 1

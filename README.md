@@ -1,6 +1,6 @@
 # Global Race Radar
 
-A personal running-race dashboard for **East Asia, Southeast Asia and Canada**. Every morning a GitHub Action reads local race calendars, converts entry fees to Canadian dollars, opens an issue listing any new races that match your alert rules, and updates a filterable web page with direct registration links.
+A personal running-race dashboard for **East Asia, Southeast Asia, Oceania, Canada and Latin America**. Every morning a GitHub Action reads local race calendars, converts entry fees to Canadian dollars, opens an issue listing any new races that match your alert rules, and updates a filterable web page with direct registration links.
 
 Everything runs on free tiers: a public GitHub repo, GitHub Actions on standard runners, GitHub Pages and a free exchange-rate API.
 
@@ -23,11 +23,18 @@ Alerts arrive as GitHub issues labelled `race-alert`. To get them by email, clic
 | [마라톤온라인](http://www.roadrun.co.kr/schedule/list.php) | South Korea | Date, distances, venue, organiser's site | Races with a 10 km or longer. |
 | [JomRun](https://www.jomrun.com/events) | Malaysia, Singapore, Thailand, Indonesia, Philippines, Brunei, Cambodia, Myanmar, Hong Kong, Japan | Date, venue, distances, registration close date | JomRun shows fees only after you log in, so its races never get a CAD price. |
 | [最酷 zuicool](https://zuicool.com/events) | Mainland China, Hong Kong, Macau | Date, place, registration window; distances, **fees (CNY)**, lottery and nationality limits from each race page | Every road and trail race in the provinces listed in `config/sources.json` (Guangdong, Guangxi, Hong Kong, Macau by default) plus class A races anywhere in China. Many mainland races accept Chinese nationals only – the race note flags it. |
-| [AIMS calendar](https://aims-worldrunning.org/calendar.html) | AIMS-certified races in all three regions | Certification, English race names | Used to mark races as AIMS certified and to add certified races no local site lists. |
-| [World's Marathons](https://worldsmarathons.com) | ~370 races in our regions (found by place names in its race addresses) | Latest edition's date, city, country | Fills gaps such as Laos, Cambodia, Vietnam and Canada. Past editions feed "Expected" entries. |
+| [AIMS calendar](https://aims-worldrunning.org/calendar.html) | AIMS-certified races in all five regions | Certification, English race names | Used to mark races as AIMS certified and to add certified races no local site lists. |
+| [World's Marathons](https://worldsmarathons.com) | Races in our regions (found by place names in its race addresses) | Latest edition's date, city, country | Fills gaps such as Laos, Cambodia, Vietnam and Canada, and is the main source for Oceania and Latin America. Past editions feed "Expected" entries. |
 | [Marathon Index](https://marathon-index.com) | Well-known races worldwide | Next date (sometimes an estimate) | Shown with a **DATE TBC** badge unless a local source confirms the date. |
 | `config/watch_urls.json` | Any race page you paste in | Latest edition's date | For races the other sources miss. Works with World's Marathons, Marathon Index and Ahotu pages. |
 | `config/manual_races.json` | Anything you add | Whatever you type in | **This is how Canada is covered for now** – see below. |
+
+### Regions
+
+- **Latin America** covers Mexico, Central America, the Spanish-speaking Caribbean (Cuba, Dominican Republic, Puerto Rico) and South America, Brazil included. Mexico sits here rather than with Canada because it shares Spanish-language race sites with the rest of the region; use the country chips to see Mexico alone. Spanish and Portuguese race names get an English name with the original kept alongside.
+- **Oceania** covers Australia, New Zealand and Fiji.
+
+Dedicated calendars were tried for both: [running.life](https://running.life) (Spanish pages for Mexico, Argentina and Chile) and [Running Calendar Australia](https://www.runningcalendar.com.au) both refuse requests from GitHub's servers (HTTP 403), so for now these regions come from World's Marathons, Marathon Index and AIMS. To add a race they miss, paste its link into `config/watch_urls.json` or add it to `config/manual_races.json`.
 
 ### Canada
 

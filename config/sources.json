@@ -62,8 +62,8 @@
    "enabled": true,
    "priority": 8,
    "region": null,
-   "pages_per_run": 120,
-   "_note": "World's Marathons (races in our regions, found by place names in their web addresses) and Marathon Index. Past editions feed the 'Expected – date TBC' entries."
+   "pages_per_run": 180,
+   "_note": "World's Marathons (races in our regions, found by place names in their web addresses) and Marathon Index. These are the main source for Oceania and Latin America. Past editions feed the 'Expected – date TBC' entries."
   },
   {
    "id": "aims",

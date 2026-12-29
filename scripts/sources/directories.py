@@ -30,9 +30,20 @@ COUNTRIES = {  # ISO-2 code or name -> (country, region)
     "ID": ("Indonesia", "Southeast Asia"), "PH": ("Philippines", "Southeast Asia"), "VN": ("Vietnam", "Southeast Asia"),
     "KH": ("Cambodia", "Southeast Asia"), "LA": ("Laos", "Southeast Asia"), "MM": ("Myanmar", "Southeast Asia"),
     "BN": ("Brunei", "Southeast Asia"), "TL": ("Timor-Leste", "Southeast Asia"), "CA": ("Canada", "Canada"),
+    "AU": ("Australia", "Oceania"), "NZ": ("New Zealand", "Oceania"), "FJ": ("Fiji", "Oceania"),
+    "MX": ("Mexico", "Latin America"), "GT": ("Guatemala", "Latin America"), "BZ": ("Belize", "Latin America"),
+    "SV": ("El Salvador", "Latin America"), "HN": ("Honduras", "Latin America"), "NI": ("Nicaragua", "Latin America"),
+    "CR": ("Costa Rica", "Latin America"), "PA": ("Panama", "Latin America"), "CU": ("Cuba", "Latin America"),
+    "DO": ("Dominican Republic", "Latin America"), "PR": ("Puerto Rico", "Latin America"),
+    "CO": ("Colombia", "Latin America"), "VE": ("Venezuela", "Latin America"), "EC": ("Ecuador", "Latin America"),
+    "PE": ("Peru", "Latin America"), "BO": ("Bolivia", "Latin America"), "CL": ("Chile", "Latin America"),
+    "AR": ("Argentina", "Latin America"), "UY": ("Uruguay", "Latin America"), "PY": ("Paraguay", "Latin America"),
+    "BR": ("Brazil", "Latin America"),
 }
 BY_NAME = {v[0].lower(): v for v in COUNTRIES.values()} | {"korea": COUNTRIES["KR"], "viet nam": COUNTRIES["VN"],
-                                                            "lao pdr": COUNTRIES["LA"], "republic of korea": COUNTRIES["KR"]}
+                                                            "lao pdr": COUNTRIES["LA"], "republic of korea": COUNTRIES["KR"],
+                                                            "méxico": COUNTRIES["MX"], "perú": COUNTRIES["PE"], "brasil": COUNTRIES["BR"],
+                                                            "panamá": COUNTRIES["PA"], "república dominicana": COUNTRIES["DO"]}
 
 # Slug words that point to a race in our regions (World's Marathons slugs usually name the city).
 SLUG_HINTS = re.compile(r"(?<![a-z])(" + "|".join([
@@ -58,6 +69,22 @@ SLUG_HINTS = re.compile(r"(?<![a-z])(" + "|".join([
     "jasper", "saskatoon", "regina", "winnipeg", "toronto", "ottawa", "montreal", "quebec", "niagara", "hamilton",
     "mississauga", "waterloo", "london-ontario", "halifax", "fredericton", "moncton", "st-johns", "charlottetown",
     "yukon", "whitehorse", "yellowknife", "okanagan", "bmo", "scotiabank", "beneva", "tamarack",
+    # Oceania
+    "australia", "sydney", "melbourne", "brisbane", "perth", "adelaide", "canberra", "hobart", "darwin", "gold-coast",
+    "sunshine-coast", "noosa", "cairns", "townsville", "newcastle-australia", "ballarat", "launceston", "uluru",
+    "new-zealand", "auckland", "wellington", "christchurch", "queenstown", "rotorua", "taupo", "dunedin", "fiji",
+    # Latin America
+    "mexico", "cdmx", "ciudad-de-mexico", "mexico-city", "guadalajara", "monterrey", "puebla", "queretaro", "merida",
+    "cancun", "oaxaca", "tijuana", "culiacan", "aguascalientes", "veracruz", "acapulco", "torreon", "chihuahua",
+    "guatemala", "belize", "el-salvador", "san-salvador", "honduras", "tegucigalpa", "nicaragua", "costa-rica",
+    "san-jose-costa-rica", "panama", "cuba", "havana", "habana", "dominican", "republica-dominicana", "santo-domingo",
+    "punta-cana", "puerto-rico", "san-juan", "colombia", "bogota", "medellin", "cali", "cartagena", "barranquilla",
+    "venezuela", "caracas", "ecuador", "quito", "guayaquil", "galapagos", "peru", "lima", "cusco", "cuzco",
+    "machu-picchu", "arequipa", "bolivia", "la-paz", "chile", "santiago", "valparaiso", "vina-del-mar", "patagonia",
+    "atacama", "torres-del-paine", "argentina", "buenos-aires", "cordoba", "rosario", "mendoza", "bariloche",
+    "ushuaia", "mar-del-plata", "uruguay", "montevideo", "punta-del-este", "paraguay", "asuncion", "brazil", "brasil",
+    "rio-de-janeiro", "sao-paulo", "curitiba", "porto-alegre", "florianopolis", "brasilia", 
+    "fortaleza", "recife", "foz-do-iguacu",
 ]) + r")(?![a-z])")
 
 
@@ -147,6 +174,10 @@ def to_rows(info: dict, source: str, unconfirmed: bool) -> tuple[dict | None, di
 
 
 def is_fresh(hit: dict | None) -> bool:
+    data = (hit or {}).get("data") or {}
+    cc = str(data.get("country_code") or "")
+    if data.get("skip") and (cc.upper() in COUNTRIES or cc.lower() in BY_NAME):
+        return False  # a country we've since added: read the page again
     return bool(hit and hit.get("v") == PARSER_VERSION
                 and (TODAY - dt.date.fromisoformat(hit["fetched"])).days < REFRESH_DAYS)
 
