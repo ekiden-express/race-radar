@@ -3595,6 +3595,25 @@
 ],
 "surface": "Road"
 },
+"China|ultratrailxiamen": {
+"aims_certified": false,
+"city": "Tong'an",
+"country": "China",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"Ultra"
+],
+"name": "Ultra-Trail Xiamen",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://worldsmarathons.com/marathon/ultra-trail-xiamen",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
 "China|ultratrailxiamenbyutmb": {
 "aims_certified": false,
 "city": "Xiamen",

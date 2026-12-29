@@ -1,1 +1,40 @@
-[]
+[
+ {
+  "name": "Ultra-Trail Xiamen",
+  "name_local": null,
+  "region": "East Asia",
+  "country": "China",
+  "city": "Tong'an",
+  "race_date": "2027-03-14",
+  "date_tbd": false,
+  "distances": [
+   "Ultra"
+  ],
+  "distances_raw": null,
+  "surface": "Road",
+  "cost_original": null,
+  "cost_currency": null,
+  "cost_cad": null,
+  "cost_cad_max": null,
+  "reg_open_date": null,
+  "reg_close_date": null,
+  "reg_state_raw": null,
+  "reg_closed": false,
+  "entry_type": null,
+  "sold_out": false,
+  "aims_certified": false,
+  "registration_url": "https://worldsmarathons.com/marathon/ultra-trail-xiamen",
+  "source_urls": [
+   "https://worldsmarathons.com/marathon/ultra-trail-xiamen"
+  ],
+  "sources": [
+   "World's Marathons"
+  ],
+  "note": null,
+  "id": "c8bd9b7d8230",
+  "popularity_flag": false,
+  "popularity_reason": null,
+  "first_seen_date": "2026-12-29",
+  "last_seen_date": "2026-12-29"
+ }
+]
