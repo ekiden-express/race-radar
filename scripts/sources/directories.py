@@ -29,7 +29,7 @@ COUNTRIES = {  # ISO-2 code or name -> (country, region)
     "MY": ("Malaysia", "Southeast Asia"), "SG": ("Singapore", "Southeast Asia"), "TH": ("Thailand", "Southeast Asia"),
     "ID": ("Indonesia", "Southeast Asia"), "PH": ("Philippines", "Southeast Asia"), "VN": ("Vietnam", "Southeast Asia"),
     "KH": ("Cambodia", "Southeast Asia"), "LA": ("Laos", "Southeast Asia"), "MM": ("Myanmar", "Southeast Asia"),
-    "BN": ("Brunei", "Southeast Asia"), "TL": ("Timor-Leste", "Southeast Asia"), "CA": ("Canada", "Canada"),
+    "BN": ("Brunei", "Southeast Asia"), "TL": ("Timor-Leste", "Southeast Asia"), "CA": ("Canada", "Canada"), "US": ("United States", "North America"),
     "AU": ("Australia", "Oceania"), "NZ": ("New Zealand", "Oceania"), "FJ": ("Fiji", "Oceania"),
     "MX": ("Mexico", "Latin America"), "GT": ("Guatemala", "Latin America"), "BZ": ("Belize", "Latin America"),
     "SV": ("El Salvador", "Latin America"), "HN": ("Honduras", "Latin America"), "NI": ("Nicaragua", "Latin America"),
@@ -42,7 +42,7 @@ COUNTRIES = {  # ISO-2 code or name -> (country, region)
 }
 BY_NAME = {v[0].lower(): v for v in COUNTRIES.values()} | {"korea": COUNTRIES["KR"], "viet nam": COUNTRIES["VN"],
                                                             "lao pdr": COUNTRIES["LA"], "republic of korea": COUNTRIES["KR"],
-                                                            "méxico": COUNTRIES["MX"], "perú": COUNTRIES["PE"], "brasil": COUNTRIES["BR"],
+                                                            "méxico": COUNTRIES["MX"], "usa": COUNTRIES["US"], "united states of america": COUNTRIES["US"], "perú": COUNTRIES["PE"], "brasil": COUNTRIES["BR"],
                                                             "panamá": COUNTRIES["PA"], "república dominicana": COUNTRIES["DO"]}
 
 # Slug words that point to a race in our regions (World's Marathons slugs usually name the city).
@@ -69,6 +69,9 @@ SLUG_HINTS = re.compile(r"(?<![a-z])(" + "|".join([
     "jasper", "saskatoon", "regina", "winnipeg", "toronto", "ottawa", "montreal", "quebec", "niagara", "hamilton",
     "mississauga", "waterloo", "london-ontario", "halifax", "fredericton", "moncton", "st-johns", "charlottetown",
     "yukon", "whitehorse", "yellowknife", "okanagan", "bmo", "scotiabank", "beneva", "tamarack",
+    # United States (only these areas are kept; see us_areas in config/sources.json)
+    "seattle", "bellevue", "redmond", "kirkland", "tacoma", "everett", "san-francisco", "sf", "bay-area",
+    "oakland", "berkeley", "san-jose", "palo-alto", "sausalito", "marin",
     # Oceania
     "australia", "sydney", "melbourne", "brisbane", "perth", "adelaide", "canberra", "hobart", "darwin", "gold-coast",
     "sunshine-coast", "noosa", "cairns", "townsville", "newcastle-australia", "ballarat", "launceston", "uluru",

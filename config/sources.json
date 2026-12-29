@@ -85,5 +85,31 @@
  ],
  "detail_cache_days": 7,
  "drop_unseen_after_days": 14,
- "drop_past_after_days": 7
+ "drop_past_after_days": 7,
+ "us_areas": {
+  "_note": "Only US races in these places are kept. Each name is matched against a race's city and name.",
+  "Seattle area": [
+   "Seattle",
+   "Bellevue",
+   "Redmond",
+   "Kirkland",
+   "Tacoma",
+   "Everett",
+   "Renton",
+   "Mercer Island"
+  ],
+  "San Francisco Bay Area": [
+   "San Francisco",
+   "Oakland",
+   "Berkeley",
+   "San Jose",
+   "Palo Alto",
+   "Sausalito",
+   "Marin",
+   "Golden Gate",
+   "Alameda",
+   "Mountain View",
+   "Half Moon Bay"
+  ]
+ }
 }

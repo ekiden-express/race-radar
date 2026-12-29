@@ -16,7 +16,7 @@ COUNTRIES = {
     "INA": ("Indonesia", "Southeast Asia"), "IDN": ("Indonesia", "Southeast Asia"), "PHI": ("Philippines", "Southeast Asia"),
     "PHL": ("Philippines", "Southeast Asia"), "VIE": ("Vietnam", "Southeast Asia"), "VNM": ("Vietnam", "Southeast Asia"),
     "CAM": ("Cambodia", "Southeast Asia"), "KHM": ("Cambodia", "Southeast Asia"), "LAO": ("Laos", "Southeast Asia"),
-    "MYA": ("Myanmar", "Southeast Asia"), "BRU": ("Brunei", "Southeast Asia"), "CAN": ("Canada", "Canada"),
+    "MYA": ("Myanmar", "Southeast Asia"), "BRU": ("Brunei", "Southeast Asia"), "CAN": ("Canada", "Canada"), "USA": ("United States", "North America"),
     "AUS": ("Australia", "Oceania"), "NZL": ("New Zealand", "Oceania"), "FIJ": ("Fiji", "Oceania"), "FJI": ("Fiji", "Oceania"),
     "MEX": ("Mexico", "Latin America"), "GUA": ("Guatemala", "Latin America"), "GTM": ("Guatemala", "Latin America"),
     "BIZ": ("Belize", "Latin America"), "BLZ": ("Belize", "Latin America"), "ESA": ("El Salvador", "Latin America"),

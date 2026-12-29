@@ -10,6 +10,7 @@ import datetime as dt
 import difflib
 import json
 import re
+import unicodedata
 import sys
 import time
 import traceback
@@ -360,6 +361,26 @@ def latin_lang(r: dict) -> str | None:
     return "es" if SPANISH.search(name) else None
 
 
+def _plain(t: str) -> str:
+    return unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+
+
+def apply_regions(races: list[dict]) -> list[dict]:
+    """Canada and the chosen US areas share the North America tab; other US races are dropped."""
+    places = [_plain(p) for k, v in CONFIG.get("us_areas", {}).items() if not k.startswith("_") for p in v]
+    out = []
+    for r in races:
+        if r.get("region") == "Canada":
+            r["region"] = "North America"
+        if r.get("country") == "United States":
+            hay = _plain(f"{r.get('city') or ''} {r.get('name') or ''} {r.get('name_local') or ''}")
+            if not any(re.search(rf"\b{re.escape(p)}\b", hay) for p in places):
+                continue
+            r["region"] = "North America"
+        out.append(r)
+    return out
+
+
 def machine_translate(f: Fetcher, text: str, lang: str | None = None) -> str | None:
     """Free MyMemory API (no key; ~5,000 characters a day). Returns None on any problem."""
     try:
@@ -557,6 +578,7 @@ def main() -> int:
         r["first_seen_date"] = old["first_seen_date"] if old else TODAY.isoformat()
         r["last_seen_date"] = TODAY.isoformat()
     races += expected
+    races = apply_regions(races)
     history.save(hist)
     log(f"history: {len(hist)} race series; expected editions added: {len(expected)}")
     races.sort(key=lambda r: (r["race_date"], r["name"]))
