@@ -5879,6 +5879,23 @@
 ],
 "surface": "Road"
 },
+"Japan|kitasenjuマラソン": {
+"aims_certified": false,
+"city": "足立区, Tokyo",
+"country": "Japan",
+"dates": [
+"2027-01-17"
+],
+"name": "96th KITA!SENJU Marathon",
+"name_local": "第96回・KITA!SENJU（北千住）マラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=151374&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|kixsenshuinternationalmarathon": {
 "aims_certified": true,
 "country": "Japan",
@@ -7690,6 +7707,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397833&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|大澤駅伝競走大会": {
+"aims_certified": false,
+"city": "佐野市, Tochigi",
+"country": "Japan",
+"dates": [
+"2027-02-07"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Marathon",
+"Other"
+],
+"name": "The 77th Osawa Ekiden Relay Race",
+"name_local": "第77回大澤駅伝競走大会",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402573&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -12477,6 +12517,26 @@
 ],
 "surface": "Road"
 },
+"South Korea|faab한강브릿지런": {
+"aims_certified": false,
+"city": "구리 한강 시민공원",
+"country": "South Korea",
+"dates": [
+"2027-05-15"
+],
+"distances": [
+"Ultra"
+],
+"name": "FAAB Han River Bridge Run",
+"name_local": "FAAB 한강 브릿지런",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://www.mtrailrun.kr/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|garminrunkorea": {
 "aims_certified": false,
 "city": "Goyang-si",
@@ -12832,6 +12892,28 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "http://gimhaemarathon.imweb.me/",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
+"South Korea|가평자라섬전국마라톤": {
+"aims_certified": false,
+"city": "가평자라섬 행사장",
+"country": "South Korea",
+"dates": [
+"2027-09-26"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "20th Gapyeong Jara Island National Marathon",
+"name_local": "제20회 가평자라섬 전국 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://gprun.com/",
 "sources": [
 "마라톤온라인"
 ],
@@ -16047,6 +16129,26 @@
 ],
 "surface": "Road"
 },
+"Taiwan|116年臺北市元旦升旗路跑": {
+"aims_certified": false,
+"city": "Taipei",
+"country": "Taiwan",
+"dates": [
+"2027-01-01"
+],
+"distances": [
+"Other"
+],
+"name": "2025 Taipei New Year's Day Flag-Raising Ceremony and Road Race",
+"name_local": "116年臺北市元旦升旗路跑",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13309",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|1226鄉鎮之美公益馬拉松臺中后里場": {
 "aims_certified": false,
 "city": "Taichung",
@@ -18017,7 +18119,7 @@
 "name_local": "2027扶輪公益路跑｜快樂奔跑・健康加倍",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://signup.lohasnet.tw/signup/4308",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13189",
 "sources": [
 "運動筆記"
 ],
@@ -18431,7 +18533,8 @@
 ],
 "name": "2027 Mujiashan Marathon",
 "name_local": "2027木架山馬拉松暨尾牙馬",
-"popularity_flag": false,
+"popularity_flag": true,
+"popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13095",
 "sources": [
@@ -19329,7 +19432,7 @@
 "popularity_flag": true,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
-"registration_url": "https://bao-ming.com/eb/content/7284#reg",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13196",
 "sources": [
 "運動筆記"
 ],
