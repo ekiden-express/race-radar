@@ -7689,6 +7689,23 @@
 ],
 "surface": "Road"
 },
+"Japan|多摩川諏訪いこいマラソン": {
+"aims_certified": false,
+"city": "川崎市高津…, Kanagawa",
+"country": "Japan",
+"dates": [
+"2027-02-14"
+],
+"name": "8th Tamagawa Suwa Ikoi Marathon",
+"name_local": "第8回多摩川諏訪いこいマラソン",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=152801&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|大島大橋開通50周年サザンセト大島ロードレース": {
 "aims_certified": false,
 "city": "周防大島町, Yamaguchi",
@@ -7862,6 +7879,28 @@
 "Marathon Index",
 "World's Marathons",
 "AIMS"
+],
+"surface": "Road"
+},
+"Japan|天草パールラインマラソン大会": {
+"aims_certified": false,
+"city": "上天草市, Kumamoto",
+"country": "Japan",
+"dates": [
+"2027-03-13"
+],
+"distances": [
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "55th Amakusa Pearl Line Marathon",
+"name_local": "第55回天草パールラインマラソン大会",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399133&div=1",
+"sources": [
+"RUNNET"
 ],
 "surface": "Road"
 },
@@ -8261,6 +8300,29 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397294&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
+"Japan|春日部大凧マラソン大会": {
+"aims_certified": false,
+"city": "春日部市, Saitama",
+"country": "Japan",
+"dates": [
+"2027-05-04"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Other"
+],
+"name": "39th Kasukabe Giant Kite Marathon",
+"name_local": "第39回春日部大凧マラソン大会",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402394&div=1",
 "sources": [
 "RUNNET"
 ],
@@ -9893,7 +9955,7 @@
 "distances": [
 "5K"
 ],
-"name": "Larian Semangat Johor  (EVENT POSPONED TO 10 JAN 2027)",
+"name": "Larian Semangat Johor",
 "popularity_flag": false,
 "region": "Southeast Asia",
 "registration_url": "https://www.jomrun.com/event/Larian-Semangat-Johor-Powered-By-JomRun",
@@ -10692,6 +10754,7 @@
 "city": "Sarawak",
 "country": "Malaysia",
 "dates": [
+"2027-08-29",
 "2027-09-26"
 ],
 "distances": [
@@ -12525,7 +12588,8 @@
 "2027-05-15"
 ],
 "distances": [
-"Ultra"
+"Ultra",
+"Other"
 ],
 "name": "FAAB Han River Bridge Run",
 "name_local": "FAAB 한강 브릿지런",
@@ -12708,6 +12772,28 @@
 "registration_url": "https://worldsmarathons.com/marathon/international-seoul-marathon",
 "sources": [
 "World's Marathons"
+],
+"surface": "Road"
+},
+"South Korea|mbn상주벚꽃마라톤": {
+"aims_certified": false,
+"city": "상주시민운동장",
+"country": "South Korea",
+"dates": [
+"2027-04-04"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon"
+],
+"name": "2027 MBN Sangju Cherry Blossom Marathon",
+"name_local": "2027 MBN 상주 벚꽃 마라톤",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://marathon-mbnsj.com",
+"sources": [
+"마라톤온라인"
 ],
 "surface": "Road"
 },
@@ -13263,6 +13349,27 @@
 ],
 "surface": "Road"
 },
+"South Korea|나눔레이스인고양": {
+"aims_certified": false,
+"city": "고양종합운동장(예정)",
+"country": "South Korea",
+"dates": [
+"2027-05-02"
+],
+"distances": [
+"10K",
+"Half Marathon"
+],
+"name": "2027 Sharing Race in Goyang",
+"name_local": "2027 나눔 레이스 인 고양",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://k-player.or.kr/goyang2027",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Road"
+},
 "South Korea|나눔레이스인용인": {
 "aims_certified": false,
 "city": "세리박 위드 용인",
@@ -13468,8 +13575,8 @@
 ],
 "distances": [
 "10K",
-"Ultra",
-"Other"
+"Half Marathon",
+"Ultra"
 ],
 "name": "Daejeon Dirt Trail Race Spring in Daejeon",
 "name_local": "대전 디트레일레이스 스프링 인 대덕",
@@ -14517,6 +14624,27 @@
 "마라톤온라인"
 ],
 "surface": "Road"
+},
+"South Korea|아산신정호울트라트레일런": {
+"aims_certified": false,
+"city": "아산신정호 국민관광지",
+"country": "South Korea",
+"dates": [
+"2027-04-17"
+],
+"distances": [
+"Ultra",
+"Other"
+],
+"name": "4th Asan Sinjeongho Ultra Trail Run",
+"name_local": "제4회 아산신정호 울트라 트레일런",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "http://astrail.kr",
+"sources": [
+"마라톤온라인"
+],
+"surface": "Trail"
 },
 "South Korea|아산신정호트레일": {
 "aims_certified": false,
@@ -16602,7 +16730,7 @@
 "name_local": "2027 RUN FOR FUTURE 第五屆順發x港都公益路跑",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://signup.lohasnet.tw/signup/4150",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13137",
 "sources": [
 "運動筆記"
 ],
@@ -17143,7 +17271,7 @@
 "popularity_flag": true,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
-"registration_url": "https://www.focusline.com.tw/270214KV/personal",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13070",
 "sources": [
 "運動筆記"
 ],
@@ -17451,7 +17579,7 @@
 "name_local": "2027台北長跑扶輪社長明賞超馬盃50公里挑戰賽",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://bao-ming.com/eb/content/7236#reg",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13201",
 "sources": [
 "運動筆記"
 ],
@@ -18812,7 +18940,7 @@
 "popularity_flag": true,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
-"registration_url": "https://bao-ming.com/eb/content/7221#reg",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13173",
 "sources": [
 "運動筆記"
 ],
@@ -18970,7 +19098,7 @@
 "name_local": "2027真武山翡翠水庫超級馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://www.focusline.com.tw/270210JS/personal",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13285",
 "sources": [
 "運動筆記"
 ],
@@ -19147,7 +19275,7 @@
 "name_local": "2027耀動高樹六堆騰飛馬拉松路跑",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://www.joinnow.com.tw/run-step1.php?cnt_id=154",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13197",
 "sources": [
 "運動筆記"
 ],
@@ -19639,7 +19767,7 @@
 "popularity_flag": true,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
-"registration_url": "https://signup.lohasnet.tw/signup/4284",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13143",
 "sources": [
 "運動筆記"
 ],
