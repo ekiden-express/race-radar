@@ -11082,5 +11082,21 @@
 ],
 "url": "https://worldsmarathons.com/marathon/ultra-trail-xiamen"
 }
+},
+"https://worldsmarathons.com/marathon/chengdu-trail": {
+"fetched": "2027-01-01",
+"v": 1,
+"data": {
+"name": "Chengdu Trail",
+"race_date": "2027-03-28",
+"country": "China",
+"region": "East Asia",
+"city": "Chengdu",
+"distances": [
+"Ultra",
+"Other"
+],
+"url": "https://worldsmarathons.com/marathon/chengdu-trail"
+}
 }
 }

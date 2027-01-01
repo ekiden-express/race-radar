@@ -1489,7 +1489,8 @@
 "city": "Krong Siem Reap",
 "country": "Cambodia",
 "dates": [
-"2024-12-31"
+"2024-12-31",
+"2026-12-31"
 ],
 "name": "Cambodia Event Organizer",
 "region": "Southeast Asia",
@@ -2890,6 +2891,26 @@
 "name": "Chengdu Marathon",
 "region": "East Asia",
 "registration_url": "https://worldsmarathons.com/marathon/chengdu-marathon",
+"sources": [
+"World's Marathons"
+],
+"surface": "Road"
+},
+"China|chengdutrail": {
+"aims_certified": false,
+"city": "Chengdu",
+"country": "China",
+"dates": [
+"2027-03-28"
+],
+"distances": [
+"Ultra",
+"Other"
+],
+"name": "Chengdu Trail",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://worldsmarathons.com/marathon/chengdu-trail",
 "sources": [
 "World's Marathons"
 ],
@@ -16736,6 +16757,26 @@
 ],
 "surface": "Road"
 },
+"Taiwan|runformom媽趣迷你馬拉松": {
+"aims_certified": false,
+"city": "Changhua",
+"country": "Taiwan",
+"dates": [
+"2027-05-02",
+"2027-08-01"
+],
+"distances": [
+"Other"
+],
+"name": "Run For Mom 媽趣迷你馬拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13314",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|skyhunter奇岩連峰越野挑戰賽": {
 "aims_certified": false,
 "city": "Taipei",
@@ -17400,7 +17441,7 @@
 "name_local": "2027匠愛家園公益路跑",
 "popularity_flag": false,
 "region": "East Asia",
-"registration_url": "https://www.joinnow.com.tw/run-step1.php?cnt_id=151",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13024",
 "sources": [
 "運動筆記"
 ],
@@ -17673,6 +17714,28 @@
 ],
 "surface": "Road"
 },
+"Taiwan|台灣米倉田中馬拉松": {
+"aims_certified": false,
+"city": "Changhua",
+"country": "Taiwan",
+"dates": [
+"2027-11-14"
+],
+"distances": [
+"5K",
+"10K",
+"Half Marathon",
+"Marathon"
+],
+"name": "2027台灣米倉田中馬拉松",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13315",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
 "Taiwan|台糖公益路跑": {
 "aims_certified": false,
 "city": "Tainan",
@@ -17908,7 +17971,7 @@
 "name": "Kaohsiung Fubon Marathon",
 "name_local": "2027 富邦人壽高雄馬拉松 DAY 1",
 "popularity_flag": true,
-"popularity_reason": "AIMS Certified",
+"popularity_reason": "AIMS Certified, Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13035",
 "sources": [
@@ -17934,6 +17997,27 @@
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13036",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|寵愛友善運動節": {
+"aims_certified": false,
+"city": "Changhua",
+"country": "Taiwan",
+"dates": [
+"2027-03-14"
+],
+"distances": [
+"5K",
+"Half Marathon",
+"Other"
+],
+"name": "2027 寵愛友善運動節",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13311",
 "sources": [
 "運動筆記"
 ],
@@ -18272,7 +18356,8 @@
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13025",
 "sources": [
-"運動筆記"
+"運動筆記",
+"Marathon Index"
 ],
 "surface": "Road"
 },
@@ -18831,19 +18916,20 @@
 "city": "Taoyuan",
 "country": "Taiwan",
 "dates": [
-"2026-12-06"
+"2026-12-06",
+"2027-12-05"
 ],
 "distances": [
 "5K",
 "10K",
 "Half Marathon"
 ],
-"name": "2026 Taoyuan Half Marathon – Shimen Reservoir Maple",
+"name": "2027桃園半程馬拉松 石門水庫楓半馬",
 "name_local": "2026桃園半程馬拉松 石門水庫楓半馬",
-"popularity_flag": true,
+"popularity_flag": false,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
-"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=12971",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13310",
 "sources": [
 "運動筆記"
 ],
@@ -19078,6 +19164,25 @@
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=376&Register=true&ActionStr=Create&Team=false",
+"sources": [
+"運動筆記"
+],
+"surface": "Road"
+},
+"Taiwan|田中馬運動小鎮田水集超半馬": {
+"aims_certified": false,
+"city": "Changhua",
+"country": "Taiwan",
+"dates": [
+"2027-04-11"
+],
+"distances": [
+"Half Marathon"
+],
+"name": "田中馬運動小鎮「田水集超半馬」",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13312",
 "sources": [
 "運動筆記"
 ],
@@ -19767,7 +19872,7 @@
 "popularity_flag": true,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
-"registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13143",
+"registration_url": "https://signup.lohasnet.tw/signup/4284",
 "sources": [
 "運動筆記"
 ],
