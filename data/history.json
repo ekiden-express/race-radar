@@ -6418,6 +6418,23 @@
 ],
 "surface": "Road"
 },
+"Japan|thechallengeraceosaka7": {
+"aims_certified": false,
+"city": "大阪市淀川…, Osaka",
+"country": "Japan",
+"dates": [
+"2027-02-13"
+],
+"name": "[Osaka] THE CHALLENGE RACE OSAKA 7 [Japan Association of Athletics Federations-certified race]",
+"name_local": "【大阪】THE CHALLENGE RACE OSAKA 7【日本陸連公認レース】",
+"popularity_flag": false,
+"region": "East Asia",
+"registration_url": "https://runnet.jp/entry/runtes/user/pc/moshicomDetailAction.do?raceId=144537&div=1",
+"sources": [
+"RUNNET"
+],
+"surface": "Road"
+},
 "Japan|thechallengeracetoyosu18": {
 "aims_certified": false,
 "city": "江東区, Tokyo",
@@ -16768,7 +16785,8 @@
 "distances": [
 "Other"
 ],
-"name": "Run For Mom 媽趣迷你馬拉松",
+"name": "Run For Mom Mini Marathon",
+"name_local": "Run For Mom 媽趣迷你馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13314",
@@ -17727,7 +17745,8 @@
 "Half Marathon",
 "Marathon"
 ],
-"name": "2027台灣米倉田中馬拉松",
+"name": "2027 Taiwan Rice Granary Tianzhong Marathon",
+"name_local": "2027台灣米倉田中馬拉松",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13315",
@@ -17976,6 +17995,7 @@
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13035",
 "sources": [
 "運動筆記",
+"Marathon Index",
 "AIMS"
 ],
 "surface": "Road"
@@ -18014,7 +18034,8 @@
 "Half Marathon",
 "Other"
 ],
-"name": "2027 寵愛友善運動節",
+"name": "2027 Pet-Friendly Sports Festival",
+"name_local": "2027 寵愛友善運動節",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13311",
@@ -18924,8 +18945,8 @@
 "10K",
 "Half Marathon"
 ],
-"name": "2027桃園半程馬拉松 石門水庫楓半馬",
-"name_local": "2026桃園半程馬拉松 石門水庫楓半馬",
+"name": "2027 Taoyuan Half Marathon - Shimen Reservoir Maple Half Marathon",
+"name_local": "2027桃園半程馬拉松 石門水庫楓半馬",
 "popularity_flag": false,
 "popularity_reason": "Popular on 運動筆記",
 "region": "East Asia",
@@ -19179,7 +19200,8 @@
 "distances": [
 "Half Marathon"
 ],
-"name": "田中馬運動小鎮「田水集超半馬」",
+"name": "Tainan Marathon Sports Town \"Tainan Water Collection Super Half Marathon\"",
+"name_local": "田中馬運動小鎮「田水集超半馬」",
 "popularity_flag": false,
 "region": "East Asia",
 "registration_url": "https://running.biji.co/index.php?q=competition&act=info&cid=13312",
